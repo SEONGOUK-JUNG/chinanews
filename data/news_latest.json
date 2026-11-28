@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-11-28T10:10:05+09:00",
+  "run_at_kst": "2026-11-29T07:20:06+09:00",
   "schema_version": "1.0",
   "sources": [
     "mining.com",
@@ -7,6 +7,30 @@
   ],
   "count": 14,
   "items": [
+    {
+      "title": "U.S. Builds Just 10% of Power Lines Needed to Meet Demand",
+      "link": "https://oilprice.com/Energy/Energy-General/US-Builds-Just-10-of-Power-Lines-Needed-to-Meet-Demand.html",
+      "source": "OilPrice",
+      "date": "Sat, 28 Nov 2026 16:00:00 -0600"
+    },
+    {
+      "title": "U.S. Deep-Sea Mining Plans Spark an Environmental and Legal Battle",
+      "link": "https://oilprice.com/Energy/Energy-General/US-Deep-Sea-Mining-Plans-Spark-an-Environmental-and-Legal-Battle.html",
+      "source": "OilPrice",
+      "date": "Sat, 28 Nov 2026 14:00:00 -0600"
+    },
+    {
+      "title": "Energy Fuels Shelves Rare Earths to Run a Million-Pound Uranium Campaign",
+      "link": "https://oilprice.com/Energy/Energy-General/Energy-Fuels-Shelves-Rare-Earths-to-Run-a-Million-Pound-Uranium-Campaign.html",
+      "source": "OilPrice",
+      "date": "Sat, 28 Nov 2026 12:00:00 -0600"
+    },
+    {
+      "title": "New York Bets $228 Million on the Future of Offshore Wind",
+      "link": "https://oilprice.com/Alternative-Energy/Wind-Power/New-York-Bets-228-Million-on-the-Future-of-Offshore-Wind.html",
+      "source": "OilPrice",
+      "date": "Sat, 28 Nov 2026 10:00:00 -0600"
+    },
     {
       "title": "Wasted Wind and Solar Power Could Run Factories and Data Centers",
       "link": "https://oilprice.com/Alternative-Energy/Renewable-Energy/Wasted-Wind-and-Solar-Power-Could-Run-Factories-and-Data-Centers.html",
@@ -54,30 +78,6 @@
       "link": "https://oilprice.com/Energy/Crude-Oil/The-Oil-Glut-Everyone-Expected-Is-Looking-Increasingly-Elusive.html",
       "source": "OilPrice",
       "date": "Fri, 27 Nov 2026 11:04:00 -0600"
-    },
-    {
-      "title": "Soaring Fuel Prices Threaten to Push More Airlines Into Bankruptcy",
-      "link": "https://oilprice.com/Energy/Energy-General/Soaring-Fuel-Prices-Threaten-to-Push-More-Airlines-Into-Bankruptcy.html",
-      "source": "OilPrice",
-      "date": "Fri, 27 Nov 2026 11:00:00 -0600"
-    },
-    {
-      "title": "Oil Surge Pushes Indonesia to Mull First Subsidized Fuel Price Hike in Years",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Surge-Pushes-Indonesia-to-Mull-First-Subsidized-Fuel-Price-Hike-in-Years.html",
-      "source": "OilPrice",
-      "date": "Fri, 27 Nov 2026 10:30:00 -0600"
-    },
-    {
-      "title": "Copper Heads for First Weekly Gain Since Early October After 6.5% Surge",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Copper-Heads-for-First-Weekly-Gain-Since-Early-October-After-65-Surge.html",
-      "source": "OilPrice",
-      "date": "Fri, 27 Nov 2026 09:30:00 -0600"
-    },
-    {
-      "title": "Trump Urges Putin to End Aggression as Europe Braces for U.S. Military Cuts",
-      "link": "https://oilprice.com/Geopolitics/Europe/Trump-Urges-Putin-to-End-Aggression-as-Europe-Braces-for-US-Military-Cuts.html",
-      "source": "OilPrice",
-      "date": "Fri, 27 Nov 2026 09:00:00 -0600"
     },
     {
       "title": "EIB backs African minerals with $327M facility",
