@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-11-29T07:20:06+09:00",
+  "run_at_kst": "2026-11-30T07:20:06+09:00",
   "schema_version": "1.0",
   "sources": [
     "mining.com",
@@ -7,6 +7,30 @@
   ],
   "count": 14,
   "items": [
+    {
+      "title": "Qatar’s LNG Recovery Falls Short as Winter Gas Demand Rises",
+      "link": "https://oilprice.com/Energy/Energy-General/Qatars-LNG-Recovery-Falls-Short-as-Winter-Gas-Demand-Rises.html",
+      "source": "OilPrice",
+      "date": "Sun, 29 Nov 2026 16:00:00 -0600"
+    },
+    {
+      "title": "Falklands Oil Boom Reignites Tensions Between Britain and Argentina",
+      "link": "https://oilprice.com/Energy/Energy-General/Falklands-Oil-Boom-Reignites-Tensions-Between-Britain-and-Argentina.html",
+      "source": "OilPrice",
+      "date": "Sun, 29 Nov 2026 14:00:00 -0600"
+    },
+    {
+      "title": "After Flopping in Cars, Hydrogen Gets a Second Shot on German Farms",
+      "link": "https://oilprice.com/Energy/Energy-General/After-Flopping-in-Cars-Hydrogen-Gets-a-Second-Shot-on-German-Farms.html",
+      "source": "OilPrice",
+      "date": "Sun, 29 Nov 2026 12:00:00 -0600"
+    },
+    {
+      "title": "The World’s Energy Transition Is Outpacing Climate Diplomacy",
+      "link": "https://oilprice.com/Energy/Energy-General/The-Worlds-Energy-Transition-Is-Outpacing-Climate-Diplomacy.html",
+      "source": "OilPrice",
+      "date": "Sun, 29 Nov 2026 10:00:00 -0600"
+    },
     {
       "title": "U.S. Builds Just 10% of Power Lines Needed to Meet Demand",
       "link": "https://oilprice.com/Energy/Energy-General/US-Builds-Just-10-of-Power-Lines-Needed-to-Meet-Demand.html",
@@ -32,12 +56,6 @@
       "date": "Sat, 28 Nov 2026 10:00:00 -0600"
     },
     {
-      "title": "Wasted Wind and Solar Power Could Run Factories and Data Centers",
-      "link": "https://oilprice.com/Alternative-Energy/Renewable-Energy/Wasted-Wind-and-Solar-Power-Could-Run-Factories-and-Data-Centers.html",
-      "source": "OilPrice",
-      "date": "Fri, 27 Nov 2026 18:00:00 -0600"
-    },
-    {
       "title": "Op-Ed: The global reshuffle – who will control the next era of manganese?",
       "link": "https://www.mining.com/op-ed-the-global-reshuffle-who-will-control-the-next-era-of-manganese/",
       "source": "mining.com",
@@ -56,28 +74,10 @@
       "date": "Fri, 27 Nov 2026 20:38:00 +0000"
     },
     {
-      "title": "Georgia Voters to Decide Fate of $17 Billion Data Center Megaproject",
-      "link": "https://oilprice.com/Energy/Energy-General/Georgia-Voters-to-Decide-Fate-of-17-Billion-Data-Center-Megaproject.html",
-      "source": "OilPrice",
-      "date": "Fri, 27 Nov 2026 13:00:00 -0600"
-    },
-    {
       "title": "Copper price jumps most since January as short sellers retreat",
       "link": "https://www.mining.com/copper-price-jumps-most-since-january-as-short-sellers-retreat/",
       "source": "mining.com",
       "date": "Fri, 27 Nov 2026 17:48:14 +0000"
-    },
-    {
-      "title": "OPEC+ Faces Growing Pressure As Iraq Pushes for Higher Quota",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/OPEC-Faces-Growing-Pressure-As-Iraq-Pushes-for-Higher-Quota.html",
-      "source": "OilPrice",
-      "date": "Fri, 27 Nov 2026 11:30:00 -0600"
-    },
-    {
-      "title": "The Oil Glut Everyone Expected Is Looking Increasingly Elusive",
-      "link": "https://oilprice.com/Energy/Crude-Oil/The-Oil-Glut-Everyone-Expected-Is-Looking-Increasingly-Elusive.html",
-      "source": "OilPrice",
-      "date": "Fri, 27 Nov 2026 11:04:00 -0600"
     },
     {
       "title": "EIB backs African minerals with $327M facility",
