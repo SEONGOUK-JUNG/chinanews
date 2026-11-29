@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-11-29T07:20:06+09:00",
+  "run_at_kst": "2026-11-29T10:10:06+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
@@ -36,18 +36,6 @@
       "date": "Sat, 28 Nov 2026 06:08:43 GMT"
     },
     {
-      "title": "대전 지역 혁신 기업 중국 현지 판로 개척 나서",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2bmNBcHMyOHBYbGwwaGt6XzdnNTF2alRNUGdDRGFMU3RCT3pydGIwSGlMbHpCUi1tVFRxdFk4R3pCc2tXR2w3dmF5dDdsZWN0ZkJaZlJOZ1g4bUtSNFQtVXg0cUFydw?oc=5",
-      "source": "대전시티저널",
-      "date": "Fri, 27 Nov 2026 08:23:40 GMT"
-    },
-    {
-      "title": "[차이나 리포트] 中 '경제수도' 상하이 천지닝 사실상 실각…시진핑 차기 권력구도 '요동'",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE04ZFNpcWE4eHNOamlqUzQtZU5JZ0hzalJHRTZOTTVzbVg1YkVMVGJTRkZrUVFsVTJrbU9LbEpleHNoMk9LTmpZNzktTk93TGdYbEZIeGU2eHVpa0FWaTRRaFNCbWo1TmE1T29jejBxcUsxZw?oc=5",
-      "source": "오피니언뉴스",
-      "date": "Fri, 27 Nov 2026 05:26:08 GMT"
-    },
-    {
       "title": "[경제] 중국경제원탁회의 \"中 광시, 항구-공장 연계로 수출입에 새 활력\"-Xinhua",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0td1NDMmJfRWlaaEdSenJaTloxRGM0SklvekVJM0FyeVZvU2VoNGdsN0RtRDFVTmt4VlBkX3BZR3RlT08yV0VmUGtsWndia2Z5NC1zd3I5WmxLZ0I0VnNWbU05ZVFDWWFFaW52VzFVWFVYcWxGdFE?oc=5",
       "source": "신화망",
@@ -66,16 +54,28 @@
       "date": "Thu, 26 Nov 2026 03:54:05 GMT"
     },
     {
-      "title": "美, 중국 등 14개 경제주체에 과잉생산 관세…韓 15% 상한 유지(종합2보)",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yZFNGTkRhVTZJQlA4am5tM0dCdlBqeTcycUxjU0drN0EwOU0wT2xld2c0SWhkRWl1YXVOdU5NRkdPS2RZaUZXaFI4VVdzaHY2YVE1TE04eVo4UTjSAWBBVV95cUxNbWpNSGFrSWdnZUJOX3JsTDI3VXhXZV84bnNvdWk2SFZqNW94ajN4Z08tT3lDN3dYc0wtUXNERkkwSFo2V1ctMjhTdHA2RHV3T2RlS0o1amFYZWFQMmcxSUE?oc=5",
-      "source": "연합뉴스",
-      "date": "Wed, 25 Nov 2026 16:09:32 GMT"
+      "title": "기본연구보고서 중국경제 중장기 성장 전망과 성장구조 변화에 대한 연구 경제성장 경제전망",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSkc1V2hQMm81MjVHemtKb1dYUEFvNnNEWWJKLTdGY3hja3VXdTBfM1ZGVjhnZ2Z6VUtwVkw2SGdUYjNPa3RjRm5WMXpERWJvczRJTzFPeHRnc2lJQkk5VG9vdEMxQ09TX0k0d195RnpNTGQ1dFFyTGZObURteG54VVRVNmRPYkxJYW5mRjhrbUpUcjZWdWRyZHFRbWxMaWFGNnhxRG5BbVBodEZfZEhjV0xWSUJaekpaV2w4dXE3TlFvZFduUG9WVVpzMnVxS0tUTWJMQTI4WnB2RFpuM1RGMnNyUng?oc=5",
+      "source": "대외경제정책연구원",
+      "date": "Wed, 25 Nov 2026 00:58:54 GMT"
     },
     {
-      "title": "수출 의존도가 중국 경제의 약점",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQNE5WU2ZwQzI2aXFocVB1OXpSZGRwUUtJWTZpd0JfTndjY3A2angzeUE3VVpPcGxDOGlJWEctVURfMWtUTU1ValJQZHZRSlQzZk9qQ3hRRmhIaHVnZ3lsQ1RNa0lua2x4OGttZUVwV2YzNlJHUHh2ZVBvMXRMck5KVU1nZkFaejZ5MHRhcDdUdS00TjVhNVNzZlk0V1ItT1JXcl9hQl8yWFVNa0RqdHB2S1Y0ZGlUZTZTdkdMdGdCdmtHMEp2MkM2WmxUdHB0dGJVS2tpRE1tay1KVHdKSjBpR25zaS0zNHlWU2NGRVZZNlhpWTh4Wkc2eQ?oc=5",
-      "source": "IDNFinancials",
-      "date": "Wed, 25 Nov 2026 12:00:00 GMT"
+      "title": "전북자치도, 중국 경제사절단 초청해 투자유치·산업협력 확대 나선다",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU1FfMG90T21JcHhZTDk4MmtPdUsxWFhBdFYzaHJ1Z25qSkQ2STA3eVNmaGpyeF9QdzdacG5nYTJ1c1F3WGRFRDJiRXVkenp6cTJNa08zcHVyc1pwZ1BSVjFyRkRiMmtIZnB0bWF6REVhWjJDV25LVXE0dHpaN3JMcWF5OUJ2anc?oc=5",
+      "source": "전북도민일보",
+      "date": "Tue, 24 Nov 2026 09:42:00 GMT"
+    },
+    {
+      "title": "중국 경제사절단 전북 방문… 첨단산업 투자협력 모색",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FemU5d3JyNUJyVDZQVUp0WWlJWXBRTWoydnZ0ZUVGdElkWnBhSW1TZVZybFZqVlBBTkgxSFhaNnJWNU9IRlB6ZkFLcXh6ckxGaFE?oc=5",
+      "source": "전라매일",
+      "date": "Tue, 24 Nov 2026 08:56:00 GMT"
+    },
+    {
+      "title": "전북특별자치도, 중국 경제사절단 초청해 투자유치·산업협력 확대 나서",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9QR3VFajlwMXZZcUppUDZaVXljVWZIc2JsLVJOTjl3Ni0xSWFnMVhzZXMtU21EMENfODlkaW5fNHBzcUtmYVgwd1hlQ2g3c3lkWGxheFg5MDg5VS1RRWZjOHNkTk9oUQ?oc=5",
+      "source": "전북투데이",
+      "date": "Tue, 24 Nov 2026 06:34:07 GMT"
     }
   ]
 }
