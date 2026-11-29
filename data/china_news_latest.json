@@ -1,15 +1,33 @@
 {
-  "run_at_kst": "2026-11-29T10:10:06+09:00",
+  "run_at_kst": "2026-11-29T14:10:07+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
     {
-      "title": "장기화 하는 中·日 갈등…내년 정치 일정 등 변곡점 - 머니투데이",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80aGJLb3hhcjNzeXlqUkdtV01hVkFzTFZXalZwbndOcDdPZXNQWEh2LXFaeXZiNGNlSHhKU0ZPaXlOcU9UWE1wczM2dnppY0pkVk5scVkzWVNxRGJNaVpfaEpEMVhDTThU0gFuQVVfeXFMUGJWVllNa2FJeFMwLVZ2YlhoUVJIb090RXRGY01Hd0tIaHRxa3pPMzVVSXk5Ymk1ZlhlN1I2YVZ5czJmb3pOYWxZdmVhZW1xRWZnZzlmQ3hCVkwyT0NudTBLWFkzNG4zWHhoWEpoWUE?oc=5",
-      "source": "머니투데이",
-      "date": "Sat, 28 Nov 2026 21:00:00 GMT"
+      "title": "[경제] '제28회 중국 하이테크 페어' 성료...계약 의향액 35조원 넘어",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tdW9sbkJOSGlMbWxyQjZPWldtY196T0RvbEwyYW5NNk1ReUc5MlNlMU9XVkZTX2ZQQ3p2ZmFMY1YwVXFuRnNwQVcxZ1hOU0ROWkt4Rng4bktpTVNuSGUzUzlHLWZ3dE1XX01R?oc=5",
+      "source": "서울뉴스통신",
+      "date": "Sun, 29 Nov 2026 04:09:06 GMT"
+    },
+    {
+      "title": "[우리가 몰랐던 중국 ①] 우리가 알고 있는 중국, 우리가 모르는 중국",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fbG1jaG1hVDBWcGdhSm9SXzVFd0hJbnl0bWpCejJGaWhLZWN6bzN6WG81eEVtWVlnazBGd2tFSk8xQ1pPbExwU3Z3Sk5qYkc0XzBwejh3?oc=5",
+      "source": "인터내셔널포커스",
+      "date": "Sun, 29 Nov 2026 03:35:12 GMT"
+    },
+    {
+      "title": "중국 기업 이익이 급증하여 5개월 만에 최고치를 기록했습니다.",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUl9NY3lneVFYQmZpYmxFeERhV1VUTC1VbGlZSVpla01xXzNfSlR5VGFfZ2V3ZFJTQlc0R3REMzh3UmFBVk5vN2J0NVZIZjRKM3c4WlBiQkZHN3lXZFdMYlpNSVRZbnhXUmpmdnprTXVwM2lNdU1TTUYwTmFfajF6TVNZRFROZUxw?oc=5",
+      "source": "Vietnam.vn",
+      "date": "Sun, 29 Nov 2026 03:17:10 GMT"
+    },
+    {
+      "title": "'엔비디아 칩' 중국 데이터센터에...통제망 뚫렸나",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1kTXdULUpaMWxlcDZkdFVKaHVIQjJBQW9lOHlzNHJselplYzJWNGN2eFVtQ0l3Z2JwNEFjRGJEcGxGLVN3RHJBZG9QQTdybzdBTUZuNkdFd0VXWG5iSlE?oc=5",
+      "source": "YTN",
+      "date": "Sun, 29 Nov 2026 01:34:00 GMT"
     },
     {
       "title": "강금실, ‘중국 공산당 옹호 동의’ 의혹에 “사실 아냐”",
@@ -30,16 +48,10 @@
       "date": "Sat, 28 Nov 2026 09:40:25 GMT"
     },
     {
-      "title": "중국이 다시 쓰는 글로벌 원자재 지형도",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oVDZ2ejJjWXJPWDdzeVNrU0I5VWx5d2FKV0lMcFUwTU5ENnVvNm1fUE9HSnh0SVlNMGZtT2ZCRlB0TzFjSU5ZX3FXX3V2TkdSaXc?oc=5",
-      "source": "네이버페이 머니스토리",
-      "date": "Sat, 28 Nov 2026 06:08:43 GMT"
-    },
-    {
-      "title": "[경제] 중국경제원탁회의 \"中 광시, 항구-공장 연계로 수출입에 새 활력\"-Xinhua",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0td1NDMmJfRWlaaEdSenJaTloxRGM0SklvekVJM0FyeVZvU2VoNGdsN0RtRDFVTmt4VlBkX3BZR3RlT08yV0VmUGtsWndia2Z5NC1zd3I5WmxLZ0I0VnNWbU05ZVFDWWFFaW52VzFVWFVYcWxGdFE?oc=5",
-      "source": "신화망",
-      "date": "Thu, 26 Nov 2026 10:07:15 GMT"
+      "title": "대전 지역 혁신 기업 중국 현지 판로 개척 나서",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2bmNBcHMyOHBYbGwwaGt6XzdnNTF2alRNUGdDRGFMU3RCT3pydGIwSGlMbHpCUi1tVFRxdFk4R3pCc2tXR2w3dmF5dDdsZWN0ZkJaZlJOZ1g4bUtSNFQtVXg0cUFydw?oc=5",
+      "source": "대전시티저널",
+      "date": "Fri, 27 Nov 2026 08:23:40 GMT"
     },
     {
       "title": "AI 수출은 뛰는데 소비는 멈춰…중국 경제에 짙어지는 ‘K자형 양극화’",
@@ -54,28 +66,16 @@
       "date": "Thu, 26 Nov 2026 03:54:05 GMT"
     },
     {
-      "title": "기본연구보고서 중국경제 중장기 성장 전망과 성장구조 변화에 대한 연구 경제성장 경제전망",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSkc1V2hQMm81MjVHemtKb1dYUEFvNnNEWWJKLTdGY3hja3VXdTBfM1ZGVjhnZ2Z6VUtwVkw2SGdUYjNPa3RjRm5WMXpERWJvczRJTzFPeHRnc2lJQkk5VG9vdEMxQ09TX0k0d195RnpNTGQ1dFFyTGZObURteG54VVRVNmRPYkxJYW5mRjhrbUpUcjZWdWRyZHFRbWxMaWFGNnhxRG5BbVBodEZfZEhjV0xWSUJaekpaV2w4dXE3TlFvZFduUG9WVVpzMnVxS0tUTWJMQTI4WnB2RFpuM1RGMnNyUng?oc=5",
-      "source": "대외경제정책연구원",
-      "date": "Wed, 25 Nov 2026 00:58:54 GMT"
+      "title": "수출 의존도가 중국 경제의 약점",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQNE5WU2ZwQzI2aXFocVB1OXpSZGRwUUtJWTZpd0JfTndjY3A2angzeUE3VVpPcGxDOGlJWEctVURfMWtUTU1ValJQZHZRSlQzZk9qQ3hRRmhIaHVnZ3lsQ1RNa0lua2x4OGttZUVwV2YzNlJHUHh2ZVBvMXRMck5KVU1nZkFaejZ5MHRhcDdUdS00TjVhNVNzZlk0V1ItT1JXcl9hQl8yWFVNa0RqdHB2S1Y0ZGlUZTZTdkdMdGdCdmtHMEp2MkM2WmxUdHB0dGJVS2tpRE1tay1KVHdKSjBpR25zaS0zNHlWU2NGRVZZNlhpWTh4Wkc2eQ?oc=5",
+      "source": "IDNFinancials",
+      "date": "Wed, 25 Nov 2026 12:00:00 GMT"
     },
     {
-      "title": "전북자치도, 중국 경제사절단 초청해 투자유치·산업협력 확대 나선다",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU1FfMG90T21JcHhZTDk4MmtPdUsxWFhBdFYzaHJ1Z25qSkQ2STA3eVNmaGpyeF9QdzdacG5nYTJ1c1F3WGRFRDJiRXVkenp6cTJNa08zcHVyc1pwZ1BSVjFyRkRiMmtIZnB0bWF6REVhWjJDV25LVXE0dHpaN3JMcWF5OUJ2anc?oc=5",
-      "source": "전북도민일보",
-      "date": "Tue, 24 Nov 2026 09:42:00 GMT"
-    },
-    {
-      "title": "중국 경제사절단 전북 방문… 첨단산업 투자협력 모색",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FemU5d3JyNUJyVDZQVUp0WWlJWXBRTWoydnZ0ZUVGdElkWnBhSW1TZVZybFZqVlBBTkgxSFhaNnJWNU9IRlB6ZkFLcXh6ckxGaFE?oc=5",
-      "source": "전라매일",
-      "date": "Tue, 24 Nov 2026 08:56:00 GMT"
-    },
-    {
-      "title": "전북특별자치도, 중국 경제사절단 초청해 투자유치·산업협력 확대 나서",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9QR3VFajlwMXZZcUppUDZaVXljVWZIc2JsLVJOTjl3Ni0xSWFnMVhzZXMtU21EMENfODlkaW5fNHBzcUtmYVgwd1hlQ2g3c3lkWGxheFg5MDg5VS1RRWZjOHNkTk9oUQ?oc=5",
-      "source": "전북투데이",
-      "date": "Tue, 24 Nov 2026 06:34:07 GMT"
+      "title": "중국의 전기차 전환, 원자재 시장의 연결고리를 어떻게 바꿨나?",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aT2Nvd1FFU1lOakZfMXVTNEZKaEsxdklLSDgtbDNHMElGZHA3a2l4MG5rU05Ec0kwb0staUplSjFOcmxiTzhEZWR6SW5SVUtuVGhvOVRmOTVjdw?oc=5",
+      "source": "네이버페이 머니스토리",
+      "date": "Wed, 25 Nov 2026 08:48:27 GMT"
     }
   ]
 }
