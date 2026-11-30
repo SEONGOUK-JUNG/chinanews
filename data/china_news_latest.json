@@ -1,10 +1,46 @@
 {
-  "run_at_kst": "2026-11-30T10:10:06+09:00",
+  "run_at_kst": "2026-11-30T14:10:07+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
+    {
+      "title": "미국 매체: 중국은 어떻게 해냈나? 31편의 글이 '중국 해독'",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OQWlkRE9KM205dWRpdHEwckFEUGNYRnpsLTkzMzNUUjl0YjJyTE9ZMFFGb1FqUDlqNEg0R2FUUGZTeGtLaWN3MUVvT045dE1ZX3IzZFI0MFYxMXp4ZVJEdGJkNW9RdjM2SGc?oc=5",
+      "source": "www.cn-insight.kr",
+      "date": "Mon, 30 Nov 2026 02:54:40 GMT"
+    },
+    {
+      "title": "김정은, 베이징서 시진핑 만날듯…상하이·칭다오 방문 가능성도",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45WW5YbEJzRHNuNlZSOURybEJOYkRhUFdaamEyM0otSmVXYmRiUzVSMWhBbzR2Ty1Eb2tobm5NUFFoSkd2LVNjZXFqY1hrSk8yY3R1bU11bXNxVnPSAWBBVV95cUxNS1lEUVdaMGZKVmdGUWhQb3ZDeTF4eVV0V2Naa2NjT3lEbk5QcjFfLVZlR0pVRjVmSzBHcTJXeU1kcVFScVRyYW5JTUphUHFPNXY3ZUVPR3FMOUNneTVoUHc?oc=5",
+      "source": "연합뉴스",
+      "date": "Mon, 30 Nov 2026 02:22:56 GMT"
+    },
+    {
+      "title": "[김정은 방중 배경및 전망] 북중 밀착 넘어 북미·핵·경제 협력 논의 주목",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9fbUg5YnJyRWNaYWl5VFJZbm5YQ0JLYnRSNUxoTlQyeGtHX0w1amMzWnp1aV92VmZKdHdIQjc1QU1uNFRjZVFES3c0ZTVoR050Slp5NDZsUU9oY2ln?oc=5",
+      "source": "뉴스핌",
+      "date": "Mon, 30 Nov 2026 02:17:00 GMT"
+    },
+    {
+      "title": "중국, 11월 제조업 PMI 49.4⋯2개월째 위축",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5CN3o3ekZYcDNLMnZSQkdaQVJ0a0hPM1hrQ2c2WU1wS3VudmJFZUhXN1c1ZGJlT1lWQ1NhRHktelNGeEtnb0JKUWFka2RZZ090NEU4ag?oc=5",
+      "source": "이투데이",
+      "date": "Mon, 30 Nov 2026 02:16:00 GMT"
+    },
+    {
+      "title": "[한동균 칼럼] 중국경제, 서로 다른 성장의 속도",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6azkzSWc1LUhOOEo5c05TNUwzYThfTW9vX0swZ2t6LW9FQi1zTUMzV1g5eHV1bGJvNGRxSEhDR0Ntem9Pb0t3MEFnbThGMmxmeDJ1UUFvZ0ZzQdIBWEFVX3lxTFBSNXFSSmMtS19XaXVmUllCcDFySU5neUJQQ2I4SWJoel9FU1M3eXBVbXMtTk9zLThQMjNReGt4cENLbnhNc2lQR2lXaUhhSnBrYTBuVGpRR3c?oc=5",
+      "source": "아주경제",
+      "date": "Mon, 30 Nov 2026 01:31:48 GMT"
+    },
+    {
+      "title": "[속보] 北 “김정은, 시진핑 초청에 곧 중국 방문”",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0THA4V1RZWFU4eTZfcVY2YVJ2LXoxdEJMWVY4NGFaMkNDZXBFakJ0YnhSeUNXY1lJdy03MTRmODk0MmZOcXpGV2o4d083RV9tVmdCVWtB?oc=5",
+      "source": "헤럴드경제",
+      "date": "Mon, 30 Nov 2026 01:20:04 GMT"
+    },
     {
       "title": "\"차라리 폭스바겐을 중국에 팔자\"…독일 자동차 산업의 위기",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ENWFzWTFDRzBpVlUwYWNnZmg0aUpOZ19vYzRTUWJVX2dPZGxKRTBmRXlmalA0Uy1Uanc3SDFqZ1hPX3FaemdCRUk0OWdjQTZVQU50ejI1NzlJb2RPYUlyLXVUTjU5d3c1Q2c?oc=5",
@@ -18,34 +54,10 @@
       "date": "Sun, 29 Nov 2026 23:17:50 GMT"
     },
     {
-      "title": "경제 '온도차' 해소 필요, 신뢰는 잃을 수 없다",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxMjdlYnFhV29fV2k4cjBIRTRoS05xS0xOUHBmWkw2Nm1CenFiSXhLWVA1WGlfY2lZV2xlNmZ6d1BhTDlMNmpjbncxLXBicjU2TVJabkJ0Nk5sNjkxZzNpNkZSWXRzYXhvZUE?oc=5",
-      "source": "www.cn-insight.kr",
-      "date": "Sun, 29 Nov 2026 22:14:28 GMT"
-    },
-    {
-      "title": "미 언론 \"관세, 경제적 자해\"...중국, 무역 전쟁 재개?",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrUk9ZR0FRRzNySllUT3dlOWpOZ01xQ01GT0hZNmdxcDVfX1N5bm1fUk1CMnR0NDlkajhlTnRmbF9tMWVHc3E5RTRZd0N1Sk04VWhmRDI3SWl3NEg0dnc?oc=5",
-      "source": "YTN",
-      "date": "Sun, 29 Nov 2026 13:23:00 GMT"
-    },
-    {
-      "title": "[반도체 전쟁에서 자본 전쟁으로] 증시 구원투수 자처한 中정부",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4LUNiNERPTUpWby1rU05ybjUzR21vOEw4ZlZHNUdJUmZaWTVMcFp4U2VlZGlraE4yZ1g5VEliZFVJUndfaGs4dXZYc0dCMVRyejNuQ3dlbnF6QdIBWEFVX3lxTE9kMEFsYm53UDdsOUlfdVlfaEpjRzJZM0hadFpsY091VTNjME9aMFdYVmtBMUhKSWpPWFpMbVFlVUNwTmVPRnBvQVJtOC1OdmIwdU1XeElEZjE?oc=5",
-      "source": "아주경제",
-      "date": "Sun, 29 Nov 2026 08:12:04 GMT"
-    },
-    {
-      "title": "중국 밖 14개국 겨냥한 미국 관세안, 애플·엔비디아 주력 제품은 면제",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRFRubEVoNXVMZ0thVkZrWnVnNER0eUJ5N3RNbGJ3elJOU3M4dV9BOUZWN1N0WlZta3VkbXN6QmF1Q1prRTRaY29KYUZodlowYl9adzY5V3hta0hELXZPdS1GYlpvcGpCUnV1ZElWY0F4TE81ZWRZMXVIdllLUVpFdlQ4V1N5Rm03?oc=5",
-      "source": "글로벌이코노믹",
-      "date": "Sat, 28 Nov 2026 09:41:41 GMT"
-    },
-    {
-      "title": "대전 지역 혁신 기업 중국 현지 판로 개척 나서",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2bmNBcHMyOHBYbGwwaGt6XzdnNTF2alRNUGdDRGFMU3RCT3pydGIwSGlMbHpCUi1tVFRxdFk4R3pCc2tXR2w3dmF5dDdsZWN0ZkJaZlJOZ1g4bUtSNFQtVXg0cUFydw?oc=5",
-      "source": "대전시티저널",
-      "date": "Fri, 27 Nov 2026 08:23:40 GMT"
+      "title": "한국 - 중국, 경제·통상 분야 적극 협력!",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFZ3hpeEFBanRKWFhEYWFlUE5peGppbXdTbWRUY3RUeDlJNVZ6M1dPMWVELUEtQmdBaHozLVZVZ0tYak9MN1h2VDZ3OVNLenlzSDNJZ0dOOG1Nd1JmS25Dd1F6MTZCTlB2LWlDTw?oc=5",
+      "source": "대한민국 정책브리핑",
+      "date": "Sat, 28 Nov 2026 23:09:45 GMT"
     },
     {
       "title": "[경제산책] ‘중국 충격’으로 몸살 앓는 세계경제",
@@ -60,22 +72,10 @@
       "date": "Thu, 26 Nov 2026 08:00:00 GMT"
     },
     {
-      "title": "중국의 전기차 전환, 원자재 시장의 연결고리를 어떻게 바꿨나?",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aT2Nvd1FFU1lOakZfMXVTNEZKaEsxdklLSDgtbDNHMElGZHA3a2l4MG5rU05Ec0kwb0staUplSjFOcmxiTzhEZWR6SW5SVUtuVGhvOVRmOTVjdw?oc=5",
-      "source": "네이버페이 머니스토리",
-      "date": "Wed, 25 Nov 2026 08:48:27 GMT"
-    },
-    {
-      "title": "“중국 경제 심장 상하이 당서기도 조사받아”…부패 연루 가능성",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wSEtnVG1BNC0tLXZldmxZd2pZbGl4TmFkVXlCc1l0UWJtUmhnRGR4dkR3Q0d4X2I4cVR3YUMwVXRtNW9qWkVhY1pWQ0p4Qng1dFV6RzduanNDOTA?oc=5",
-      "source": "KBS 뉴스",
-      "date": "Tue, 24 Nov 2026 14:34:00 GMT"
-    },
-    {
-      "title": "中학자 \"중국 2035년까지 연 4.6% 성장…수출 주도 지속 불가능\"",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXTkRpSWw2YzE3RWpGa1BEbjBFN2o3U3B2bnBvd1FhVUJHY0V0Y1dENGNGeFRPejF6UVZiT3cyUkYwYlV2dnR6RG9ZQ1FIVEk2VENGbUtrbVc5Y03SAWBBVV95cUxOVHdTMXJOc0tIRzl0cWlpb1hIN0RGMjZXN0xFN1lwRGktLXNvVHI5R2gwZlQtSy1ReWpiNVY3T2lSTnJwXzY2MkxNTThSTVVIWC1WNHZJMXRYZ25GS0huRVQ?oc=5",
-      "source": "연합뉴스",
-      "date": "Wed, 30 Sep 2026 07:00:00 GMT"
+      "title": "기본연구보고서 중국경제 중장기 성장 전망과 성장구조 변화에 대한 연구 경제성장 경제전망",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSkc1V2hQMm81MjVHemtKb1dYUEFvNnNEWWJKLTdGY3hja3VXdTBfM1ZGVjhnZ2Z6VUtwVkw2SGdUYjNPa3RjRm5WMXpERWJvczRJTzFPeHRnc2lJQkk5VG9vdEMxQ09TX0k0d195RnpNTGQ1dFFyTGZObURteG54VVRVNmRPYkxJYW5mRjhrbUpUcjZWdWRyZHFRbWxMaWFGNnhxRG5BbVBodEZfZEhjV0xWSUJaekpaV2w4dXE3TlFvZFduUG9WVVpzMnVxS0tUTWJMQTI4WnB2RFpuM1RGMnNyUng?oc=5",
+      "source": "대외경제정책연구원",
+      "date": "Wed, 25 Nov 2026 00:58:54 GMT"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-11-30T07:20:04+09:00",
+  "updated_at_kst": "2026-11-30T14:10:06+09:00",
   "as_of": "2026-11-30",
   "source": "Trading Economics",
   "source_url": "https://tradingeconomics.com/china/indicators",
@@ -21,13 +21,13 @@
       "label": "비제조업 PMI",
       "label_en": "Non-Mfg PMI",
       "value": 49.7,
-      "previous": 50.2,
+      "previous": 49.7,
       "display": "49.7",
-      "ref": "2026-10",
+      "ref": "2026-11",
       "hint": "발표치 · 기준기간 확인",
       "hint_en": "published actual · reference period shown",
       "source_url": "https://tradingeconomics.com/china/non-manufacturing-pmi",
-      "ref_en": "2026-10"
+      "ref_en": "2026-11"
     },
     {
       "label": "RatingDog 서비스 PMI",
@@ -152,9 +152,9 @@
     {
       "label": "상하이종합지수",
       "label_en": "SSE Composite",
-      "value": 3606.0,
-      "previous": 3477.0,
-      "display": "3,606",
+      "value": 3655.0,
+      "previous": 3606.0,
+      "display": "3,655",
       "ref": "2026-11",
       "hint": "발표치 · 기준기간 확인",
       "hint_en": "published actual · reference period shown",
