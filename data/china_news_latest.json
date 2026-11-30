@@ -1,27 +1,45 @@
 {
-  "run_at_kst": "2026-11-30T14:10:07+09:00",
+  "run_at_kst": "2026-11-30T20:10:08+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
     {
+      "title": "김정은 중국 국빈방문…북중 경제협력 확대·대미 메시지 조율 전망",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0QTdPcFB6c3hhZEU2UzBqVW5SS0FHaGxka3BXQXNOekZ2a3lfOWNDTmFValJLTDdJVXNfeGdQS2htMFVmU2dVM1pmUzgzcy05d1lwQVJVMW9BeExVQUZkQVpUa0ZsbENma1HSAW5BVV95cUxQWkZyQTUxUXJGZ2pPazNSZ0Q2eTR0SVdKSzhRV1VtU3dndGFnNzFJM25mMkNEVzVoaTlDTmpUc2g4SElncmp0OUpvbFRhRjlZRHI5Q2pNZ1V4QWs5VGR6dzNVZWwzY1M1WjBfWEtjQQ?oc=5",
+      "source": "울산매일 - 울산최초, 최고의 조간신문",
+      "date": "Mon, 30 Nov 2026 10:49:12 GMT"
+    },
+    {
+      "title": "“다자무역” 강조한 중국…“한국 기업 대응·협력 모색해야”",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5UN3FlTzd1MGN4dHJ2bXdjeWFrdE5jR0pUOHN1QmZtV3hmWVNoamN0aTBueHE0aTFRVzl5bF94OHZaM0ZFcVN4Y0hHbkdZQ0tEd05lVEdTN2txWHZ0SV9zUnpacUJJTEh6d2RGR2xITm9UTzA?oc=5",
+      "source": "마켓인",
+      "date": "Mon, 30 Nov 2026 08:47:37 GMT"
+    },
+    {
+      "title": "[중국증시-마감] 당국 지원 의지에 큰 폭 상승",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9lUllvZ0JzRmEweTZBeE4zdWZOQVR3T3pzbmNoZFhiZkswZzlRQXhIazBzRVM2eWFVQlFzaXV6RjBtTF9CcE1iSk1xMmJDbGgyLWFWU3hYSTRJWE54M0xIOWppZ3N3dmYzX0RRQ3Budnpvdw?oc=5",
+      "source": "KB Think",
+      "date": "Mon, 30 Nov 2026 07:29:43 GMT"
+    },
+    {
+      "title": "김정은, 시진핑 초청으로 중국 첫 국빈방문…북미대화 앞서 외교적 포석",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFA5UjBLMzBESUZySUpnUWdPMDRmNVgtcDlWcXNXMEZqMS1UcEpQRmVjQ2NRYWI1VTh6Zm4zM0l2SzJCUQ?oc=5",
+      "source": "신문고뉴스",
+      "date": "Mon, 30 Nov 2026 06:45:00 GMT"
+    },
+    {
+      "title": "김정은, 첫 중국 ‘국빈방문’ 임박… 경제협력 중심 북중 전략적 공조 강화 전망",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5iRWJqT1pxLVpQMkN5cXlLeGx6MDJueDJNTWk3ZV9ZTlZVSGx0NXRDeEoxUF9tTGNFdGFUMEk1emY1Mk02blREOEZZTU85UWhhdDJ6NU1sWXdpRlFvZ05oWFNqTG9sb1prUXhz?oc=5",
+      "source": "서울뉴스통신",
+      "date": "Mon, 30 Nov 2026 05:47:00 GMT"
+    },
+    {
       "title": "미국 매체: 중국은 어떻게 해냈나? 31편의 글이 '중국 해독'",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OQWlkRE9KM205dWRpdHEwckFEUGNYRnpsLTkzMzNUUjl0YjJyTE9ZMFFGb1FqUDlqNEg0R2FUUGZTeGtLaWN3MUVvT045dE1ZX3IzZFI0MFYxMXp4ZVJEdGJkNW9RdjM2SGc?oc=5",
       "source": "www.cn-insight.kr",
       "date": "Mon, 30 Nov 2026 02:54:40 GMT"
-    },
-    {
-      "title": "김정은, 베이징서 시진핑 만날듯…상하이·칭다오 방문 가능성도",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45WW5YbEJzRHNuNlZSOURybEJOYkRhUFdaamEyM0otSmVXYmRiUzVSMWhBbzR2Ty1Eb2tobm5NUFFoSkd2LVNjZXFqY1hrSk8yY3R1bU11bXNxVnPSAWBBVV95cUxNS1lEUVdaMGZKVmdGUWhQb3ZDeTF4eVV0V2Naa2NjT3lEbk5QcjFfLVZlR0pVRjVmSzBHcTJXeU1kcVFScVRyYW5JTUphUHFPNXY3ZUVPR3FMOUNneTVoUHc?oc=5",
-      "source": "연합뉴스",
-      "date": "Mon, 30 Nov 2026 02:22:56 GMT"
-    },
-    {
-      "title": "[김정은 방중 배경및 전망] 북중 밀착 넘어 북미·핵·경제 협력 논의 주목",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9fbUg5YnJyRWNaYWl5VFJZbm5YQ0JLYnRSNUxoTlQyeGtHX0w1amMzWnp1aV92VmZKdHdIQjc1QU1uNFRjZVFES3c0ZTVoR050Slp5NDZsUU9oY2ln?oc=5",
-      "source": "뉴스핌",
-      "date": "Mon, 30 Nov 2026 02:17:00 GMT"
     },
     {
       "title": "중국, 11월 제조업 PMI 49.4⋯2개월째 위축",
@@ -36,12 +54,6 @@
       "date": "Mon, 30 Nov 2026 01:31:48 GMT"
     },
     {
-      "title": "[속보] 北 “김정은, 시진핑 초청에 곧 중국 방문”",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0THA4V1RZWFU4eTZfcVY2YVJ2LXoxdEJMWVY4NGFaMkNDZXBFakJ0YnhSeUNXY1lJdy03MTRmODk0MmZOcXpGV2o4d083RV9tVmdCVWtB?oc=5",
-      "source": "헤럴드경제",
-      "date": "Mon, 30 Nov 2026 01:20:04 GMT"
-    },
-    {
       "title": "\"차라리 폭스바겐을 중국에 팔자\"…독일 자동차 산업의 위기",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ENWFzWTFDRzBpVlUwYWNnZmg0aUpOZ19vYzRTUWJVX2dPZGxKRTBmRXlmalA0Uy1Uanc3SDFqZ1hPX3FaemdCRUk0OWdjQTZVQU50ejI1NzlJb2RPYUlyLXVUTjU5d3c1Q2c?oc=5",
       "source": "뉴스버스",
@@ -54,12 +66,6 @@
       "date": "Sun, 29 Nov 2026 23:17:50 GMT"
     },
     {
-      "title": "한국 - 중국, 경제·통상 분야 적극 협력!",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFZ3hpeEFBanRKWFhEYWFlUE5peGppbXdTbWRUY3RUeDlJNVZ6M1dPMWVELUEtQmdBaHozLVZVZ0tYak9MN1h2VDZ3OVNLenlzSDNJZ0dOOG1Nd1JmS25Dd1F6MTZCTlB2LWlDTw?oc=5",
-      "source": "대한민국 정책브리핑",
-      "date": "Sat, 28 Nov 2026 23:09:45 GMT"
-    },
-    {
       "title": "[경제산책] ‘중국 충격’으로 몸살 앓는 세계경제",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HTUtIVGtyS19zYW5FbUQ4WEpnSVJoTzRWelFZTGl4d2FRcVktSlBmakZ2WnFPTUNKaWs2RUNaNG9tMGdCSXhwd0t2RUVfM3V4TGNpMEhXY0VNZw?oc=5",
       "source": "농민신문",
@@ -70,12 +76,6 @@
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBGUjlXLWZBOGpBbWxVangxZC1LeDg5bExSVFZuUlBqdWc5dF83bWQwVWVyMnRLcjZESEJwU0hVY1pKcjMwREVjUnJqWGtlSnY4dUNJUg?oc=5",
       "source": ":: 위즈경제 ::",
       "date": "Thu, 26 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "title": "기본연구보고서 중국경제 중장기 성장 전망과 성장구조 변화에 대한 연구 경제성장 경제전망",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSkc1V2hQMm81MjVHemtKb1dYUEFvNnNEWWJKLTdGY3hja3VXdTBfM1ZGVjhnZ2Z6VUtwVkw2SGdUYjNPa3RjRm5WMXpERWJvczRJTzFPeHRnc2lJQkk5VG9vdEMxQ09TX0k0d195RnpNTGQ1dFFyTGZObURteG54VVRVNmRPYkxJYW5mRjhrbUpUcjZWdWRyZHFRbWxMaWFGNnhxRG5BbVBodEZfZEhjV0xWSUJaekpaV2w4dXE3TlFvZFduUG9WVVpzMnVxS0tUTWJMQTI4WnB2RFpuM1RGMnNyUng?oc=5",
-      "source": "대외경제정책연구원",
-      "date": "Wed, 25 Nov 2026 00:58:54 GMT"
     }
   ]
 }

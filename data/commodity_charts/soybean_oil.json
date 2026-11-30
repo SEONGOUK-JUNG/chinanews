@@ -2,8 +2,8 @@
   "id": "soybean_oil",
   "name": "대두유",
   "unit": "CNY/t",
-  "updated_at_kst": "2026-11-27T20:10:43+09:00",
-  "count": 161,
+  "updated_at_kst": "2026-11-30T20:10:55+09:00",
+  "count": 162,
   "candles": [
     {
       "time": "2025-01-01",
@@ -648,6 +648,10 @@
     {
       "time": "2026-11-27",
       "value": 8718.01
+    },
+    {
+      "time": "2026-11-30",
+      "value": 8792.18
     }
   ],
   "history_note": "Pre-2026-05: monthly observations (month-start/end). From late May 2026: daily.",
