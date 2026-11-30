@@ -1,51 +1,39 @@
 {
-  "run_at_kst": "2026-11-30T20:10:08+09:00",
+  "run_at_kst": "2026-12-01T07:20:06+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
     {
-      "title": "김정은 중국 국빈방문…북중 경제협력 확대·대미 메시지 조율 전망",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0QTdPcFB6c3hhZEU2UzBqVW5SS0FHaGxka3BXQXNOekZ2a3lfOWNDTmFValJLTDdJVXNfeGdQS2htMFVmU2dVM1pmUzgzcy05d1lwQVJVMW9BeExVQUZkQVpUa0ZsbENma1HSAW5BVV95cUxQWkZyQTUxUXJGZ2pPazNSZ0Q2eTR0SVdKSzhRV1VtU3dndGFnNzFJM25mMkNEVzVoaTlDTmpUc2g4SElncmp0OUpvbFRhRjlZRHI5Q2pNZ1V4QWs5VGR6dzNVZWwzY1M1WjBfWEtjQQ?oc=5",
-      "source": "울산매일 - 울산최초, 최고의 조간신문",
-      "date": "Mon, 30 Nov 2026 10:49:12 GMT"
+      "title": "중국 경제의 ‘3대 동력원’, 어떻게 거대한 에너지를 뿜어내나?",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kTGMwZmNHR1FMYldMU01fWUtkUENJaUNWNmtCQVhSMFFudEpkWlBEaW5nMFY0ZzJWb21jSHNNT3pmX0lmT3BxYU56SVF5WFc5VlRCZTN1aDc1MTk0Unl0YlBMTDZQbXJ4bnc?oc=5",
+      "source": "www.cn-insight.kr",
+      "date": "Mon, 30 Nov 2026 22:11:33 GMT"
+    },
+    {
+      "title": "중국 때리던 미국, 동맹·우호국 ‘경제주권’까지 겨눴다 [양정대의 전쟁(錢爭)외교 시대]",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzdjk2b214Zjd4Y2haaGF0R20wc19vdHA4QXlCSDdJVWxnZWFra2E5NHNOeXg0NWxwRDREeFBzdTAtanBkeURuZEFNM0FOTkx3VlA5cWdHbjdqQUV1OFlxaGQxMF9DNTA3ODlyZXdn0gFzQVVfeXFMUHpQY2tlaFl0bnZVTVNUTE1XUUFWTnhqdFVaR1NxQ1E4S3BWT0VhWFhLX0xta2loSnNwRkhUNmNxbFF2TWVRUzZPVTVhb1F0LVZldGttWmZ3R2h4Q0R2M1VoNmdYcjZ2UzJjSVpqZGNubWxVVQ?oc=5",
+      "source": "한국일보",
+      "date": "Mon, 30 Nov 2026 19:30:00 GMT"
+    },
+    {
+      "title": "시진핑의 이유 있는 푸대접 [중국 군사굴기]",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xWDIwamNCZ3NxaWJxa0wtY0NZeFQySjdfSGZsWk5kWGJwX0lOS2ZrUHJfdnJoWWxvN2tER0UwaXBMOTJmaU9LcmZHYTVGNXY3Mm5TUHQyTFRxWHZfajFpcTBqS2Zrem9YWWtN?oc=5",
+      "source": "주간조선",
+      "date": "Mon, 30 Nov 2026 19:00:00 GMT"
+    },
+    {
+      "title": "북, 미-중 경쟁 속 ‘중국편 서겠다’ 과시…경협 강화도 예고",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QTGVJTURwR3FQcFBhMmx5UTgxMnU5RFF5QlQ0T2pvMEVEdzJSNHdlWUhLNHBDZFBqek9JMThpQkVSNWN5S1FQblNaV3l3X0lJaUJDMDVIUmtFNElNUzBGaWRxbnhncjZnQjQxejc1bGVCclRt?oc=5",
+      "source": "한겨레",
+      "date": "Mon, 30 Nov 2026 11:44:00 GMT"
     },
     {
       "title": "“다자무역” 강조한 중국…“한국 기업 대응·협력 모색해야”",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5UN3FlTzd1MGN4dHJ2bXdjeWFrdE5jR0pUOHN1QmZtV3hmWVNoamN0aTBueHE0aTFRVzl5bF94OHZaM0ZFcVN4Y0hHbkdZQ0tEd05lVEdTN2txWHZ0SV9zUnpacUJJTEh6d2RGR2xITm9UTzA?oc=5",
       "source": "마켓인",
       "date": "Mon, 30 Nov 2026 08:47:37 GMT"
-    },
-    {
-      "title": "[중국증시-마감] 당국 지원 의지에 큰 폭 상승",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9lUllvZ0JzRmEweTZBeE4zdWZOQVR3T3pzbmNoZFhiZkswZzlRQXhIazBzRVM2eWFVQlFzaXV6RjBtTF9CcE1iSk1xMmJDbGgyLWFWU3hYSTRJWE54M0xIOWppZ3N3dmYzX0RRQ3Budnpvdw?oc=5",
-      "source": "KB Think",
-      "date": "Mon, 30 Nov 2026 07:29:43 GMT"
-    },
-    {
-      "title": "김정은, 시진핑 초청으로 중국 첫 국빈방문…북미대화 앞서 외교적 포석",
-      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFA5UjBLMzBESUZySUpnUWdPMDRmNVgtcDlWcXNXMEZqMS1UcEpQRmVjQ2NRYWI1VTh6Zm4zM0l2SzJCUQ?oc=5",
-      "source": "신문고뉴스",
-      "date": "Mon, 30 Nov 2026 06:45:00 GMT"
-    },
-    {
-      "title": "김정은, 첫 중국 ‘국빈방문’ 임박… 경제협력 중심 북중 전략적 공조 강화 전망",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5iRWJqT1pxLVpQMkN5cXlLeGx6MDJueDJNTWk3ZV9ZTlZVSGx0NXRDeEoxUF9tTGNFdGFUMEk1emY1Mk02blREOEZZTU85UWhhdDJ6NU1sWXdpRlFvZ05oWFNqTG9sb1prUXhz?oc=5",
-      "source": "서울뉴스통신",
-      "date": "Mon, 30 Nov 2026 05:47:00 GMT"
-    },
-    {
-      "title": "미국 매체: 중국은 어떻게 해냈나? 31편의 글이 '중국 해독'",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OQWlkRE9KM205dWRpdHEwckFEUGNYRnpsLTkzMzNUUjl0YjJyTE9ZMFFGb1FqUDlqNEg0R2FUUGZTeGtLaWN3MUVvT045dE1ZX3IzZFI0MFYxMXp4ZVJEdGJkNW9RdjM2SGc?oc=5",
-      "source": "www.cn-insight.kr",
-      "date": "Mon, 30 Nov 2026 02:54:40 GMT"
-    },
-    {
-      "title": "중국, 11월 제조업 PMI 49.4⋯2개월째 위축",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5CN3o3ekZYcDNLMnZSQkdaQVJ0a0hPM1hrQ2c2WU1wS3VudmJFZUhXN1c1ZGJlT1lWQ1NhRHktelNGeEtnb0JKUWFka2RZZ090NEU4ag?oc=5",
-      "source": "이투데이",
-      "date": "Mon, 30 Nov 2026 02:16:00 GMT"
     },
     {
       "title": "[한동균 칼럼] 중국경제, 서로 다른 성장의 속도",
@@ -66,6 +54,12 @@
       "date": "Sun, 29 Nov 2026 23:17:50 GMT"
     },
     {
+      "title": "한국 - 중국, 경제·통상 분야 적극 협력!",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFZ3hpeEFBanRKWFhEYWFlUE5peGppbXdTbWRUY3RUeDlJNVZ6M1dPMWVELUEtQmdBaHozLVZVZ0tYak9MN1h2VDZ3OVNLenlzSDNJZ0dOOG1Nd1JmS25Dd1F6MTZCTlB2LWlDTw?oc=5",
+      "source": "대한민국 정책브리핑",
+      "date": "Sat, 28 Nov 2026 23:09:45 GMT"
+    },
+    {
       "title": "[경제산책] ‘중국 충격’으로 몸살 앓는 세계경제",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HTUtIVGtyS19zYW5FbUQ4WEpnSVJoTzRWelFZTGl4d2FRcVktSlBmakZ2WnFPTUNKaWs2RUNaNG9tMGdCSXhwd0t2RUVfM3V4TGNpMEhXY0VNZw?oc=5",
       "source": "농민신문",
@@ -76,6 +70,12 @@
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBGUjlXLWZBOGpBbWxVangxZC1LeDg5bExSVFZuUlBqdWc5dF83bWQwVWVyMnRLcjZESEJwU0hVY1pKcjMwREVjUnJqWGtlSnY4dUNJUg?oc=5",
       "source": ":: 위즈경제 ::",
       "date": "Thu, 26 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "기본연구보고서 중국경제 중장기 성장 전망과 성장구조 변화에 대한 연구 경제성장 경제전망",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSkc1V2hQMm81MjVHemtKb1dYUEFvNnNEWWJKLTdGY3hja3VXdTBfM1ZGVjhnZ2Z6VUtwVkw2SGdUYjNPa3RjRm5WMXpERWJvczRJTzFPeHRnc2lJQkk5VG9vdEMxQ09TX0k0d195RnpNTGQ1dFFyTGZObURteG54VVRVNmRPYkxJYW5mRjhrbUpUcjZWdWRyZHFRbWxMaWFGNnhxRG5BbVBodEZfZEhjV0xWSUJaekpaV2w4dXE3TlFvZFduUG9WVVpzMnVxS0tUTWJMQTI4WnB2RFpuM1RGMnNyUng?oc=5",
+      "source": "대외경제정책연구원",
+      "date": "Wed, 25 Nov 2026 00:58:54 GMT"
     }
   ]
 }
