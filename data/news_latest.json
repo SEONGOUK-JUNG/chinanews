@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-12-01T07:20:06+09:00",
+  "run_at_kst": "2026-12-01T10:10:08+09:00",
   "schema_version": "1.0",
   "sources": [
     "mining.com",
@@ -7,6 +7,30 @@
   ],
   "count": 14,
   "items": [
+    {
+      "title": "Global Central Banks Hike Interest Rates Amid High Energy Prices",
+      "link": "https://oilprice.com/Energy/Oil-Prices/Global-Central-Banks-Hike-Interest-Rates-Amid-High-Energy-Prices.html",
+      "source": "OilPrice",
+      "date": "Mon, 30 Nov 2026 19:00:00 -0600"
+    },
+    {
+      "title": "Glomar Minerals strikes deal with Cobalt Blue on processing technology, refinery",
+      "link": "https://www.mining.com/glomar-minerals-strikes-deal-with-cobalt-blue-on-processing-technology-refinery/",
+      "source": "mining.com",
+      "date": "Tue, 01 Dec 2026 00:17:31 +0000"
+    },
+    {
+      "title": "El Niño Is Spoiling the Party for Natural Gas Bulls",
+      "link": "https://oilprice.com/Energy/Energy-General/El-Nio-Is-Spoiling-the-Party-for-Natural-Gas-Bulls.html",
+      "source": "OilPrice",
+      "date": "Mon, 30 Nov 2026 18:00:00 -0600"
+    },
+    {
+      "title": "Big Oil Turns Electricity Supplier to Big Tech",
+      "link": "https://oilprice.com/Energy/Energy-General/Big-Oil-Turns-Electricity-Supplier-to-Big-Tech.html",
+      "source": "OilPrice",
+      "date": "Mon, 30 Nov 2026 17:00:00 -0600"
+    },
     {
       "title": "Corn Farmers Want More Ethanol in Your Gas. Refiners Say You'll Pay for It",
       "link": "https://oilprice.com/Alternative-Energy/Biofuels/Corn-Farmers-Want-More-Ethanol-in-Your-Gas-Refiners-Say-Youll-Pay-for-It.html",
@@ -24,6 +48,12 @@
       "link": "https://oilprice.com/Energy/Crude-Oil/How-Baghdad-Just-Killed-Kurdistans-Oil-Dream-And-Why-Trump-Allowed-It.html",
       "source": "OilPrice",
       "date": "Mon, 30 Nov 2026 14:00:00 -0600"
+    },
+    {
+      "title": "Argentina’s state energy company to build $24 billion LNG project",
+      "link": "https://www.mining.com/argentinas-state-energy-company-to-build-24-billion-lng-project/",
+      "source": "mining.com",
+      "date": "Mon, 30 Nov 2026 19:44:27 +0000"
     },
     {
       "title": "Iraqi Panel Targets Kurdish Government, Oil Firms and Barzani's Son",
@@ -44,24 +74,6 @@
       "date": "Mon, 30 Nov 2026 18:55:06 +0000"
     },
     {
-      "title": "UK National Grid Plans $15.7 Billion Investment in Power Distribution",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/UK-National-Grid-Plans-157-Billion-Investment-in-Power-Distribution.html",
-      "source": "OilPrice",
-      "date": "Mon, 30 Nov 2026 12:30:00 -0600"
-    },
-    {
-      "title": "Iraq Threatens to Quit OPEC After Fresh Dispute Over Oil Production Quotas",
-      "link": "https://oilprice.com/Energy/Crude-Oil/Iraq-Threatens-to-Quit-OPEC-After-Fresh-Dispute-Over-Oil-Production-Quotas.html",
-      "source": "OilPrice",
-      "date": "Mon, 30 Nov 2026 12:00:00 -0600"
-    },
-    {
-      "title": "Niger Strips China’s CNPC of Undeveloped Oil Fields",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Niger-Strips-Chinas-CNPC-of-Undeveloped-Oil-Fields.html",
-      "source": "OilPrice",
-      "date": "Mon, 30 Nov 2026 11:30:00 -0600"
-    },
-    {
       "title": "Greenland Mines doubles Sarfartoq exploration footprint",
       "link": "https://www.mining.com/greenland-mines-doubles-sarfartoq-exploration-footprint/",
       "source": "mining.com",
@@ -78,18 +90,6 @@
       "link": "https://www.mining.com/caravel-study-puts-copper-projects-cost-at-1-8b/",
       "source": "mining.com",
       "date": "Mon, 30 Nov 2026 14:01:24 +0000"
-    },
-    {
-      "title": "Norway won’t block ACG’s $220 million Nussir copper deal",
-      "link": "https://www.mining.com/norway-wont-block-acgs-220m-nussir-copper-deal/",
-      "source": "mining.com",
-      "date": "Mon, 30 Nov 2026 14:01:00 +0000"
-    },
-    {
-      "title": "Anglo American completes $3.9 billion deal for steelmaking coal business in Australia",
-      "link": "https://www.mining.com/anglo-american-completes-3-9-billion-deal-for-steelmaking-coal-business-in-australia/",
-      "source": "mining.com",
-      "date": "Mon, 30 Nov 2026 12:49:04 +0000"
     }
   ]
 }
