@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-12-01T10:10:08+09:00",
+  "run_at_kst": "2026-12-01T20:10:08+09:00",
   "schema_version": "1.0",
   "sources": [
     "mining.com",
@@ -7,6 +7,30 @@
   ],
   "count": 14,
   "items": [
+    {
+      "title": "Rystad Warns of Massive 5 Million Bpd Oil Glut in 2027",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Rystad-Warns-of-Massive-5-Million-Bpd-Oil-Glut-in-2027.html",
+      "source": "OilPrice",
+      "date": "Tue, 01 Dec 2026 04:00:00 -0600"
+    },
+    {
+      "title": "Asia’s Crude Oil Imports Hit Record High as Middle Eastern Shipments Rebound",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Asias-Crude-Oil-Imports-Hit-Record-High-as-Middle-Eastern-Shipments-Rebound.html",
+      "source": "OilPrice",
+      "date": "Tue, 01 Dec 2026 02:45:00 -0600"
+    },
+    {
+      "title": "Iraq Rules Out OPEC Exit Despite Dispute Over Oil Production Quotas",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Rules-Out-OPEC-Exit-Despite-Dispute-Over-Oil-Production-Quotas.html",
+      "source": "OilPrice",
+      "date": "Tue, 01 Dec 2026 01:30:00 -0600"
+    },
+    {
+      "title": "Oil Prices Climb as Iran Intensifies Attacks on Tankers",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Climb-as-Iran-Intensifies-Attacks-on-Tankers.html",
+      "source": "OilPrice",
+      "date": "Tue, 01 Dec 2026 00:00:00 -0600"
+    },
     {
       "title": "Global Central Banks Hike Interest Rates Amid High Energy Prices",
       "link": "https://oilprice.com/Energy/Oil-Prices/Global-Central-Banks-Hike-Interest-Rates-Amid-High-Energy-Prices.html",
@@ -38,34 +62,10 @@
       "date": "Mon, 30 Nov 2026 16:00:00 -0600"
     },
     {
-      "title": "Houthis Submit New Peace Proposal to Saudi Arabia Through Oman",
-      "link": "https://oilprice.com/Geopolitics/Middle-East/Houthis-Submit-New-Peace-Proposal-to-Saudi-Arabia-Through-Oman.html",
-      "source": "OilPrice",
-      "date": "Mon, 30 Nov 2026 15:00:00 -0600"
-    },
-    {
-      "title": "How Baghdad Just Killed Kurdistan’s Oil Dream -- And Why Trump Allowed It",
-      "link": "https://oilprice.com/Energy/Crude-Oil/How-Baghdad-Just-Killed-Kurdistans-Oil-Dream-And-Why-Trump-Allowed-It.html",
-      "source": "OilPrice",
-      "date": "Mon, 30 Nov 2026 14:00:00 -0600"
-    },
-    {
       "title": "Argentina’s state energy company to build $24 billion LNG project",
       "link": "https://www.mining.com/argentinas-state-energy-company-to-build-24-billion-lng-project/",
       "source": "mining.com",
       "date": "Mon, 30 Nov 2026 19:44:27 +0000"
-    },
-    {
-      "title": "Iraqi Panel Targets Kurdish Government, Oil Firms and Barzani's Son",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Iraqi-Panel-Targets-Kurdish-Government-Oil-Firms-and-Barzanis-Son.html",
-      "source": "OilPrice",
-      "date": "Mon, 30 Nov 2026 13:30:00 -0600"
-    },
-    {
-      "title": "China’s Push for Central Asian Connectivity Gains Speed",
-      "link": "https://oilprice.com/Energy/Energy-General/Chinas-Push-for-Central-Asian-Connectivity-Gains-Speed.html",
-      "source": "OilPrice",
-      "date": "Mon, 30 Nov 2026 13:00:00 -0600"
     },
     {
       "title": "Cornish Lithium taps Lilac Solutions’ extraction technology for UK project",

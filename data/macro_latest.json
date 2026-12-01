@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-12-01T10:10:05+09:00",
+  "updated_at_kst": "2026-12-01T20:10:05+09:00",
   "as_of": "2026-12-01",
   "source": "Trading Economics",
   "source_url": "https://tradingeconomics.com/china/indicators",
@@ -8,14 +8,14 @@
     {
       "label": "RatingDog 제조업 PMI",
       "label_en": "RatingDog Manufacturing PMI",
-      "value": 52.0,
-      "previous": 52.1,
-      "display": "52.0",
-      "ref": "2026-10",
+      "value": 51.6,
+      "previous": 52.0,
+      "display": "51.6",
+      "ref": "2026-11",
       "hint": "발표치 · 기준기간 확인",
       "hint_en": "published actual · reference period shown",
       "source_url": "https://tradingeconomics.com/china/manufacturing-pmi",
-      "ref_en": "2026-10"
+      "ref_en": "2026-11"
     },
     {
       "label": "비제조업 PMI",
@@ -107,11 +107,11 @@
       "value": 7.5,
       "previous": 7.5,
       "display": "7.50%",
-      "ref": "2026-10",
+      "ref": "2026-11",
       "hint": "발표치 · 기준기간 확인",
       "hint_en": "published actual · reference period shown",
       "source_url": "https://tradingeconomics.com/china/cash-reserve-ratio",
-      "ref_en": "2026-10"
+      "ref_en": "2026-11"
     },
     {
       "label": "무역수지",
@@ -140,9 +140,9 @@
     {
       "label": "USD/CNY",
       "label_en": "USD/CNY",
-      "value": 6.65,
+      "value": 6.66,
       "previous": 6.65,
-      "display": "6.65",
+      "display": "6.66",
       "ref": "2026-12",
       "hint": "발표치 · 기준기간 확인",
       "hint_en": "published actual · reference period shown",
@@ -152,14 +152,14 @@
     {
       "label": "상하이종합지수",
       "label_en": "SSE Composite",
-      "value": 3674.0,
-      "previous": 3606.0,
-      "display": "3,674",
-      "ref": "2026-11",
+      "value": 3653.0,
+      "previous": 3674.0,
+      "display": "3,653",
+      "ref": "2026-12",
       "hint": "발표치 · 기준기간 확인",
       "hint_en": "published actual · reference period shown",
       "source_url": "https://tradingeconomics.com/china/stock-market",
-      "ref_en": "2026-11"
+      "ref_en": "2026-12"
     }
   ]
 }

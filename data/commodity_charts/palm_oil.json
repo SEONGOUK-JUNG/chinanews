@@ -2,8 +2,8 @@
   "id": "palm_oil",
   "name": "팜오일",
   "unit": "CNY/t",
-  "updated_at_kst": "2026-11-30T20:10:55+09:00",
-  "count": 162,
+  "updated_at_kst": "2026-12-01T20:10:49+09:00",
+  "count": 163,
   "candles": [
     {
       "time": "2025-01-01",
@@ -652,6 +652,10 @@
     {
       "time": "2026-11-30",
       "value": 8451.39
+    },
+    {
+      "time": "2026-12-01",
+      "value": 8355.17
     }
   ],
   "history_note": "Pre-2026-05: monthly observations (month-start/end). From late May 2026: daily.",

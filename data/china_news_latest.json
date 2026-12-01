@@ -1,51 +1,57 @@
 {
-  "run_at_kst": "2026-12-01T10:10:08+09:00",
+  "run_at_kst": "2026-12-01T20:10:08+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
     {
-      "title": "'숙청정치'에 얼어붙은 中관료 사회...\"시진핑에 나쁜 소식 숨기고 성과 꾸며\" [이석우의 차이나24]",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZX3hqQ3ZTbTczcWtPay1RY1dnblE4aFhtdHh3dlVYSEY3S0VMVXZIelNIMjhWQWM4azgxWVlRcksxMU43cWp6ZTFFb3pYc25pMUlOWGRHeW1GZw?oc=5",
-      "source": "파이낸셜뉴스",
-      "date": "Tue, 01 Dec 2026 00:35:58 GMT"
+      "title": "중국 CCTV \"김정은-시진핑 북중 정상회담 진행 중\"",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAtZ1hvTFZGQW1ZSWU3TjNxNW1WTUJJYmdDYlFJQ3FlRldYX01YTXVuaUNvd0JYRURfR3lMR1dKY3JrRS1EZ0s0M3hEUzV5OFQ3WGdYQjlTQUwwQzRNRzQ3d0ZnWXkzSE9vR2NtN1dhdw?oc=5",
+      "source": "YTN",
+      "date": "Tue, 01 Dec 2026 09:20:00 GMT"
     },
     {
-      "title": "중국, 은행 비용 절감을 위해 은행간 예금 금리 인하",
-      "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxObHhORkpFQVJ3Y2txVjBjQkVWbTN4eENsV0dyZGNUbHV5cVdjUE1LcW4ydGNuLW5SN2ZTaXFiLVV6UE94bl9lZWNWZ1gxZ3N1eDNhNzA1QnNYd3RaOVNhQzB6LXlydGVxemxHaHRNVkN2UHk2dlVlYzM4TXFwakI1QVBSc1ZXZEtXaC1xQlh5VG02RHlURUlOejJZenFGY1RNbnZvSjh1VV9aTjlzTm16UVZjbFFISkhkaTdvUS15SmdCZ2h2NW1zcFVxYWwtbXV5anluUndKOEtkYkIyVWlwMjg4WXk5dVFidmR1UUppLUc3TmpPeTl0Qzc4dlh4Z1pLckpGWlZhM3dBaXZyREl0N0s5ZHBYXzVzZ2tacHRyRDRwallPLTRGdlpoYUxuWnVBMkZ0ZkF6T19SSUtOSEdTNHdrRGZTRXp3X2FFN2lNWkhwQQ?oc=5",
-      "source": "IDNFinancials",
-      "date": "Tue, 01 Dec 2026 00:20:00 GMT"
+      "title": "[AI로 읽는 경제] 중국 겨냥한 'EU 수입 규제'…한국차 수출 제동 걸리나",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1PdkV3NXJWNDd0MnZzUVZVY3ZRSmc1cmRING5hMHlCQVQ1am9nMGU1NFVnS19YM08zNVpQRjdmWmdpM1FMZFBVdjZLZ2pXei0zdU1xbXY2UUUyYUw1?oc=5",
+      "source": "뉴스핌",
+      "date": "Tue, 01 Dec 2026 08:31:00 GMT"
     },
     {
-      "title": "미, 미중 정상회담 2주 앞 자국 기업들에 ‘중국 사업 주의보’",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAxamk3eS1CREg5S2I4eU1XQ01QMVFyS24wREthdzhueS0tblpoYkJTMURGTXFiNWp5bVNoWnRnOXBPQjFJNm90ZGlnUjdHSmVFbTVQWjE2ZUdyYk85NkxUeEYwNEw4czFYYV9ja3d1MA?oc=5",
-      "source": "한겨레",
-      "date": "Tue, 01 Dec 2026 00:13:00 GMT"
+      "title": "중국 경제 살아나면 세계 물가가 뛴다…BIS의 경고 [김주완의 글로벌머니 X파일]",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PbGg1SExRMG1yckJmenRJNXlVWnM5R0hjWDAzZm9FaGVnR1ZHNlVNb0x3b3k2cXBvdGlQbzZmSW1wbU5EMk11MFdtUDlDZGZPakFFcmQtRTFEZw?oc=5",
+      "source": "한국경제",
+      "date": "Tue, 01 Dec 2026 08:00:05 GMT"
     },
     {
-      "title": "중국 경제의 ‘3대 동력원’, 어떻게 거대한 에너지를 뿜어내나?",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kTGMwZmNHR1FMYldMU01fWUtkUENJaUNWNmtCQVhSMFFudEpkWlBEaW5nMFY0ZzJWb21jSHNNT3pmX0lmT3BxYU56SVF5WFc5VlRCZTN1aDc1MTk0Unl0YlBMTDZQbXJ4bnc?oc=5",
-      "source": "www.cn-insight.kr",
-      "date": "Mon, 30 Nov 2026 22:11:33 GMT"
+      "title": "중국 제조업 경기 두 달 연속 위축…내수 부진에 경기 회복세 둔화",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBURUZGMjdxQk9BcnpCUGc4VUQ1elJ4SXdneUoyY0xRbHF6cHBqQnlhNzJFc1dZLVI1M3I5R29LcTVqZGFYZlBWQlh1UzhrR0RsMTZwcEk5LVFFcXcyTEtN?oc=5",
+      "source": "헬로티",
+      "date": "Tue, 01 Dec 2026 07:53:18 GMT"
     },
     {
-      "title": "한중문화경제교류협회, 중국 문화산업계와 협력 접점 넓혀…박태성 회장 전국 대회 초청",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zdWxUNzNtaFFfQUluaURDcVphZkFnTUt2b3NxbjRxMjNmaXVjTFNFZDdzTU9ELUU2eUpLY3kzay1sajFkVEtPSjhhNy12cmF6WV9qa0E2WEllZng5em1GcHMxb2VwWjZBZFA1V0VQNA?oc=5",
-      "source": "서프라이즈뉴스",
-      "date": "Mon, 30 Nov 2026 20:27:57 GMT"
+      "title": "해외 진출 독려하던 중국의 '변심', 한국에 주는 시사점",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QLTl0LXU4ME9CVEhtb21oQ1VoN01QTzRMaEJoRkVZQXpYNEFqQjB4TnpSdEFOOFU3eGRDU0RjTUJobjM0a2tKM1lxSUlOOU5CejlwRlV0RWozSVJmRkVBbTJncXVFT21Say14VnNXdGRXamVXUTdv0gF0QVVfeXFMUFcxV09wY0QwUm1JdEZnQkJnS3VQa1ptWjgwQXU1U1FsMl9BdHhPZm9HbnYzcThBdmZMU3Iyc000V2Ffaks1RzNRMEpWRGZpOUNSUEp0dzBEdnREMVR4eGRLLVhRVWRqNWVuc19PcTItTVRRb0w?oc=5",
+      "source": "OhmyNews",
+      "date": "Tue, 01 Dec 2026 07:31:00 GMT"
     },
     {
-      "title": "중국 때리던 미국, 동맹·우호국 ‘경제주권’까지 겨눴다 [양정대의 전쟁(錢爭)외교 시대]",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzdjk2b214Zjd4Y2haaGF0R20wc19vdHA4QXlCSDdJVWxnZWFra2E5NHNOeXg0NWxwRDREeFBzdTAtanBkeURuZEFNM0FOTkx3VlA5cWdHbjdqQUV1OFlxaGQxMF9DNTA3ODlyZXdn0gFzQVVfeXFMUHpQY2tlaFl0bnZVTVNUTE1XUUFWTnhqdFVaR1NxQ1E4S3BWT0VhWFhLX0xta2loSnNwRkhUNmNxbFF2TWVRUzZPVTVhb1F0LVZldGttWmZ3R2h4Q0R2M1VoNmdYcjZ2UzJjSVpqZGNubWxVVQ?oc=5",
-      "source": "한국일보",
-      "date": "Mon, 30 Nov 2026 19:30:00 GMT"
+      "title": "[포커스] 北 김정은, 첫 중국 국빈 방문‥가장 먼저 누구 만나나?",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBLX1lseDQ1akhGVWNNYUhEVjRuTzJpUGI1dVpKRHc5STc1b3YyZndRSVc0SlU4cERJTkJlUW5fWV9XUTlpVFkxX3NWMGdMNGRXVXl5UTU3RlNRTU9WaGhtb1B3SEM4U05kV0tJR2c3NV9ZNlB1NE5KT9IBeEFVX3lxTFBuSHpPZGxpaGJBT2ZqRktUY19MdnBMYzFWMFQ5X1JnWXp1NXJ5SzBlc1M2N3pjN1pGcWtBd1RyeUw4ejZUX1c2aWh2YVVSbUsyWXJOMGhjR3dVbERxeGUyZFRfLVMwZGowZTZDeGxyYUpmS3VheW9seQ?oc=5",
+      "source": "MBC 뉴스",
+      "date": "Tue, 01 Dec 2026 06:06:28 GMT"
     },
     {
-      "title": "시진핑의 이유 있는 푸대접 [중국 군사굴기]",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xWDIwamNCZ3NxaWJxa0wtY0NZeFQySjdfSGZsWk5kWGJwX0lOS2ZrUHJfdnJoWWxvN2tER0UwaXBMOTJmaU9LcmZHYTVGNXY3Mm5TUHQyTFRxWHZfajFpcTBqS2Zrem9YWWtN?oc=5",
-      "source": "주간조선",
-      "date": "Mon, 30 Nov 2026 19:00:00 GMT"
+      "title": "미중 정상회담 앞둔 美 경고 중국 사업 리스크 커졌다",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LWXlFblk5V2w5RGpiOGJKa0R1RTdHbjlZOUpLSnlfdWFDR0dOWlprRzRyWmpqNzlCaEkzeWo2MWdDVC11WWx6Z014YkNDLTVEYzZrdFAxV2FFQdIBWEFVX3lxTFBIVEZVUWFvM0JqNkhOZXZ1YmJfOEJYZ1ZELU9DT0V5b29NZ3VneFZ4QWhVLVBOdFlVM3pQM3RZSmVWaHFsZmpHWFBtcV9sOHhMeTJaRTNJa2E?oc=5",
+      "source": "아주경제",
+      "date": "Tue, 01 Dec 2026 05:33:15 GMT"
+    },
+    {
+      "title": "美, 미중정상회담 앞두고 자국 기업에 ‘중국 주의보’",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5tYjZqN2stSFNvWWZLXzVyRGRBb1lnQmJBWUlhbVpWU3hTTGczX2h2WXhnT21DMGFSejVtSnU3NWhENDAyT19RUTkwbjVmY2hOX2xvcmln?oc=5",
+      "source": "헤럴드경제",
+      "date": "Tue, 01 Dec 2026 00:49:13 GMT"
     },
     {
       "title": "“다자무역” 강조한 중국…“한국 기업 대응·협력 모색해야”",
@@ -60,22 +66,16 @@
       "date": "Mon, 30 Nov 2026 01:31:48 GMT"
     },
     {
+      "title": "“중국차 깔보는 사람이 아직 있어요?”…일본에서도 미친듯이 팔린다",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5LTy0xeW10WVJ2SWxkdFU5RTY3UUZ3LTlfUlduUFFVeThZME0xOXFxQk1MVkZBMDVJZW1VOW5Fei1Oa0xuaWFOa1FCeVFFRlJRM0E?oc=5",
+      "source": "매일경제",
+      "date": "Mon, 30 Nov 2026 01:18:46 GMT"
+    },
+    {
       "title": "한국 - 중국, 경제·통상 분야 적극 협력!",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFZ3hpeEFBanRKWFhEYWFlUE5peGppbXdTbWRUY3RUeDlJNVZ6M1dPMWVELUEtQmdBaHozLVZVZ0tYak9MN1h2VDZ3OVNLenlzSDNJZ0dOOG1Nd1JmS25Dd1F6MTZCTlB2LWlDTw?oc=5",
       "source": "대한민국 정책브리핑",
       "date": "Sat, 28 Nov 2026 23:09:45 GMT"
-    },
-    {
-      "title": "[경제산책] ‘중국 충격’으로 몸살 앓는 세계경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HTUtIVGtyS19zYW5FbUQ4WEpnSVJoTzRWelFZTGl4d2FRcVktSlBmakZ2WnFPTUNKaWs2RUNaNG9tMGdCSXhwd0t2RUVfM3V4TGNpMEhXY0VNZw?oc=5",
-      "source": "농민신문",
-      "date": "Fri, 27 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "title": "AI 수출은 뛰는데 소비는 멈춰…중국 경제에 짙어지는 ‘K자형 양극화’",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBGUjlXLWZBOGpBbWxVangxZC1LeDg5bExSVFZuUlBqdWc5dF83bWQwVWVyMnRLcjZESEJwU0hVY1pKcjMwREVjUnJqWGtlSnY4dUNJUg?oc=5",
-      "source": ":: 위즈경제 ::",
-      "date": "Thu, 26 Nov 2026 08:00:00 GMT"
     }
   ]
 }
