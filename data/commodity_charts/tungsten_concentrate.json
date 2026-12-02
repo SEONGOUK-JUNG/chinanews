@@ -2,8 +2,8 @@
   "id": "tungsten_concentrate",
   "name": "텅스텐 정광",
   "unit": "CNY/t",
-  "updated_at_kst": "2026-12-01T20:10:49+09:00",
-  "count": 65,
+  "updated_at_kst": "2026-12-02T20:10:49+09:00",
+  "count": 66,
   "candles": [
     {
       "time": "2026-09-02",
@@ -264,6 +264,10 @@
     {
       "time": "2026-12-01",
       "value": 392489.16
+    },
+    {
+      "time": "2026-12-02",
+      "value": 390819.0
     }
   ],
   "adjustment_applied": true

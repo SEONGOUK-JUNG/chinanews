@@ -2,8 +2,8 @@
   "id": "neodymium_oxide",
   "name": "산화네오디뮴",
   "unit": "CNY/t",
-  "updated_at_kst": "2026-12-01T20:10:49+09:00",
-  "count": 65,
+  "updated_at_kst": "2026-12-02T20:10:49+09:00",
+  "count": 66,
   "candles": [
     {
       "time": "2026-09-02",
@@ -264,6 +264,10 @@
     {
       "time": "2026-12-01",
       "value": 744059.25
+    },
+    {
+      "time": "2026-12-02",
+      "value": 746564.5
     }
   ],
   "adjustment_applied": true

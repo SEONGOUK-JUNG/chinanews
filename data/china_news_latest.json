@@ -1,15 +1,51 @@
 {
-  "run_at_kst": "2026-12-02T07:20:07+09:00",
+  "run_at_kst": "2026-12-02T20:10:08+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
     {
-      "title": "\"세계 GDP서 中 비중 2년간 1.4%p 감소…1960년대 이후 최대폭\"",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBRNW5EdTlwemhwUmpGa0ZJRGlvdVZ3QWVNNWNSa3c1R1FjX2Q4RW91NEF6S0MyOWZSWkxfaXJ5Z09Zc18xemV0MXdUMGVDYnE1?oc=5",
-      "source": "매일경제 마켓",
-      "date": "Tue, 01 Dec 2026 21:49:51 GMT"
+      "title": "[윤성민 칼럼] \"중국에 가장 밀리는 건 시간\"이라는 절규",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ucHhYdzZ4Zms0c2x1TnVyc0djY3NpWlA1ZEVMWVpXSzNFRGgwWVljbHU5YW9ENzhtTTFObDdjUTNVRzVfeVFRdXRBcUFWVEFOQWFfM2thT3BLZw?oc=5",
+      "source": "한국경제",
+      "date": "Wed, 02 Dec 2026 08:56:24 GMT"
+    },
+    {
+      "title": "중국, 대북 제재 레짐 피해 관광, 국경 인프라 등 점진적 경협 확대 추진",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5acmtwNWlUelVDR2pxRDVLcWUtQVlXU1JQclN1UlgtUERxdUNaRHNXYzRIN3MwSjQ3Q1B6SERxUnZ2clFUcTVlRE5VRjk5VzhWcmQ0SFMxdUNSQQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "date": "Wed, 02 Dec 2026 05:33:24 GMT"
+    },
+    {
+      "title": "\"중국 앞날 밝아요\" 생전 주식의 신 버핏의 중국관",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9fWVVqQjM4b29jM2VNd3QzNFlCa3pvcG1MejZpa0dXYkthVlhobkZ6SG5GdC1fbTlIOFRKTWpSU3lQbkNiQnFZZHlPSER3MzBSZmNrZW1tYnpqOFlw?oc=5",
+      "source": "뉴스핌",
+      "date": "Wed, 02 Dec 2026 03:58:00 GMT"
+    },
+    {
+      "title": "신압록강대교 이어 관광·무역까지…북중, 경제협력 확대 가속",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9uWndhR2liTzVUWTV4X2loVkVGb0hnSTZ4eFREd0E3UDc5X3FXb3NxOXphb29pTGc1UkNuMVlfRnZIZ1Z5WVVvUmtZZHlfQTRDa24wcV9wQVAtUmxIODQzWWpnVk1xS3VndGc?oc=5",
+      "source": "SBS 뉴스",
+      "date": "Wed, 02 Dec 2026 02:04:05 GMT"
+    },
+    {
+      "title": "신압록강대교 이어 관광·무역까지…북중, 경제협력 확대 가속",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TZzNkNXJxcUJKNEViSG1vYUFtc25RRHl1emxyMS0wTmk1ZElnam5fVlA5SUxZX0VKeGgwYVpNNWJhT0Y5V2xaVllwYnBfcE41MC1wWGhNX2F1aHNnTWkzRdIBYEFVX3lxTE9TZzNkNXJxcUJKNEViSG1vYUFtc25RRHl1emxyMS0wTmk1ZElnam5fVlA5SUxZX0VKeGgwYVpNNWJhT0Y5V2xaVllwYnBfcE41MC1wWGhNX2F1aHNnTWkzRQ?oc=5",
+      "source": "연합뉴스",
+      "date": "Wed, 02 Dec 2026 01:31:26 GMT"
+    },
+    {
+      "title": "[이백순 칼럼] 중국 제조업 패권과 과잉 생산의 역설",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tV2pEZTNXcFc2VEt1UVRnbkE4eU1pUmJVMFplUmtKMW94Z1NsR0xmdWt3aXVPaDRZY2lVZ2l6YlY2LVViYVY5clJ6cWFVRXFhd3ItUTN3d3VTQdIBWEFVX3lxTFAwZjViZlBodjF2OHBxRXF4WkRubGFOckJXeXNiSVFrVnBEMmo2Z3VielJzSFpDU1VEMGlGNE5VbFQyZ3pUOWdQWlFYOVk1WWpzZnVEWUtPWFc?oc=5",
+      "source": "아주경제",
+      "date": "Wed, 02 Dec 2026 01:24:56 GMT"
+    },
+    {
+      "title": "세계로 뻗는 중국의 힘···내부는 썩고 있어 '모순'",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aSk1hNXMyLVozbElPMy1zVk5GWXYzMzdhYVBtTXRTRnNLaF9mRFMydW8zTXV4LW05Vk5PRlBPamJ4TjVmU2JnaV9zd1lTbG9BUXVVQzZDSEpuc2ZzbTNpdGY5MXdwakNzMUViRg?oc=5",
+      "source": "시사주간",
+      "date": "Tue, 01 Dec 2026 21:50:00 GMT"
     },
     {
       "title": "러시아 떠나 中에 손짓하는 김정은, 중국은 부담? 시진핑 \"건강한 경제 관계\" 꺼내",
@@ -18,10 +54,10 @@
       "date": "Tue, 01 Dec 2026 21:00:33 GMT"
     },
     {
-      "title": "中 경제일보 “중국 철강업, 수요 맞춘 생산 조정·품질 고도화 필요”",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5oWXpoYnBYbDlFemtQOEdxM19aTkhwelFXWXVZNEwycFgxODE2Z0N1TlFpX0dBenpacGxxRVhYMDYzZ2lrMGNSWXo0bWlwY3YtNnQxdm9ralhRZ08yZTBPa3Jqb2dGMVVjM2pyLUNCN0nSAXRBVV95cUxQQm1zdWYtdVNGQlRMaGVLd0pvUW12SHJzRFBSMmNPN2tJMWZ6NTZQMEYyZWp0RlY3YWR4RzQ3VExaUlNRVlVqV1JtaVZGLXZ1Q2R1Wko4d3BldVN1bW5sUnh2TEdiOFVHZHJQcEJ1RC1na1FENQ?oc=5",
-      "source": "스틸데일리",
-      "date": "Tue, 01 Dec 2026 20:00:00 GMT"
+      "title": "[중앙시평] 중국은 왜 지금 북한과 밀착하려 하나",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWOWRGWkcxMElueElwaW1PbXVLMHk0R2pRZlJSMmp2NVhkOEhCRFIxNDc5XzVHWmN0ek11MV83VndjMy1FODYzenVWMUo2cy1VWnBkQmlB?oc=5",
+      "source": "중앙일보",
+      "date": "Tue, 01 Dec 2026 15:20:00 GMT"
     },
     {
       "title": "중국이 다시 쓰는 글로벌 원자재 지형도",
@@ -30,52 +66,16 @@
       "date": "Tue, 01 Dec 2026 14:11:56 GMT"
     },
     {
-      "title": "[속보]김정은 \"중국과 경제·무역, 인프라, 관광 협력 촉진 의향\"",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzVU45ZG1NeGlLZVZROFNmRUdhRmlYYkNPZ1I0bXlLUXQ2dUZRam1lRkJvRDdFQkQ3MUtzdmZuZEticC1mQkM4cTRoSlY5eGZnWk1UTWRzdUhZVVJxTU1mNnRaSlB5em5pMEJnWHhhZzQ?oc=5",
-      "source": "신아일보",
-      "date": "Tue, 01 Dec 2026 11:52:20 GMT"
-    },
-    {
-      "title": "[속보]김정은 \"중국과 경제·무역, 인프라, 관광 협력 촉진 의향\"",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BTzFIZkN3bl9rRlRfZkVpU0paZlhrUmpPeG9PWVZJcWk0WER4NzRnQ1pHVWppWEpxV2dSdU9EbVQtMjhOVTRIUXllRVFyRlF0MGhzNFBSLVBBWGxSbEhFS9IBeEFVX3lxTE5mdHl5MWRPS1FGWUNIa0hzcmUwbUp2VHcwUmdwSy16TnRQVm1qVHRjYUNmdjhUcmU0TG05elVpSzhaV1hpYjl1SnZsbE9keWYxTkVSSHNqdEVMRk5jeDM4R2NHbVpnVnFYc0MyRVdVbmFUMnU3VWRrRQ?oc=5",
-      "source": "뉴시스",
-      "date": "Tue, 01 Dec 2026 11:45:38 GMT"
-    },
-    {
       "title": "중국 경제 살아나면 세계 물가가 뛴다…BIS의 경고 [김주완의 글로벌머니 X파일]",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PbGg1SExRMG1yckJmenRJNXlVWnM5R0hjWDAzZm9FaGVnR1ZHNlVNb0x3b3k2cXBvdGlQbzZmSW1wbU5EMk11MFdtUDlDZGZPakFFcmQtRTFEZw?oc=5",
       "source": "한국경제",
       "date": "Tue, 01 Dec 2026 08:00:05 GMT"
     },
     {
-      "title": "중국 제조업 경기 두 달 연속 위축…내수 부진에 경기 회복세 둔화",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBURUZGMjdxQk9BcnpCUGc4VUQ1elJ4SXdneUoyY0xRbHF6cHBqQnlhNzJFc1dZLVI1M3I5R29LcTVqZGFYZlBWQlh1UzhrR0RsMTZwcEk5LVFFcXcyTEtN?oc=5",
-      "source": "헬로티",
-      "date": "Tue, 01 Dec 2026 07:53:18 GMT"
-    },
-    {
-      "title": "해외 진출 독려하던 중국의 '변심', 한국에 주는 시사점",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QLTl0LXU4ME9CVEhtb21oQ1VoN01QTzRMaEJoRkVZQXpYNEFqQjB4TnpSdEFOOFU3eGRDU0RjTUJobjM0a2tKM1lxSUlOOU5CejlwRlV0RWozSVJmRkVBbTJncXVFT21Say14VnNXdGRXamVXUTdv0gF0QVVfeXFMUFcxV09wY0QwUm1JdEZnQkJnS3VQa1ptWjgwQXU1U1FsMl9BdHhPZm9HbnYzcThBdmZMU3Iyc000V2Ffaks1RzNRMEpWRGZpOUNSUEp0dzBEdnREMVR4eGRLLVhRVWRqNWVuc19PcTItTVRRb0w?oc=5",
-      "source": "OhmyNews",
-      "date": "Tue, 01 Dec 2026 07:31:00 GMT"
-    },
-    {
-      "title": "미중 정상회담 앞둔 美 경고 중국 사업 리스크 커졌다",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LWXlFblk5V2w5RGpiOGJKa0R1RTdHbjlZOUpLSnlfdWFDR0dOWlprRzRyWmpqNzlCaEkzeWo2MWdDVC11WWx6Z014YkNDLTVEYzZrdFAxV2FFQdIBWEFVX3lxTFBIVEZVUWFvM0JqNkhOZXZ1YmJfOEJYZ1ZELU9DT0V5b29NZ3VneFZ4QWhVLVBOdFlVM3pQM3RZSmVWaHFsZmpHWFBtcV9sOHhMeTJaRTNJa2E?oc=5",
-      "source": "아주경제",
-      "date": "Tue, 01 Dec 2026 05:33:15 GMT"
-    },
-    {
-      "title": "美, 미중정상회담 앞두고 자국 기업에 ‘중국 주의보’",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tMXVoeGxGanBFYV9Yc0ZIbmRoa2V2NVFzMUJyUktHSElKRUdqSldRdlFiN0FKNmRjNzlwSWFoSmlnYmFFa0ZzYXNzVURxcmFhVDBlN1Brbw?oc=5",
-      "source": "헤럴드경제",
-      "date": "Tue, 01 Dec 2026 00:49:13 GMT"
-    },
-    {
-      "title": "한국 - 중국, 경제·통상 분야 적극 협력!",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFZ3hpeEFBanRKWFhEYWFlUE5peGppbXdTbWRUY3RUeDlJNVZ6M1dPMWVELUEtQmdBaHozLVZVZ0tYak9MN1h2VDZ3OVNLenlzSDNJZ0dOOG1Nd1JmS25Dd1F6MTZCTlB2LWlDTw?oc=5",
-      "source": "대한민국 정책브리핑",
-      "date": "Sat, 28 Nov 2026 23:09:45 GMT"
+      "title": "“중국차 깔보는 사람이 아직 있어요?”…일본에서도 미친듯이 팔린다",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5LTy0xeW10WVJ2SWxkdFU5RTY3UUZ3LTlfUlduUFFVeThZME0xOXFxQk1MVkZBMDVJZW1VOW5Fei1Oa0xuaWFOa1FCeVFFRlJRM0E?oc=5",
+      "source": "매일경제",
+      "date": "Mon, 30 Nov 2026 01:18:46 GMT"
     }
   ]
 }
