@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-12-03T14:10:05+09:00",
+  "updated_at_kst": "2026-12-03T20:10:03+09:00",
   "as_of": "2026-12-03",
   "source": "Trading Economics",
   "source_url": "https://tradingeconomics.com/china/indicators",
@@ -20,9 +20,9 @@
     {
       "label": "10년 국채금리",
       "label_en": "10Y Govt Bond",
-      "value": 1.57,
+      "value": 1.56,
       "previous": null,
-      "display": "1.57%",
+      "display": "1.56%",
       "ref": "2026-12-03",
       "ref_en": "2026-12-03",
       "hint": "발표치 · 기준기간 확인",
@@ -32,9 +32,9 @@
     {
       "label": "SHIBOR 3개월",
       "label_en": "SHIBOR 3M",
-      "value": 1.4,
+      "value": 1.39,
       "previous": 1.4,
-      "display": "1.40%",
+      "display": "1.39%",
       "ref": "2026-12",
       "ref_en": "2026-12",
       "hint": "발표치 · 기준기간 확인",

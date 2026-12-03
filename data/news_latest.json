@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-12-03T14:10:07+09:00",
+  "run_at_kst": "2026-12-03T20:10:06+09:00",
   "schema_version": "1.0",
   "sources": [
     "mining.com",
@@ -7,6 +7,36 @@
   ],
   "count": 14,
   "items": [
+    {
+      "title": "France to Announce Eight New Nuclear Reactors in Major Atomic Power Push",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/France-to-Announce-Eight-New-Nuclear-Reactors-in-Major-Atomic-Power-Push.html",
+      "source": "OilPrice",
+      "date": "Thu, 03 Dec 2026 05:00:00 -0600"
+    },
+    {
+      "title": "Saudi Arabia’s Non-Oil Economy Shows Signs of Strain",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Saudi-Arabias-Non-Oil-Economy-Shows-Signs-of-Strain.html",
+      "source": "OilPrice",
+      "date": "Thu, 03 Dec 2026 03:30:00 -0600"
+    },
+    {
+      "title": "EU Snaps Up 44% of Russian LNG Exports Ahead of Landmark Ban",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/EU-Snaps-Up-44-of-Russian-LNG-Exports-Ahead-of-Landmark-Ban.html",
+      "source": "OilPrice",
+      "date": "Thu, 03 Dec 2026 02:30:00 -0600"
+    },
+    {
+      "title": "Australia Greenlights Massive Coal Mine Extension Despite Climate Goals",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Australia-Greenlights-Massive-Coal-Mine-Extension-Despite-Climate-Goals.html",
+      "source": "OilPrice",
+      "date": "Thu, 03 Dec 2026 01:30:00 -0600"
+    },
+    {
+      "title": "Oil Prices Edge Lower Despite Mounting Middle East Supply Risks",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Edge-Lower-Despite-Mounting-Middle-East-Supply-Risks.html",
+      "source": "OilPrice",
+      "date": "Wed, 02 Dec 2026 23:50:00 -0600"
+    },
     {
       "title": "The 2027 Oil Glut Exists on Paper, Not in the Tanks",
       "link": "https://oilprice.com/Energy/Crude-Oil/The-2027-Oil-Glut-Exists-on-Paper-Not-in-the-Tanks.html",
@@ -24,36 +54,6 @@
       "link": "https://oilprice.com/Energy/Crude-Oil/Venezuelas-Opposition-Vows-to-Attract-200-Billion-Energy-Investment.html",
       "source": "OilPrice",
       "date": "Wed, 02 Dec 2026 17:00:00 -0600"
-    },
-    {
-      "title": "New 3D Platform Could Make China's Fast Nuclear Pipeline Even Faster",
-      "link": "https://oilprice.com/Alternative-Energy/Nuclear-Power/New-3D-Platform-Could-Make-Chinas-Fast-Nuclear-Pipeline-Even-Faster.html",
-      "source": "OilPrice",
-      "date": "Wed, 02 Dec 2026 16:00:00 -0600"
-    },
-    {
-      "title": "Gulf Oil Exports Plunge as Glut Talk Grows",
-      "link": "https://oilprice.com/Energy/Crude-Oil/Gulf-Oil-Exports-Plunge-as-Glut-Talk-Grows.html",
-      "source": "OilPrice",
-      "date": "Wed, 02 Dec 2026 15:00:00 -0600"
-    },
-    {
-      "title": "ExxonMobil Unleashes Its Next Wave of Oil Production Growth",
-      "link": "https://oilprice.com/Energy/Energy-General/ExxonMobil-Unleashes-Its-Next-Wave-of-Oil-Production-Growth.html",
-      "source": "OilPrice",
-      "date": "Wed, 02 Dec 2026 14:00:00 -0600"
-    },
-    {
-      "title": "New Canadian Pipeline Would Export LNG from the Beaufort Sea",
-      "link": "https://oilprice.com/Energy/Natural-Gas/New-Canadian-Pipeline-Would-Export-LNG-from-the-Beaufort-Sea.html",
-      "source": "OilPrice",
-      "date": "Wed, 02 Dec 2026 13:00:00 -0600"
-    },
-    {
-      "title": "Germany Moves to Give Offshore Wind Developers a Way Out of Costly Leases",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Germany-Moves-to-Give-Offshore-Wind-Developers-a-Way-Out-of-Costly-Leases.html",
-      "source": "OilPrice",
-      "date": "Wed, 02 Dec 2026 12:30:00 -0600"
     },
     {
       "title": "ACG closes $220 million acquisition of Blue Moon Norway",
