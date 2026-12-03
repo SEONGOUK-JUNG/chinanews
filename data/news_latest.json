@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-12-03T07:20:06+09:00",
+  "run_at_kst": "2026-12-03T14:10:07+09:00",
   "schema_version": "1.0",
   "sources": [
     "mining.com",
@@ -7,6 +7,24 @@
   ],
   "count": 14,
   "items": [
+    {
+      "title": "The 2027 Oil Glut Exists on Paper, Not in the Tanks",
+      "link": "https://oilprice.com/Energy/Crude-Oil/The-2027-Oil-Glut-Exists-on-Paper-Not-in-the-Tanks.html",
+      "source": "OilPrice",
+      "date": "Wed, 02 Dec 2026 19:00:00 -0600"
+    },
+    {
+      "title": "A Democratic Congress Can't Fix Clean Energy's Cost of Capital",
+      "link": "https://oilprice.com/Alternative-Energy/Renewable-Energy/A-Democratic-Congress-Cant-Fix-Clean-Energys-Cost-of-Capital.html",
+      "source": "OilPrice",
+      "date": "Wed, 02 Dec 2026 18:00:00 -0600"
+    },
+    {
+      "title": "Venezuela’s Opposition Vows to Attract $200 Billion Energy Investment",
+      "link": "https://oilprice.com/Energy/Crude-Oil/Venezuelas-Opposition-Vows-to-Attract-200-Billion-Energy-Investment.html",
+      "source": "OilPrice",
+      "date": "Wed, 02 Dec 2026 17:00:00 -0600"
+    },
     {
       "title": "New 3D Platform Could Make China's Fast Nuclear Pipeline Even Faster",
       "link": "https://oilprice.com/Alternative-Energy/Nuclear-Power/New-3D-Platform-Could-Make-Chinas-Fast-Nuclear-Pipeline-Even-Faster.html",
@@ -36,24 +54,6 @@
       "link": "https://oilprice.com/Latest-Energy-News/World-News/Germany-Moves-to-Give-Offshore-Wind-Developers-a-Way-Out-of-Costly-Leases.html",
       "source": "OilPrice",
       "date": "Wed, 02 Dec 2026 12:30:00 -0600"
-    },
-    {
-      "title": "Why Governments Are Walking Back Nuclear Power Phaseouts",
-      "link": "https://oilprice.com/Energy/Energy-General/Why-Governments-Are-Walking-Back-Nuclear-Power-Phaseouts.html",
-      "source": "OilPrice",
-      "date": "Wed, 02 Dec 2026 12:00:00 -0600"
-    },
-    {
-      "title": "EU Moves to Scrap Its 90% Gas Storage Mandate",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/EU-Moves-to-Scrap-Its-90-Gas-Storage-Mandate.html",
-      "source": "OilPrice",
-      "date": "Wed, 02 Dec 2026 11:30:00 -0600"
-    },
-    {
-      "title": "Iran War Energy Shock Threatens to Force Another UK Rate Hike",
-      "link": "https://oilprice.com/Energy/Energy-General/Iran-War-Energy-Shock-Threatens-to-Force-Another-UK-Rate-Hike.html",
-      "source": "OilPrice",
-      "date": "Wed, 02 Dec 2026 11:00:00 -0600"
     },
     {
       "title": "ACG closes $220 million acquisition of Blue Moon Norway",

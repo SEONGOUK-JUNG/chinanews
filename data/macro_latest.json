@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-12-03T07:20:04+09:00",
+  "updated_at_kst": "2026-12-03T14:10:05+09:00",
   "as_of": "2026-12-03",
   "source": "Trading Economics",
   "source_url": "https://tradingeconomics.com/china/indicators",
@@ -32,14 +32,14 @@
     {
       "label": "RatingDog 서비스 PMI",
       "label_en": "RatingDog Services PMI",
-      "value": 50.8,
-      "previous": 51.6,
-      "display": "50.8",
-      "ref": "2026-10",
+      "value": 51.4,
+      "previous": 50.8,
+      "display": "51.4",
+      "ref": "2026-11",
       "hint": "발표치 · 기준기간 확인",
       "hint_en": "published actual · reference period shown",
       "source_url": "https://tradingeconomics.com/china/services-pmi",
-      "ref_en": "2026-10"
+      "ref_en": "2026-11"
     },
     {
       "label": "GDP 성장률 (YoY)",
@@ -153,7 +153,7 @@
       "label": "상하이종합지수",
       "label_en": "SSE Composite",
       "value": 3668.0,
-      "previous": 3653.0,
+      "previous": 3668.0,
       "display": "3,668",
       "ref": "2026-12",
       "hint": "발표치 · 기준기간 확인",

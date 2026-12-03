@@ -1,10 +1,28 @@
 {
-  "run_at_kst": "2026-12-03T07:20:06+09:00",
+  "run_at_kst": "2026-12-03T10:10:10+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
+    {
+      "title": "\"내수 부진 장기화된 중국, AI 투자는 한국의 수출 동력\"",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wSjJJSnpha012SjMyUWNKc0d4UWJJQmF4OVJlZnJLVWVla2lCYnkya3ZrWF82MDctZ203VmVvdnM3V3VKUmpmZnNqaWhuZlVhQlJnd1B2UDg5aWpvLVE?oc=5",
+      "source": "뉴스투데이",
+      "date": "Thu, 03 Dec 2026 00:46:00 GMT"
+    },
+    {
+      "title": "김정은, 시진핑이 찾았던 中 톈진 인형 가게까지 방문… \"중국 활용한 경제 개방 모색\"",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWVJLZE9La2xBcnBXYW1pbVhaTmcwX255di1nSnRIWGN4NkY1RVFleWNVb1ptREloQzB6ZUNkMUZWbEdoSHFLM0RtdlBJZm5VRkFZY3I3eVNkSDVWLVUwdUxiakIzNzJ0eEFPaWpFTFQ0aHhJNUhGeVEza0duY0dkZ2s5MEh3RURCWjdTeFgyNVNrTklzY05TVUFBZ1NjQQ?oc=5",
+      "source": "조선일보",
+      "date": "Thu, 03 Dec 2026 00:08:00 GMT"
+    },
+    {
+      "title": "중국: 경제지표 안정세 속 성장 방어 정책은 여전히 검증되지 않아 – BNY",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTUstaDcwcmNULWFuTm1vQlliOXdjWTd0YVdSYkZoeU1rTXZRNFpxWC10WWFra0FKX1FSMS1XdVBGYXlUYVY1Yy1SYkR5TTcyMHVXU3lPZGVGekQybk5qNFNNZnV5dnBpdlNGRVJFSFFBaDVSMTRqWG1RMmc4bGJ5Qk5sM2lwMVk3ZkJCekZ6MFpnR0p2a0c2RHcwSXlsUDgxMzVHYnItQ1FNN2hoeGdYV0YyUkZ5a3RQeWVv?oc=5",
+      "source": "www.tmgm.com",
+      "date": "Wed, 02 Dec 2026 23:09:21 GMT"
+    },
     {
       "title": "미 전문가들 \"북한, 러시아와 안보 밀착…중국에는 경제 지원 기대\"",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUG1iMTNiVGN4ZDk1enpEMGNpOXhadEk5bkpxVVVrRE5jYVVfRkxuRk9WU3hPSHB1TUVBcXdSZEJiVUxBWWJVaFQwU000NWswZDJ2Q3d2RXcxeEswOUJ6UDQyUTgxRk9HbzdBbWR6ek1jUU9vUmJWLUc0TkszS2ZiQkZsQ01QODVidDN4SnIzUlctZ9IBlAFBVV95cUxNZzEtazh0ZVVVLWJoRWhwbDJqMnA4RkROS1VBa3pXb0tyNHBOcmlhT2NjVnh5UDNTNlZXMHNrbmxEdUJQSWs5WHJGMElmeFFTeFVucHNVclpUdmpKY0NJX254VjlvREQzakVxQzZ5UFpub3ZxZGhKTE9EUGV2dlVXRmUtTWJnajZLejdKaWRBTVRseWtf?oc=5",
@@ -16,18 +34,6 @@
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTDNyazNYcEhaWE1EUXJETXpLaDlMb0FRdlFiWG1tX2x3VF85dmV3cFpEVjV2Si10cEJoMjBCWXJvWHJ2UUNVY2NsZmFlY3dySy1zYnRMMTd0Z0hGZUdnb1NvQ1ZnUlg3aDNQcEFFWkJ6c3hsMWpMRmNDakR2OHp0QlE4SzRQV0xyX0dkM2Ytb0tMdHQ3elNUV0NrX3jSAXRBVV95cUxNTGNyUERxS2drOHFiZmhKdE8wbVVERVlQZ01RaEctMzhVRVkxc2E2TzhYaEtmLWI0OU9MLURpelY1OG1XNUVxa05TWTZhaW52ZW1zQVYtU0lpZW9nOEZIbHBPRmVZT0VlSUFGQmtER3UtOGdPUA?oc=5",
       "source": "OhmyNews",
       "date": "Wed, 02 Dec 2026 12:31:00 GMT"
-    },
-    {
-      "title": "김정은, 베이징 떠나 톈진 도착... 중국 경제발전 현장 시찰 관측",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0SXVDQnRid0RLRVEyRkVrb1J5eDJvSG95NXgyTkhXX0lhbFZoa21fYjBzaG5JNlFuZlN3SjR4bC05NlVrNXZQQnZ2NVEwdVFzUmVDWWRySFR3VGZhSjJQR0ZYWmxrSnRlUW1UdzRnNEVqOURSelY00gF0QVVfeXFMTUxjclBEcUtnazhxYmZoSnRPMG1VREVZUGdNUWhHLTM4VUVZMXNhNk84WGhLZi1iNDlPTC1EaXpWNThtVzVFcWtOU1k2YWludmVtc0FWLVNJaWVvZzhGSGxwT0ZlWU9FZUlBRkJrREd1LThnT1A?oc=5",
-      "source": "OhmyNews",
-      "date": "Wed, 02 Dec 2026 12:31:00 GMT"
-    },
-    {
-      "title": "중국, 대북 제재 레짐 피해 관광, 국경 인프라 등 점진적 경협 확대 추진",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5acmtwNWlUelVDR2pxRDVLcWUtQVlXU1JQclN1UlgtUERxdUNaRHNXYzRIN3MwSjQ3Q1B6SERxUnZ2clFUcTVlRE5VRjk5VzhWcmQ0SFMxdUNSQQ?oc=5",
-      "source": "파이낸셜뉴스",
-      "date": "Wed, 02 Dec 2026 05:33:24 GMT"
     },
     {
       "title": "중국 희토류 수출규제로 “일본은 경제적 유사사태”",
@@ -42,22 +48,22 @@
       "date": "Wed, 02 Dec 2026 03:58:00 GMT"
     },
     {
-      "title": "러시아 떠나 中에 손짓하는 김정은, 중국은 부담? 시진핑 \"건강한 경제 관계\" 꺼내",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8zUTJmMUl4bktNTlhWTzZ2WjYxeXVTSmlackJueldoVThMTFVCT0ZvM3pmekdkN0NjMUZwdlpzR3cySnJyUzVqUG1leVdCekRleHVxNFhud2h5bFJoMFhydXVUb3YyZmhrWXdSRmdGMnBIb2dHNmpWNGxn?oc=5",
-      "source": "프레시안",
-      "date": "Tue, 01 Dec 2026 21:00:33 GMT"
+      "title": "[이백순 칼럼] 중국 제조업 패권과 과잉 생산의 역설",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tV2pEZTNXcFc2VEt1UVRnbkE4eU1pUmJVMFplUmtKMW94Z1NsR0xmdWt3aXVPaDRZY2lVZ2l6YlY2LVViYVY5clJ6cWFVRXFhd3ItUTN3d3VTQdIBWEFVX3lxTFAwZjViZlBodjF2OHBxRXF4WkRubGFOckJXeXNiSVFrVnBEMmo2Z3VielJzSFpDU1VEMGlGNE5VbFQyZ3pUOWdQWlFYOVk1WWpzZnVEWUtPWFc?oc=5",
+      "source": "아주경제",
+      "date": "Wed, 02 Dec 2026 01:24:56 GMT"
+    },
+    {
+      "title": "세계로 뻗는 중국의 힘···내부는 썩고 있어 '모순'",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aSk1hNXMyLVozbElPMy1zVk5GWXYzMzdhYVBtTXRTRnNLaF9mRFMydW8zTXV4LW05Vk5PRlBPamJ4TjVmU2JnaV9zd1lTbG9BUXVVQzZDSEpuc2ZzbTNpdGY5MXdwakNzMUViRg?oc=5",
+      "source": "시사주간",
+      "date": "Tue, 01 Dec 2026 21:50:00 GMT"
     },
     {
       "title": "[중앙시평] 중국은 왜 지금 북한과 밀착하려 하나",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWOWRGWkcxMElueElwaW1PbXVLMHk0R2pRZlJSMmp2NVhkOEhCRFIxNDc5XzVHWmN0ek11MV83VndjMy1FODYzenVWMUo2cy1VWnBkQmlB?oc=5",
       "source": "중앙일보",
       "date": "Tue, 01 Dec 2026 15:20:00 GMT"
-    },
-    {
-      "title": "북중 정상회담서 사라진 ‘비핵화’…중국, 북핵 용인 속에 북은 경제 실리 챙겼나?",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5aczlTNEx5OHQ2Q1ZQWkZBeEZJbEw5NE9HWjZjaXBibUZReFRHTmN4cWtWdUNrR29SQ1RGanMxZk1sZGUzMUxqYXB1bVpvVnFYWGhZeA?oc=5",
-      "source": "JTBC",
-      "date": "Tue, 01 Dec 2026 14:26:00 GMT"
     },
     {
       "title": "중국이 다시 쓰는 글로벌 원자재 지형도",
@@ -70,12 +76,6 @@
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PbGg1SExRMG1yckJmenRJNXlVWnM5R0hjWDAzZm9FaGVnR1ZHNlVNb0x3b3k2cXBvdGlQbzZmSW1wbU5EMk11MFdtUDlDZGZPakFFcmQtRTFEZw?oc=5",
       "source": "한국경제",
       "date": "Tue, 01 Dec 2026 08:00:05 GMT"
-    },
-    {
-      "title": "[한동균 칼럼] 중국경제, 서로 다른 성장의 속도",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6azkzSWc1LUhOOEo5c05TNUwzYThfTW9vX0swZ2t6LW9FQi1zTUMzV1g5eHV1bGJvNGRxSEhDR0Ntem9Pb0t3MEFnbThGMmxmeDJ1UUFvZ0ZzQdIBWEFVX3lxTFBSNXFSSmMtS19XaXVmUllCcDFySU5neUJQQ2I4SWJoel9FU1M3eXBVbXMtTk9zLThQMjNReGt4cENLbnhNc2lQR2lXaUhhSnBrYTBuVGpRR3c?oc=5",
-      "source": "아주경제",
-      "date": "Mon, 30 Nov 2026 01:31:48 GMT"
     }
   ]
 }
