@@ -1,27 +1,45 @@
 {
-  "run_at_kst": "2026-12-04T07:20:07+09:00",
+  "run_at_kst": "2026-12-04T20:10:07+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
     {
-      "title": "유럽의 대중국 인식에 뚜렷한 변화가 나타났다",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54RXhFUC1zNUJNb2lEWXNHN1p4QTRuYXd2QTFjX0VtandmeFAxNXJtd2FoOGRaM3FDY2JValhHNGtGLXkwNWlVd05va0tIYzFKdWM5QkNFTzd6cUY4ZG5Nc3RrNTJ3c0JOX1E?oc=5",
-      "source": "www.cn-insight.kr",
-      "date": "Thu, 03 Dec 2026 22:02:50 GMT"
+      "title": "IMF \"아시아 성장, 중국의 경제 활동 안정화에 달려\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1YOWE4OTVQRXhSNTZ4aUgtSDFkVXNCem40UjRaRTV2UlhJdklkYW45WFVyS1dDUTNoeS0ybXVhMEp4eHJPRVNUM2M1ZnhMVFBY?oc=5",
+      "source": "매일경제 마켓",
+      "date": "Fri, 04 Dec 2026 03:40:52 GMT"
     },
     {
-      "title": "김정은, 중국 국빈 방문 마치고 새벽 귀국…톈진서 경제시설 시찰",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZczYwVUgzMjd2RGYyQnh0REVsck5FZ19pVzh1dVh5bHJ6RlBOdXhJSjZMeTJ1dE9vYnR1UThJUGw4T29wMmRHeGVMV0RQTFpnRkI3MzFsSVZIMms1eVlnQjdnMGczeUtSZXh2UdIBckFVX3lxTFBwMzN0bkJxN2ROam5aUENQVlFJb0pCM1V5QjNKMm0tb003Sk1jWkdmN3FiQ1diVXFVSmVoU3NlcUo1M3J5VVVjVXJDajJ2ZWh4ZGFFb3I4SEZYUTlWaVI0X01NbHhKQzBOQVdwQjFWWWpnUQ?oc=5",
-      "source": "머니투데이",
-      "date": "Thu, 03 Dec 2026 22:01:46 GMT"
+      "title": "국빈방중 마친 김정은…北中 협력 속 '중국식 경제개발' 시동",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1sSkx3SHZkaHRETkhqN2sxNV9FWlkyUW9rLWZ2aW5IY0Z0bVR6OVpHd2pJUU9lU2RvQ1JzWUpmMFZiblVRdGZlSlZZeFZxcWhPVDFfa2hfMnIzUmpfWlF1WNIBeEFVX3lxTFBuUXZ4dTRLQUlTY1dVdlFtbW1DUUxocGlRVnpwU09hRHJNM0YyaURYbWNCenUwd212S2d0Q3JDVzZtYzBEMmFsRDlMbmR3aG1qaFk0RGJMUWNyTkRIRTJfMEFvZDBvODZKQmtDYndwaTAwOGJleGgxYQ?oc=5",
+      "source": "뉴시스",
+      "date": "Fri, 04 Dec 2026 01:56:52 GMT"
     },
     {
-      "title": "대중국 수출 구조의 변화…한국에 위기다 [조평규의 중국 본색]",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hd2lGUVVXaVZxd0Z4WlFmVkttWVZWZUR6UmNUR1EtUVpqeGpObklWZkhSWWdScnI0YnFmcDQ5em5VVGJOcVkzUlc0TFBJeTcxRVZXbS1WVDFxUQ?oc=5",
+      "title": "현대차 위기론보다 더 심각한 ‘중국화’",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xMWZwWGNQUWhqT1VNdWlvNkREbmJyS1l0cG9OWUltZTNWVEc3OHVlNW84RXlyV0RlR1RUOXp0N2ROYUkzQWN2NXV1SUZYbW5Xa3BXRzA1amhJMlFKN0R5ODdsNFpIdjBBbFRGOUhQMHFwQQ?oc=5",
+      "source": "한겨레",
+      "date": "Fri, 04 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "중국에 남아도 떠나도 손해…진퇴양난 美 기업들",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BN3pUaW90ellKdlNMUlRiMGZXQUxlQUxKeFpTRUs5aTc2aGp3MUdNOE1YUURiSmxMV0VxSTJQYkJfbE5MbVV0amZhdFZpVE5WM01KTmpHcGNlTDZKVlFxMmx1cmdMZ0NEeEgzZ1NGMlFIQdIBdkFVX3lxTFBmRHI3S1RhWmM4Rm5GZHBlenBXZTBmY3E2VU9tajRETUJFN1FOTUozVldCZFE3ZUpTMDF5andJS0tTTkZYc2pxNk5WYzc0ak5uVDNQRzhkOHFYdTFqX1VjUm5xQmtRRl9YNzVieFRCRjlVUXowTFE?oc=5",
+      "source": "포춘코리아",
+      "date": "Thu, 03 Dec 2026 23:42:04 GMT"
+    },
+    {
+      "title": "\"중국 배워야 할 모델\" 경제개발 속도내나 김정은 '톈진구상' 주목",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE84OHZwelVQcFhkakJVeGdpTnhLRlZzLWVEbEtEOGVlYVBxRUZjTGRNSWZ4b1BUc1RYQ3AwSF9RZi1mc1d2Um1FcTQzVEQ4NFBWMm54YW1NWjVDTFZp?oc=5",
+      "source": "뉴스핌",
+      "date": "Thu, 03 Dec 2026 23:32:00 GMT"
+    },
+    {
+      "title": "\"동네 은행이 다 어디로 갔지?\"…5년 새 650곳 사라진 중국 [차이나 워치]",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83TXVOdzBPNXBPV0xneVdNNFpNdTlyXzdlQVVtZ2ppV1I5VTQ0NmduZnozMVU1RkI0QjZRdGlBZ0o3b2p5clliS1FzeTFyWjE4dHBOb0taV3VOZw?oc=5",
       "source": "한국경제",
-      "date": "Thu, 03 Dec 2026 21:29:03 GMT"
+      "date": "Thu, 03 Dec 2026 21:17:01 GMT"
     },
     {
       "title": "중국이 다시 쓰는 글로벌 원자재 지형도",
@@ -30,52 +48,34 @@
       "date": "Thu, 03 Dec 2026 15:11:32 GMT"
     },
     {
-      "title": "김정은 국빈 방중 마치고 귀국길, 톈진서 '경제 해법' 구상",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1qdW1HZmNLbjduQ2ZOWkozaHFOZkw1NVZjeWJ1OWtjVFVkTkc4cFBmYWhISXRJd05SOFo3MmFubHVxSmdjUWxRNm56N0c2NUFmU2JjN3hzRmZTVHUx?oc=5",
-      "source": "뉴스핌",
-      "date": "Thu, 03 Dec 2026 14:49:00 GMT"
+      "title": "[조용성의 현실중국] 김정은, 중국 발전모델 이식해 경제 현대화 추진한다",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82ZkU0MnQ2RHRpMjNjVWRJc3JOOWRnTzg4cUtVWVFreWZaN19ERXpNaWxPSVVNMWxVSWF5bW9Ya3JEZVBhc3ZfR0pWdXVaZUJ1QlE4WjFWdGJJQdIBWEFVX3lxTE5QWWV0Qk9mOHRBVVVINERaaDBXRGFrUi1sWmhrTDAwSlB4d0J0Y0FJS2Z4YVRTQUVsc3duaFRZc09JN0tIVXBLbFp3Q2ZnU3dvMU44MTZZMU0?oc=5",
+      "source": "아주경제",
+      "date": "Thu, 03 Dec 2026 00:22:37 GMT"
     },
     {
-      "title": "반도체 호황에 재정·산업정책 총동원…한국경제, AI중심 성장세 이어간다",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85cUFtRWczRmhTV2t3dDM1NmlKcDNoYVVfVzVVM1ROZjEyb0p2bEwzdDlnRkJqVUstZWN2bGV4TUk3T3ByZ2JMNXh5MlYxbWdzVVRyM2pHUmtJdFRzMTVFYUlPSnN2YlVFcUcwcQ?oc=5",
-      "source": "재외동포신문",
-      "date": "Thu, 03 Dec 2026 10:03:45 GMT"
+      "title": "[윤성민 칼럼] \"중국에 가장 밀리는 건 시간\"이라는 절규",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ucHhYdzZ4Zms0c2x1TnVyc0djY3NpWlA1ZEVMWVpXSzNFRGgwWVljbHU5YW9ENzhtTTFObDdjUTNVRzVfeVFRdXRBcUFWVEFOQWFfM2thT3BLZw?oc=5",
+      "source": "한국경제",
+      "date": "Wed, 02 Dec 2026 08:56:24 GMT"
     },
     {
-      "title": "“중국, 44년 전 김일성 땐 개혁개방 권유…김정은엔 장기집권 지지” – RFA 자유아시아방송",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9hT01EM3hFR3NmZnBXYkp1czRFNThrQTdIVkRaTG1qYzRWbElONUxsNndLNkNKblMzNUduNWI4cHNlaDYyUEZiRlpLQkVyZ3NrQmtZQ3prckQzMjlxTkFoczNUZFVRdVJxNVhMQ2VOWEJ3RUI5Ump4SEM5Zmc?oc=5",
-      "source": "Radio Free Asia",
-      "date": "Thu, 03 Dec 2026 08:38:27 GMT"
+      "title": "[이백순 칼럼] 중국 제조업 패권과 과잉 생산의 역설",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tV2pEZTNXcFc2VEt1UVRnbkE4eU1pUmJVMFplUmtKMW94Z1NsR0xmdWt3aXVPaDRZY2lVZ2l6YlY2LVViYVY5clJ6cWFVRXFhd3ItUTN3d3VTQdIBWEFVX3lxTFAwZjViZlBodjF2OHBxRXF4WkRubGFOckJXeXNiSVFrVnBEMmo2Z3VielJzSFpDU1VEMGlGNE5VbFQyZ3pUOWdQWlFYOVk1WWpzZnVEWUtPWFc?oc=5",
+      "source": "아주경제",
+      "date": "Wed, 02 Dec 2026 01:24:56 GMT"
     },
     {
-      "title": "[중국증시-마감] 경기 둔화 우려에 약보합…정책 기대감 약화",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9SWXBPUThzTkR2dXNnYnN1aVVnQmpsTVJZQ3NFbHRIbmVyT3pCQTVXbVVwNlhTRDZNbXBRcXladHFYbnRLR2pNRlo5Z1VOck5pdXB0NVhOWnlWdlpnekhIZGp3ZW1zbEE4SXJzaVVIZVg0dw?oc=5",
-      "source": "KB Think",
-      "date": "Thu, 03 Dec 2026 07:15:07 GMT"
+      "title": "북중 정상회담서 사라진 ‘비핵화’…중국, 북핵 용인 속에 북은 경제 실리 챙겼나?",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5aczlTNEx5OHQ2Q1ZQWkZBeEZJbEw5NE9HWjZjaXBibUZReFRHTmN4cWtWdUNrR29SQ1RGanMxZk1sZGUzMUxqYXB1bVpvVnFYWGhZeA?oc=5",
+      "source": "JTBC",
+      "date": "Tue, 01 Dec 2026 14:26:00 GMT"
     },
     {
-      "title": "김정은, 톈진항·산업시설 시찰⋯中 경제 현대화 모델에 주목",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBdDM5LUUwT1V6b0NXSnFBU2cxTm5zbUpNb1RCZzhxY28wVmViSzNWUkRkQlhhY0loc2lGV244VjNaVFFwTDJmRnJTY1FhM1J0NEV2Njh3SFV3Q1BVT20w?oc=5",
-      "source": "포커스온경제",
-      "date": "Thu, 03 Dec 2026 05:55:03 GMT"
-    },
-    {
-      "title": "中 리창 총리, 주요 국제 경제기구 책임자들과 ‘1+10’ 대화 개최-Xinhua",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52WXV4emI1NndWRFJxaXFGZ3JGY1pxQzktc0UxVEotVThHd3paV1phcnpObC11WTExMEtMZUhHZVZGcnB3M3FJYzlRa1BuSE1HQ3JNT1JsMG42VUxrYVhJVVFXbzd6Qm9JcEdkUl9SbjBiNzI1QXc?oc=5",
-      "source": "신화망",
-      "date": "Thu, 03 Dec 2026 01:24:20 GMT"
-    },
-    {
-      "title": "미 전문가들 \"북한, 러시아와 안보 밀착…중국에는 경제 지원 기대\"",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUG1iMTNiVGN4ZDk1enpEMGNpOXhadEk5bkpxVVVrRE5jYVVfRkxuRk9WU3hPSHB1TUVBcXdSZEJiVUxBWWJVaFQwU000NWswZDJ2Q3d2RXcxeEswOUJ6UDQyUTgxRk9HbzdBbWR6ek1jUU9vUmJWLUc0TkszS2ZiQkZsQ01QODVidDN4SnIzUlctZ9IBlAFBVV95cUxNZzEtazh0ZVVVLWJoRWhwbDJqMnA4RkROS1VBa3pXb0tyNHBOcmlhT2NjVnh5UDNTNlZXMHNrbmxEdUJQSWs5WHJGMElmeFFTeFVucHNVclpUdmpKY0NJX254VjlvREQzakVxQzZ5UFpub3ZxZGhKTE9EUGV2dlVXRmUtTWJnajZLejdKaWRBTVRseWtf?oc=5",
-      "source": "VOA 한국어 홈페이지",
-      "date": "Wed, 02 Dec 2026 15:54:05 GMT"
-    },
-    {
-      "title": "김정은, 베이징 떠나 톈진 도착... 중국 경제발전 현장 시찰 관측",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0SXVDQnRid0RLRVEyRkVrb1J5eDJvSG95NXgyTkhXX0lhbFZoa21fYjBzaG5JNlFuZlN3SjR4bC05NlVrNXZQQnZ2NVEwdVFzUmVDWWRySFR3VGZhSjJQR0ZYWmxrSnRlUW1UdzRnNEVqOURSelY00gF0QVVfeXFMTUxjclBEcUtnazhxYmZoSnRPMG1VREVZUGdNUWhHLTM4VUVZMXNhNk84WGhLZi1iNDlPTC1EaXpWNThtVzVFcWtOU1k2YWludmVtc0FWLVNJaWVvZzhGSGxwT0ZlWU9FZUlBRkJrREd1LThnT1A?oc=5",
-      "source": "OhmyNews",
-      "date": "Wed, 02 Dec 2026 12:31:00 GMT"
+      "title": "중국 경제 살아나면 세계 물가가 뛴다…BIS의 경고 [김주완의 글로벌머니 X파일]",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PbGg1SExRMG1yckJmenRJNXlVWnM5R0hjWDAzZm9FaGVnR1ZHNlVNb0x3b3k2cXBvdGlQbzZmSW1wbU5EMk11MFdtUDlDZGZPakFFcmQtRTFEZw?oc=5",
+      "source": "한국경제",
+      "date": "Tue, 01 Dec 2026 08:00:05 GMT"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-12-04T07:20:07+09:00",
+  "run_at_kst": "2026-12-04T20:10:07+09:00",
   "schema_version": "1.0",
   "sources": [
     "mining.com",
@@ -8,58 +8,70 @@
   "count": 14,
   "items": [
     {
+      "title": "Europe Is Burning Through Its Gas Reserves at the Fastest Pace in a Decade",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Europe-Is-Burning-Through-Its-Gas-Reserves-at-the-Fastest-Pace-in-a-Decade.html",
+      "source": "OilPrice",
+      "date": "Fri, 04 Dec 2026 04:30:00 -0600"
+    },
+    {
+      "title": "India’s Gasoline Benchmark Falls 28% but Pain at the Pump Persists",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Indias-Gasoline-Benchmark-Falls-28-but-Pain-at-the-Pump-Persists.html",
+      "source": "OilPrice",
+      "date": "Fri, 04 Dec 2026 03:00:00 -0600"
+    },
+    {
+      "title": "Argentina Targets Four More Firms Over Falklands Oil Development",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Argentina-Targets-Four-More-Firms-Over-Falklands-Oil-Development.html",
+      "source": "OilPrice",
+      "date": "Fri, 04 Dec 2026 01:45:00 -0600"
+    },
+    {
+      "title": "Oil Prices Slide Despite Escalating Attacks on Gulf Energy Infrastructure",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slide-Despite-Escalating-Attacks-on-Gulf-Energy-Infrastructure.html",
+      "source": "OilPrice",
+      "date": "Thu, 03 Dec 2026 23:45:00 -0600"
+    },
+    {
+      "title": "OPEC+ Is Fighting Over Market Share Before the Glut Even Arrives",
+      "link": "https://oilprice.com/Energy/Crude-Oil/OPEC-Is-Fighting-Over-Market-Share-Before-the-Glut-Even-Arrives.html",
+      "source": "OilPrice",
+      "date": "Thu, 03 Dec 2026 19:00:00 -0600"
+    },
+    {
+      "title": "The Permian's Next Oil Boom Lies Deeper",
+      "link": "https://oilprice.com/Energy/Crude-Oil/The-Permians-Next-Oil-Boom-Lies-Deeper.html",
+      "source": "OilPrice",
+      "date": "Thu, 03 Dec 2026 18:00:00 -0600"
+    },
+    {
+      "title": "Britain Moves to Ban New North Sea Oil Licenses",
+      "link": "https://oilprice.com/Energy/Energy-General/Britain-Moves-to-Ban-New-North-Sea-Oil-Licenses.html",
+      "source": "OilPrice",
+      "date": "Thu, 03 Dec 2026 17:00:00 -0600"
+    },
+    {
       "title": "Why Europe's New Energy Security Plan May Not Survive the Next Crisis",
       "link": "https://oilprice.com/Energy/Energy-General/Why-Europes-New-Energy-Security-Plan-May-Not-Survive-the-Next-Crisis.html",
       "source": "OilPrice",
       "date": "Thu, 03 Dec 2026 16:00:00 -0600"
     },
     {
-      "title": "AI’s Thirst for Water Is Becoming a Threat to Its Expansion",
-      "link": "https://oilprice.com/Energy/Energy-General/AIs-Thirst-for-Water-Is-Becoming-a-Threat-to-Its-Expansion.html",
-      "source": "OilPrice",
-      "date": "Thu, 03 Dec 2026 15:00:00 -0600"
+      "title": "Alaska judge upholds US Environmental Protection Agency’s Pebble mine veto",
+      "link": "https://www.mining.com/alaska-judge-upholds-us-environmental-protection-agencys-pebble-mine-veto/",
+      "source": "mining.com",
+      "date": "Thu, 03 Dec 2026 20:23:56 +0000"
     },
     {
-      "title": "Renewables Really Do Lower Electricity Prices. The Bill Is Hiding It",
-      "link": "https://oilprice.com/Alternative-Energy/Solar-Energy/Renewables-Really-Do-Lower-Electricity-Prices-The-Bill-Is-Hiding-It.html",
-      "source": "OilPrice",
-      "date": "Thu, 03 Dec 2026 14:00:00 -0600"
-    },
-    {
-      "title": "Trump Expands U.S. Influence in the Caucasus With Landmark Deals",
-      "link": "https://oilprice.com/Geopolitics/Asia/Trump-Expands-US-Influence-in-the-Caucasus-With-Landmark-Deals.html",
-      "source": "OilPrice",
-      "date": "Thu, 03 Dec 2026 13:00:00 -0600"
-    },
-    {
-      "title": "Dangote Eyes Third Megarefinery as European Refiners Retreat",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Dangote-Eyes-Third-Megarefinery-as-European-Refiners-Retreat.html",
-      "source": "OilPrice",
-      "date": "Thu, 03 Dec 2026 12:31:53 -0600"
-    },
-    {
-      "title": "Czech Refiner Takes Its Tax Battle to Brussels",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Czech-Refiner-Takes-Its-Tax-Battle-to-Brussels.html",
-      "source": "OilPrice",
-      "date": "Thu, 03 Dec 2026 12:30:00 -0600"
+      "title": "Cleveland-Cliffs CEO hands reins to son",
+      "link": "https://www.mining.com/cleveland-cliffs-ceo-hands-reins-to-son/",
+      "source": "mining.com",
+      "date": "Thu, 03 Dec 2026 19:16:04 +0000"
     },
     {
       "title": "Chile’s environmental regulator files five charges against BHP’s Cerro Colorado",
       "link": "https://www.mining.com/chiles-environmental-regulator-files-five-charges-against-bhps-cerro-colorado/",
       "source": "mining.com",
       "date": "Thu, 03 Dec 2026 18:21:23 +0000"
-    },
-    {
-      "title": "Energy Industry Faces a Costly Encryption Reset After NSA's AI Warning",
-      "link": "https://oilprice.com/Energy/Energy-General/Energy-Industry-Faces-a-Costly-Encryption-Reset-After-NSAs-AI-Warning.html",
-      "source": "OilPrice",
-      "date": "Thu, 03 Dec 2026 12:00:00 -0600"
-    },
-    {
-      "title": "BP Sets Aside $6.1 Billion for Deepwater Horizon",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/BP-Sets-Aside-61-Billion-for-Deepwater-Horizon.html",
-      "source": "OilPrice",
-      "date": "Thu, 03 Dec 2026 11:30:00 -0600"
     },
     {
       "title": "Gold price gains as crypto rout shakes faith in digital assets",
@@ -78,18 +90,6 @@
       "link": "https://www.mining.com/brazils-lula-to-appoint-former-chief-of-staff-as-mines-and-energy-minister/",
       "source": "mining.com",
       "date": "Thu, 03 Dec 2026 15:33:33 +0000"
-    },
-    {
-      "title": "Met coal miners plan 50% capacity boost despite green shift: report",
-      "link": "https://www.mining.com/met-coal-miners-plan-50-capacity-boost-despite-green-shift-report/",
-      "source": "mining.com",
-      "date": "Thu, 03 Dec 2026 13:00:00 +0000"
-    },
-    {
-      "title": "KoBold, Lifezone join forces on Burundi nickel project",
-      "link": "https://www.mining.com/kobold-lifezone-join-forces-on-burundi-nickel-project/",
-      "source": "mining.com",
-      "date": "Thu, 03 Dec 2026 12:03:00 +0000"
     }
   ]
 }
