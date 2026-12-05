@@ -1,10 +1,16 @@
 {
-  "run_at_kst": "2026-12-05T07:20:33+09:00",
+  "run_at_kst": "2026-12-05T14:10:07+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
+    {
+      "title": "중국이 다시 쓰는 글로벌 원자재 지형도",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vSVcxbVNPR3dOOE92RXhjRHAwX01CeWhTTjVDSDIzY1ExRDlfRDc4MDlrQk9WYk9EM0l5T1laNGZtODNUaTcxSGc4b2Fsb1N3SWcxc2hCUzZNUQ?oc=5",
+      "source": "네이버페이 머니스토리",
+      "date": "Fri, 04 Dec 2026 20:21:26 GMT"
+    },
     {
       "title": "김정은, 중국방문 마치고 귀국...경제팀은 러시아로",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAzZkRYbTdvc0RGWTl5NXoxU1JVZVd6RmlIMnhwWWwwWXc0bmxTWTdNcnhWQnV4bW53RVZ3VkJ5NUVHUTlpTjJZa2dGcy0wOHRSekZkejhqMHZacGJJU3c?oc=5",
@@ -42,10 +48,22 @@
       "date": "Thu, 03 Dec 2026 11:58:00 GMT"
     },
     {
+      "title": "AI 수출은 뛰는데 소비는 멈춰…중국 경제에 짙어지는 ‘K자형 양극화’",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBGUjlXLWZBOGpBbWxVangxZC1LeDg5bExSVFZuUlBqdWc5dF83bWQwVWVyMnRLcjZESEJwU0hVY1pKcjMwREVjUnJqWGtlSnY4dUNJUg?oc=5",
+      "source": ":: 위즈경제 ::",
+      "date": "Thu, 03 Dec 2026 08:00:00 GMT"
+    },
+    {
       "title": "김정은, 베이징 떠나 톈진 도착... 중국 경제발전 현장 시찰 관측",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0SXVDQnRid0RLRVEyRkVrb1J5eDJvSG95NXgyTkhXX0lhbFZoa21fYjBzaG5JNlFuZlN3SjR4bC05NlVrNXZQQnZ2NVEwdVFzUmVDWWRySFR3VGZhSjJQR0ZYWmxrSnRlUW1UdzRnNEVqOURSelY00gF0QVVfeXFMTUxjclBEcUtnazhxYmZoSnRPMG1VREVZUGdNUWhHLTM4VUVZMXNhNk84WGhLZi1iNDlPTC1EaXpWNThtVzVFcWtOU1k2YWludmVtc0FWLVNJaWVvZzhGSGxwT0ZlWU9FZUlBRkJrREd1LThnT1A?oc=5",
       "source": "OhmyNews",
       "date": "Wed, 02 Dec 2026 12:31:00 GMT"
+    },
+    {
+      "title": "[윤성민 칼럼] \"중국에 가장 밀리는 건 시간\"이라는 절규",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ucHhYdzZ4Zms0c2x1TnVyc0djY3NpWlA1ZEVMWVpXSzNFRGgwWVljbHU5YW9ENzhtTTFObDdjUTNVRzVfeVFRdXRBcUFWVEFOQWFfM2thT3BLZw?oc=5",
+      "source": "한국경제",
+      "date": "Wed, 02 Dec 2026 08:56:24 GMT"
     },
     {
       "title": "중국 희토류 수출규제로 “일본은 경제적 유사사태”",
@@ -54,28 +72,10 @@
       "date": "Wed, 02 Dec 2026 04:40:00 GMT"
     },
     {
-      "title": "세계로 뻗는 중국의 힘···내부는 썩고 있어 '모순'",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aSk1hNXMyLVozbElPMy1zVk5GWXYzMzdhYVBtTXRTRnNLaF9mRFMydW8zTXV4LW05Vk5PRlBPamJ4TjVmU2JnaV9zd1lTbG9BUXVVQzZDSEpuc2ZzbTNpdGY5MXdwakNzMUViRg?oc=5",
-      "source": "시사주간",
-      "date": "Tue, 01 Dec 2026 21:50:00 GMT"
-    },
-    {
       "title": "러시아 떠나 中에 손짓하는 김정은, 중국은 부담? 시진핑 \"건강한 경제 관계\" 꺼내",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80cVFqZTEta05leFV1eEVGYlJGcmhvTzh0aFREMkgxbHp3d3lLT3Z5azJVdjVyT0loNDMzSm5WX3gtLVpwaXJORERMZy0wX01FbEJpMjM2Y3pYMVluQ19hTl9RaE1NR1lMblR3?oc=5",
       "source": "프레시안",
       "date": "Tue, 01 Dec 2026 21:00:33 GMT"
-    },
-    {
-      "title": "[중앙시평] 중국은 왜 지금 북한과 밀착하려 하나",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWOWRGWkcxMElueElwaW1PbXVLMHk0R2pRZlJSMmp2NVhkOEhCRFIxNDc5XzVHWmN0ek11MV83VndjMy1FODYzenVWMUo2cy1VWnBkQmlB?oc=5",
-      "source": "중앙일보",
-      "date": "Tue, 01 Dec 2026 15:20:00 GMT"
-    },
-    {
-      "title": "북중 정상회담서 사라진 ‘비핵화’…중국, 북핵 용인 속에 북은 경제 실리 챙겼나?",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5aczlTNEx5OHQ2Q1ZQWkZBeEZJbEw5NE9HWjZjaXBibUZReFRHTmN4cWtWdUNrR29SQ1RGanMxZk1sZGUzMUxqYXB1bVpvVnFYWGhZeA?oc=5",
-      "source": "JTBC",
-      "date": "Tue, 01 Dec 2026 14:26:00 GMT"
     }
   ]
 }
