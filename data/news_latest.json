@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-12-05T07:20:33+09:00",
+  "run_at_kst": "2026-12-05T10:10:06+09:00",
   "schema_version": "1.0",
   "sources": [
     "mining.com",
@@ -8,10 +8,28 @@
   "count": 14,
   "items": [
     {
+      "title": "World’s biggest mining companies lose $617 billion in three months as copper joins the rout",
+      "link": "https://www.mining.com/worlds-biggest-mining-companies-lose-617-billion-in-three-months-as-copper-joins-the-rout/",
+      "source": "mining.com",
+      "date": "Sat, 05 Dec 2026 00:08:14 +0000"
+    },
+    {
+      "title": "MIT Lithium Method Tops 95% Extraction Across 17 Rock Types",
+      "link": "https://oilprice.com/Metals/Commodities/MIT-Lithium-Method-Tops-95-Extraction-Across-17-Rock-Types.html",
+      "source": "OilPrice",
+      "date": "Fri, 04 Dec 2026 17:00:00 -0600"
+    },
+    {
       "title": "Earth’s Ores Beat Most Asteroids, a New Space Mining Report Finds",
       "link": "https://oilprice.com/Metals/Commodities/Earths-Ores-Beat-Most-Asteroids-a-New-Space-Mining-Report-Finds.html",
       "source": "OilPrice",
       "date": "Fri, 04 Dec 2026 15:00:00 -0600"
+    },
+    {
+      "title": "Militants attack Barrick Mining’s Reko Diq project in Pakistan",
+      "link": "https://www.mining.com/militants-attack-barrick-minings-reko-diq-project-in-pakistan/",
+      "source": "mining.com",
+      "date": "Fri, 04 Dec 2026 19:23:48 +0000"
     },
     {
       "title": "When Congress comes calling for critical minerals companies",
@@ -72,24 +90,6 @@
       "link": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Tankers-Hit-Mines-in-Hormuz.html",
       "source": "OilPrice",
       "date": "Fri, 04 Dec 2026 09:12:00 -0600"
-    },
-    {
-      "title": "NATO Divided Over Shooting Down Russian Missiles Over Ukraine",
-      "link": "https://oilprice.com/Geopolitics/Europe/NATO-Divided-Over-Shooting-Down-Russian-Missiles-Over-Ukraine.html",
-      "source": "OilPrice",
-      "date": "Fri, 04 Dec 2026 09:00:00 -0600"
-    },
-    {
-      "title": "Namibia court clears hurdle to Elizabeth Bay mine restart",
-      "link": "https://www.mining.com/namibia-court-clears-hurdle-to-elizabeth-bay-mine-restart/",
-      "source": "mining.com",
-      "date": "Fri, 04 Dec 2026 13:23:57 +0000"
-    },
-    {
-      "title": "Op-Ed: Saudi Arabia and Aramco’s next frontier should be mining",
-      "link": "https://www.mining.com/op-ed-saudi-arabia-and-aramcos-next-frontier-should-be-mining/",
-      "source": "mining.com",
-      "date": "Fri, 04 Dec 2026 10:13:00 +0000"
     }
   ]
 }
