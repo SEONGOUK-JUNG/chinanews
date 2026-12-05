@@ -1,10 +1,22 @@
 {
-  "run_at_kst": "2026-12-05T20:10:06+09:00",
+  "run_at_kst": "2026-12-06T07:20:07+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
+    {
+      "title": "중국·프랑스, 화상통화서 경제 협력 강화 합의 - 보도",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9nQmYyQnQtcVdQaVMxbFdzaGpTN2s0SFpNNFh5SGFTMGdMTDcxdEdUU2xMTjRlV3BTZUZiLXRmSGNDb3VoYTVWUDctWFJIOHA4ZnJudzZPOG9VR2FfQWdRZHJUa0RhT0U3ekE?oc=5",
+      "source": "Investing.com 한국어",
+      "date": "Sat, 05 Dec 2026 12:20:00 GMT"
+    },
+    {
+      "title": "김정은, 중국방문 마치고 귀국...경제팀은 러시아로",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBSV1laczZxU2kxSHkyNG54MGNaOHVjSExiUElFVV9FZjdKVnMwT0JCMWhoRXNlN1pCRS16RVJ2TVdraTRMXzVDSGRTZ21BQkhOUG1UdmViMWR5Ymd2Rnc?oc=5",
+      "source": "YTN",
+      "date": "Sat, 05 Dec 2026 01:42:00 GMT"
+    },
     {
       "title": "중국경제 중장기 성장 전망과 성장구조 변화에 대한 연구 | 기타 | 보고서 | 발간물",
       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQaW5vU3UyVGNtVU95NWk4bGx2d0ZZdDFpcWhyanI4RFA3Mjd1UHcwT1k0dG1wZjBUSy1oaUhhNDVGOEJEZnNLYlU5Ukt2cDBpSUQ3amcyTTNwTkUwY3RvQ2NVazIzdVp0VTJYcmVwS0MxeDR4V0hISVVpLXdYa0ZtejJQSktUbnhCQXZRUUJ5NWFRWEFqNDdWSnZoMnluS1JpUzI1aW1LNFR5aHJuZWhyajlRdVZ1NHpoQk44RTZDU3Zob2RFbC1wRzZyVDdMcmR6T1FUSmV0VlhaM25vU1J6RFZYbXc?oc=5",
@@ -16,12 +28,6 @@
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vSVcxbVNPR3dOOE92RXhjRHAwX01CeWhTTjVDSDIzY1ExRDlfRDc4MDlrQk9WYk9EM0l5T1laNGZtODNUaTcxSGc4b2Fsb1N3SWcxc2hCUzZNUQ?oc=5",
       "source": "네이버페이 머니스토리",
       "date": "Fri, 04 Dec 2026 20:21:26 GMT"
-    },
-    {
-      "title": "김정은, 중국방문 마치고 귀국...경제팀은 러시아로",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAzZkRYbTdvc0RGWTl5NXoxU1JVZVd6RmlIMnhwWWwwWXc0bmxTWTdNcnhWQnV4bW53RVZ3VkJ5NUVHUTlpTjJZa2dGcy0wOHRSekZkejhqMHZacGJJU3c?oc=5",
-      "source": "YTN",
-      "date": "Fri, 04 Dec 2026 11:45:00 GMT"
     },
     {
       "title": "'미중 기술경쟁' 속 내년 中경제정책은…주요 회의 잇따라",
@@ -36,28 +42,22 @@
       "date": "Fri, 04 Dec 2026 08:02:24 GMT"
     },
     {
-      "title": "현대차 위기론보다 더 심각한 ‘중국화’",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xMWZwWGNQUWhqT1VNdWlvNkREbmJyS1l0cG9OWUltZTNWVEc3OHVlNW84RXlyV0RlR1RUOXp0N2ROYUkzQWN2NXV1SUZYbW5Xa3BXRzA1amhJMlFKN0R5ODdsNFpIdjBBbFRGOUhQMHFwQQ?oc=5",
-      "source": "한겨레",
-      "date": "Fri, 04 Dec 2026 05:05:00 GMT"
+      "title": "스마트 경제가 어떻게 중국의 새로운 발전 우위를 형성할까",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1tbGk0WmtxdFZtejRaZUIwWmkxTjBJY0lGblY0aGVhSXVfLVQ2NlpucG5zUkVFZ056STRIMjRtblJXTWp3azhhNGQtTXhjbU8wWi16M0dfQ1ZiYlhaMEllaUFsb21HRkFCcENJ?oc=5",
+      "source": "인민망 한국어판",
+      "date": "Thu, 03 Dec 2026 09:51:00 GMT"
     },
     {
-      "title": "중국에 남아도 떠나도 손해…진퇴양난 美 기업들",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BN3pUaW90ellKdlNMUlRiMGZXQUxlQUxKeFpTRUs5aTc2aGp3MUdNOE1YUURiSmxMV0VxSTJQYkJfbE5MbVV0amZhdFZpVE5WM01KTmpHcGNlTDZKVlFxMmx1cmdMZ0NEeEgzZ1NGMlFIQdIBdkFVX3lxTFBmRHI3S1RhWmM4Rm5GZHBlenBXZTBmY3E2VU9tajRETUJFN1FOTUozVldCZFE3ZUpTMDF5andJS0tTTkZYc2pxNk5WYzc0ak5uVDNQRzhkOHFYdTFqX1VjUm5xQmtRRl9YNzVieFRCRjlVUXowTFE?oc=5",
-      "source": "포춘코리아",
-      "date": "Thu, 03 Dec 2026 23:42:04 GMT"
+      "title": "AI 수출은 뛰는데 소비는 멈춰…중국 경제에 짙어지는 ‘K자형 양극화’",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBGUjlXLWZBOGpBbWxVangxZC1LeDg5bExSVFZuUlBqdWc5dF83bWQwVWVyMnRLcjZESEJwU0hVY1pKcjMwREVjUnJqWGtlSnY4dUNJUg?oc=5",
+      "source": ":: 위즈경제 ::",
+      "date": "Thu, 03 Dec 2026 08:00:00 GMT"
     },
     {
-      "title": "\"중국 배워야 할 모델\" 경제개발 속도내나 김정은 '톈진구상' 주목",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE84OHZwelVQcFhkakJVeGdpTnhLRlZzLWVEbEtEOGVlYVBxRUZjTGRNSWZ4b1BUc1RYQ3AwSF9RZi1mc1d2Um1FcTQzVEQ4NFBWMm54YW1NWjVDTFZp?oc=5",
-      "source": "뉴스핌",
-      "date": "Thu, 03 Dec 2026 23:32:00 GMT"
-    },
-    {
-      "title": "\"동네 은행이 다 어디로 갔지?\"…5년 새 650곳 사라진 중국 [차이나 워치]",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83TXVOdzBPNXBPV0xneVdNNFpNdTlyXzdlQVVtZ2ppV1I5VTQ0NmduZnozMVU1RkI0QjZRdGlBZ0o3b2p5clliS1FzeTFyWjE4dHBOb0taV3VOZw?oc=5",
-      "source": "한국경제",
-      "date": "Thu, 03 Dec 2026 21:17:01 GMT"
+      "title": "미 전문가들 \"북한, 러시아와 안보 밀착…중국에는 경제 지원 기대\"",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUG1iMTNiVGN4ZDk1enpEMGNpOXhadEk5bkpxVVVrRE5jYVVfRkxuRk9WU3hPSHB1TUVBcXdSZEJiVUxBWWJVaFQwU000NWswZDJ2Q3d2RXcxeEswOUJ6UDQyUTgxRk9HbzdBbWR6ek1jUU9vUmJWLUc0TkszS2ZiQkZsQ01QODVidDN4SnIzUlctZ9IBlAFBVV95cUxNZzEtazh0ZVVVLWJoRWhwbDJqMnA4RkROS1VBa3pXb0tyNHBOcmlhT2NjVnh5UDNTNlZXMHNrbmxEdUJQSWs5WHJGMElmeFFTeFVucHNVclpUdmpKY0NJX254VjlvREQzakVxQzZ5UFpub3ZxZGhKTE9EUGV2dlVXRmUtTWJnajZLejdKaWRBTVRseWtf?oc=5",
+      "source": "VOA 한국어 홈페이지",
+      "date": "Wed, 02 Dec 2026 15:54:05 GMT"
     },
     {
       "title": "김정은, 베이징 떠나 톈진 도착... 중국 경제발전 현장 시찰 관측",
@@ -66,16 +66,16 @@
       "date": "Wed, 02 Dec 2026 12:31:00 GMT"
     },
     {
-      "title": "[윤성민 칼럼] \"중국에 가장 밀리는 건 시간\"이라는 절규",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ucHhYdzZ4Zms0c2x1TnVyc0djY3NpWlA1ZEVMWVpXSzNFRGgwWVljbHU5YW9ENzhtTTFObDdjUTNVRzVfeVFRdXRBcUFWVEFOQWFfM2thT3BLZw?oc=5",
-      "source": "한국경제",
-      "date": "Wed, 02 Dec 2026 08:56:24 GMT"
+      "title": "AI투자 늘리는 중국 '불균등 이중 경제’는 더 악화",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XY3lTOE1aQWxSNlRVVVR4VjVPdWI2NGRrbkJjdnBuOFpkUzhZRC1nbUVqS3ZSSTA0UWE5ZUdrNVhHb3dyUjlfUGJEY2FxbnBHUVBaeHRCcGUwZ3ZCNHBMWmI5blI5aW1QbkNIMw?oc=5",
+      "source": "세상을 바꾸는 시민언론 민들레",
+      "date": "Mon, 23 Nov 2026 08:00:00 GMT"
     },
     {
-      "title": "중국 희토류 수출규제로 “일본은 경제적 유사사태”",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jNGljRnpxYUpxOXktN3YzeWt0THA2TmRyaVROdU1XUW5oS01ua1RqSHBIcDN1eEJhYi1Hd3duOEthRm1yOFhyRHZsRkphUmd6UkZ0UlZsRVM2QktoSXFSUjlMajNtRE40OHBfXw?oc=5",
-      "source": "세상을 바꾸는 시민언론 민들레",
-      "date": "Wed, 02 Dec 2026 04:40:00 GMT"
+      "title": "[김학균의 쓰고 달콤한 경제]중국 제조업의 약진과 자본 효율성의 딜레마",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zdkt5M1UtQXhsbXY0NG9odkFid0tiZFlNcV9aM0ttX2VNQkRJUUV5TThtLXhZWjlMTVF0S3E0U0VOSVJvNDlKcU1QLXJ6RGRiUjZWZmdRMExBUdIBX0FVX3lxTFBQR1FOLWd3UWhGUTNjWGttRVhfVzBVT3p1dS1kTEYwRzU2LUd0c2tDRmlBVi1OT3VKanRWN0NmV0lqX2FYeFI0ZEhjYUpKcm0tSHFDdENjSGg3NzQ1a0Jn?oc=5",
+      "source": "경향신문",
+      "date": "Thu, 19 Nov 2026 08:00:00 GMT"
     }
   ]
 }

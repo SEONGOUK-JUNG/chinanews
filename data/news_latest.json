@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-12-05T10:10:06+09:00",
+  "run_at_kst": "2026-12-06T07:20:07+09:00",
   "schema_version": "1.0",
   "sources": [
     "mining.com",
@@ -7,6 +7,36 @@
   ],
   "count": 14,
   "items": [
+    {
+      "title": "Trump Officials Claim U.S. Could Get $3.5B from Bizarre Lukoil Deal",
+      "link": "https://oilprice.com/Energy/Energy-General/Trump-Officials-Claim-US-Could-Get-35B-from-Bizarre-Lukoil-Deal.html",
+      "source": "OilPrice",
+      "date": "Sat, 05 Dec 2026 16:00:00 -0600"
+    },
+    {
+      "title": "Iran Braces for a Winter of Blackouts and Gas Shortages",
+      "link": "https://oilprice.com/Energy/Energy-General/Iran-Braces-for-a-Winter-of-Blackouts-and-Gas-Shortages.html",
+      "source": "OilPrice",
+      "date": "Sat, 05 Dec 2026 14:00:00 -0600"
+    },
+    {
+      "title": "Can an Underwater Kite Finally Make Tidal Power Commercially Viable?",
+      "link": "https://oilprice.com/Energy/Energy-General/Can-an-Underwater-Kite-Finally-Make-Tidal-Power-Commercially-Viable.html",
+      "source": "OilPrice",
+      "date": "Sat, 05 Dec 2026 12:00:00 -0600"
+    },
+    {
+      "title": "Reko Diq hostage crisis puts Pakistan’s mining security pledge on trial at Barrick’s gate",
+      "link": "https://www.mining.com/reko-diq-hostage-crisis-puts-pakistans-mining-security-pledge-on-trial-at-barricks-gate/",
+      "source": "mining.com",
+      "date": "Sat, 05 Dec 2026 16:03:55 +0000"
+    },
+    {
+      "title": "Trump’s Solar Crackdown Sparks Growing Republican Opposition",
+      "link": "https://oilprice.com/Alternative-Energy/Solar-Energy/Trumps-Solar-Crackdown-Sparks-Growing-Republican-Opposition.html",
+      "source": "OilPrice",
+      "date": "Sat, 05 Dec 2026 10:00:00 -0600"
+    },
     {
       "title": "World’s biggest mining companies lose $617 billion in three months as copper joins the rout",
       "link": "https://www.mining.com/worlds-biggest-mining-companies-lose-617-billion-in-three-months-as-copper-joins-the-rout/",
@@ -60,36 +90,6 @@
       "link": "https://oilprice.com/Energy/Energy-General/Britains-Biggest-Undeveloped-Oilfield-Faces-Fresh-Delays.html",
       "source": "OilPrice",
       "date": "Fri, 04 Dec 2026 11:00:00 -0600"
-    },
-    {
-      "title": "Oil Prices Tumble as Demand Fears Overshadow Hormuz Risks",
-      "link": "https://oilprice.com/Energy/Crude-Oil/Oil-Prices-Tumble-as-Demand-Fears-Overshadow-Hormuz-Risks.html",
-      "source": "OilPrice",
-      "date": "Fri, 04 Dec 2026 10:44:00 -0600"
-    },
-    {
-      "title": "Renewables Hit Record 65.4% Share of Germany’s Power Generation",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Renewables-Hit-Record-654-Share-of-Germanys-Power-Generation.html",
-      "source": "OilPrice",
-      "date": "Fri, 04 Dec 2026 10:30:00 -0600"
-    },
-    {
-      "title": "UK Mulls Changes to Wind Power Trade to Slash Grid Balancing Cost",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/UK-Mulls-Changes-to-Wind-Power-Trade-to-Slash-Grid-Balancing-Cost.html",
-      "source": "OilPrice",
-      "date": "Fri, 04 Dec 2026 09:30:00 -0600"
-    },
-    {
-      "title": "Kavango expands Zimbabwe gold portfolio with Nara deal",
-      "link": "https://www.mining.com/kavango-expands-zimbabwe-gold-portfolio-with-nara-deal/",
-      "source": "mining.com",
-      "date": "Fri, 04 Dec 2026 15:26:31 +0000"
-    },
-    {
-      "title": "Iran Claims Three More Tankers Hit Mines in Hormuz",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Tankers-Hit-Mines-in-Hormuz.html",
-      "source": "OilPrice",
-      "date": "Fri, 04 Dec 2026 09:12:00 -0600"
     }
   ]
 }

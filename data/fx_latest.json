@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-12-05T13:00:10.180158+09:00",
+  "run_at_kst": "2026-12-06T07:00:09.427531+09:00",
   "source": "Yahoo Finance (yfinance)",
   "source_url": "https://finance.yahoo.com/currencies",
   "delay": "15-20min",
@@ -45,9 +45,9 @@
     "usd_cny": {
       "name": "USD/CNY",
       "memo": "달러/위안 (Yahoo 직접)",
-      "value": 6.6693,
+      "value": 6.6548,
       "prev_value": 6.6513,
-      "change_pct": 0.2706,
+      "change_pct": 0.0526,
       "source": "yfinance",
       "ticker": "USDCNY=X"
     }
