@@ -1,10 +1,16 @@
 {
-  "run_at_kst": "2026-12-05T14:10:07+09:00",
+  "run_at_kst": "2026-12-05T20:10:06+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
+    {
+      "title": "중국경제 중장기 성장 전망과 성장구조 변화에 대한 연구 | 기타 | 보고서 | 발간물",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQaW5vU3UyVGNtVU95NWk4bGx2d0ZZdDFpcWhyanI4RFA3Mjd1UHcwT1k0dG1wZjBUSy1oaUhhNDVGOEJEZnNLYlU5Ukt2cDBpSUQ3amcyTTNwTkUwY3RvQ2NVazIzdVp0VTJYcmVwS0MxeDR4V0hISVVpLXdYa0ZtejJQSktUbnhCQXZRUUJ5NWFRWEFqNDdWSnZoMnluS1JpUzI1aW1LNFR5aHJuZWhyajlRdVZ1NHpoQk44RTZDU3Zob2RFbC1wRzZyVDdMcmR6T1FUSmV0VlhaM25vU1J6RFZYbXc?oc=5",
+      "source": "대외경제정책연구원",
+      "date": "Fri, 04 Dec 2026 22:23:28 GMT"
+    },
     {
       "title": "중국이 다시 쓰는 글로벌 원자재 지형도",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vSVcxbVNPR3dOOE92RXhjRHAwX01CeWhTTjVDSDIzY1ExRDlfRDc4MDlrQk9WYk9EM0l5T1laNGZtODNUaTcxSGc4b2Fsb1N3SWcxc2hCUzZNUQ?oc=5",
@@ -16,6 +22,18 @@
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAzZkRYbTdvc0RGWTl5NXoxU1JVZVd6RmlIMnhwWWwwWXc0bmxTWTdNcnhWQnV4bW53RVZ3VkJ5NUVHUTlpTjJZa2dGcy0wOHRSekZkejhqMHZacGJJU3c?oc=5",
       "source": "YTN",
       "date": "Fri, 04 Dec 2026 11:45:00 GMT"
+    },
+    {
+      "title": "'미중 기술경쟁' 속 내년 中경제정책은…주요 회의 잇따라",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9laVhqYWE1eHN6SVpVajBxQ0FIN3lmRmZBb3cyejBkNHNhWEppR3lKblNBSnBwY0hPWkpoaVI4ZGRvUHd3TXZEbzFrU3lNR1FyVkFIVnE3QWtIVzdKZjRsONIBYEFVX3lxTE9laVhqYWE1eHN6SVpVajBxQ0FIN3lmRmZBb3cyejBkNHNhWEppR3lKblNBSnBwY0hPWkpoaVI4ZGRvUHd3TXZEbzFrU3lNR1FyVkFIVnE3QWtIVzdKZjRsOA?oc=5",
+      "source": "연합뉴스",
+      "date": "Fri, 04 Dec 2026 08:39:49 GMT"
+    },
+    {
+      "title": "아문디는 중국 경제에 대해 낙관적인 전망을 보이고 있지만, 중국 주식에 대해서는 신중한 태도를 보이고 있다.",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zNUFCOEduN18yLXRkS1BzUEtpMi1XSWtIOWNqd3ltYjZFZnp1MHZyY0dablVnVnBIREhNWjRfdGJvaFBnR1ZYZFluM3BuazhDc2g1c2hOUkxZVFpyMGd4Q19wQmdsdjQwaWp2bHFOV0Q3eHI5SXBv?oc=5",
+      "source": "TradingView",
+      "date": "Fri, 04 Dec 2026 08:02:24 GMT"
     },
     {
       "title": "현대차 위기론보다 더 심각한 ‘중국화’",
@@ -42,18 +60,6 @@
       "date": "Thu, 03 Dec 2026 21:17:01 GMT"
     },
     {
-      "title": "시진핑 만난 뒤 톈진 향한 김정은…도시 현대화·경제개발 성과 배울까",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fRHR2Tk15dHREanBmY0dPMkJjQWZSSkNnd2JGUXM3WEZCSXQzMWs3VTFPZ0NqLVp6NEJoVWxCUlhTQWJBTXRIVmVfLWVBckp3RHlOUTVmd0VSQ2tqcVJaYk92SXFTTXFKZk9ndA?oc=5",
-      "source": "한겨레",
-      "date": "Thu, 03 Dec 2026 11:58:00 GMT"
-    },
-    {
-      "title": "AI 수출은 뛰는데 소비는 멈춰…중국 경제에 짙어지는 ‘K자형 양극화’",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBGUjlXLWZBOGpBbWxVangxZC1LeDg5bExSVFZuUlBqdWc5dF83bWQwVWVyMnRLcjZESEJwU0hVY1pKcjMwREVjUnJqWGtlSnY4dUNJUg?oc=5",
-      "source": ":: 위즈경제 ::",
-      "date": "Thu, 03 Dec 2026 08:00:00 GMT"
-    },
-    {
       "title": "김정은, 베이징 떠나 톈진 도착... 중국 경제발전 현장 시찰 관측",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0SXVDQnRid0RLRVEyRkVrb1J5eDJvSG95NXgyTkhXX0lhbFZoa21fYjBzaG5JNlFuZlN3SjR4bC05NlVrNXZQQnZ2NVEwdVFzUmVDWWRySFR3VGZhSjJQR0ZYWmxrSnRlUW1UdzRnNEVqOURSelY00gF0QVVfeXFMTUxjclBEcUtnazhxYmZoSnRPMG1VREVZUGdNUWhHLTM4VUVZMXNhNk84WGhLZi1iNDlPTC1EaXpWNThtVzVFcWtOU1k2YWludmVtc0FWLVNJaWVvZzhGSGxwT0ZlWU9FZUlBRkJrREd1LThnT1A?oc=5",
       "source": "OhmyNews",
@@ -70,12 +76,6 @@
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jNGljRnpxYUpxOXktN3YzeWt0THA2TmRyaVROdU1XUW5oS01ua1RqSHBIcDN1eEJhYi1Hd3duOEthRm1yOFhyRHZsRkphUmd6UkZ0UlZsRVM2QktoSXFSUjlMajNtRE40OHBfXw?oc=5",
       "source": "세상을 바꾸는 시민언론 민들레",
       "date": "Wed, 02 Dec 2026 04:40:00 GMT"
-    },
-    {
-      "title": "러시아 떠나 中에 손짓하는 김정은, 중국은 부담? 시진핑 \"건강한 경제 관계\" 꺼내",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80cVFqZTEta05leFV1eEVGYlJGcmhvTzh0aFREMkgxbHp3d3lLT3Z5azJVdjVyT0loNDMzSm5WX3gtLVpwaXJORERMZy0wX01FbEJpMjM2Y3pYMVluQ19hTl9RaE1NR1lMblR3?oc=5",
-      "source": "프레시안",
-      "date": "Tue, 01 Dec 2026 21:00:33 GMT"
     }
   ]
 }
