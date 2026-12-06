@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-12-06T07:20:07+09:00",
+  "run_at_kst": "2026-12-06T10:10:07+09:00",
   "schema_version": "1.0",
   "sources": [
     "mining.com",
@@ -7,6 +7,12 @@
   ],
   "count": 14,
   "items": [
+    {
+      "title": "Russia Nears a Second Gas Route to China as Europe Closes Its Market",
+      "link": "https://oilprice.com/Energy/Natural-Gas/Russia-Nears-a-Second-Gas-Route-to-China-as-Europe-Closes-Its-Market.html",
+      "source": "OilPrice",
+      "date": "Sat, 05 Dec 2026 18:00:00 -0600"
+    },
     {
       "title": "Trump Officials Claim U.S. Could Get $3.5B from Bizarre Lukoil Deal",
       "link": "https://oilprice.com/Energy/Energy-General/Trump-Officials-Claim-US-Could-Get-35B-from-Bizarre-Lukoil-Deal.html",
@@ -84,12 +90,6 @@
       "link": "https://www.mining.com/critical-metals-completes-pilot-plant-build-at-tanbreez-rare-earth-project-in-greenland/",
       "source": "mining.com",
       "date": "Fri, 04 Dec 2026 18:31:39 +0000"
-    },
-    {
-      "title": "Britain’s Biggest Undeveloped Oilfield Faces Fresh Delays",
-      "link": "https://oilprice.com/Energy/Energy-General/Britains-Biggest-Undeveloped-Oilfield-Faces-Fresh-Delays.html",
-      "source": "OilPrice",
-      "date": "Fri, 04 Dec 2026 11:00:00 -0600"
     }
   ]
 }
