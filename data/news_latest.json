@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-12-06T10:10:07+09:00",
+  "run_at_kst": "2026-12-07T07:20:07+09:00",
   "schema_version": "1.0",
   "sources": [
     "mining.com",
@@ -7,6 +7,36 @@
   ],
   "count": 14,
   "items": [
+    {
+      "title": "Asia Turns to Coal as Europe Is Forced to Buy Expensive LNG",
+      "link": "https://oilprice.com/Energy/Natural-Gas/Asia-Turns-to-Coal-as-Europe-Is-Forced-to-Buy-Expensive-LNG.html",
+      "source": "OilPrice",
+      "date": "Sun, 06 Dec 2026 16:00:00 -0600"
+    },
+    {
+      "title": "Europe Faces Its Toughest Winter Energy Test Since 2022",
+      "link": "https://oilprice.com/Energy/Energy-General/Europe-Faces-Its-Toughest-Winter-Energy-Test-Since-2022.html",
+      "source": "OilPrice",
+      "date": "Sun, 06 Dec 2026 14:00:00 -0600"
+    },
+    {
+      "title": "When a test becomes a crisis",
+      "link": "https://www.mining.com/when-a-test-becomes-a-crisis/",
+      "source": "mining.com",
+      "date": "Sun, 06 Dec 2026 18:27:50 +0000"
+    },
+    {
+      "title": "London's AI Boom Is Short on Jobs, Oxford Economics Warns",
+      "link": "https://oilprice.com/Energy/Energy-General/Londons-AI-Boom-Is-Short-on-Jobs-Oxford-Economics-Warns.html",
+      "source": "OilPrice",
+      "date": "Sun, 06 Dec 2026 12:00:00 -0600"
+    },
+    {
+      "title": "How the Iran War Is Permanently Reshaping Global Energy Markets",
+      "link": "https://oilprice.com/Energy/Energy-General/How-the-Iran-War-Is-Permanently-Reshaping-Global-Energy-Markets.html",
+      "source": "OilPrice",
+      "date": "Sun, 06 Dec 2026 10:00:00 -0600"
+    },
     {
       "title": "Russia Nears a Second Gas Route to China as Europe Closes Its Market",
       "link": "https://oilprice.com/Energy/Natural-Gas/Russia-Nears-a-Second-Gas-Route-to-China-as-Europe-Closes-Its-Market.html",
@@ -32,34 +62,10 @@
       "date": "Sat, 05 Dec 2026 12:00:00 -0600"
     },
     {
-      "title": "Reko Diq hostage crisis puts Pakistan’s mining security pledge on trial at Barrick’s gate",
-      "link": "https://www.mining.com/reko-diq-hostage-crisis-puts-pakistans-mining-security-pledge-on-trial-at-barricks-gate/",
-      "source": "mining.com",
-      "date": "Sat, 05 Dec 2026 16:03:55 +0000"
-    },
-    {
-      "title": "Trump’s Solar Crackdown Sparks Growing Republican Opposition",
-      "link": "https://oilprice.com/Alternative-Energy/Solar-Energy/Trumps-Solar-Crackdown-Sparks-Growing-Republican-Opposition.html",
-      "source": "OilPrice",
-      "date": "Sat, 05 Dec 2026 10:00:00 -0600"
-    },
-    {
       "title": "World’s biggest mining companies lose $617 billion in three months as copper joins the rout",
       "link": "https://www.mining.com/worlds-biggest-mining-companies-lose-617-billion-in-three-months-as-copper-joins-the-rout/",
       "source": "mining.com",
       "date": "Sat, 05 Dec 2026 00:08:14 +0000"
-    },
-    {
-      "title": "MIT Lithium Method Tops 95% Extraction Across 17 Rock Types",
-      "link": "https://oilprice.com/Metals/Commodities/MIT-Lithium-Method-Tops-95-Extraction-Across-17-Rock-Types.html",
-      "source": "OilPrice",
-      "date": "Fri, 04 Dec 2026 17:00:00 -0600"
-    },
-    {
-      "title": "Earth’s Ores Beat Most Asteroids, a New Space Mining Report Finds",
-      "link": "https://oilprice.com/Metals/Commodities/Earths-Ores-Beat-Most-Asteroids-a-New-Space-Mining-Report-Finds.html",
-      "source": "OilPrice",
-      "date": "Fri, 04 Dec 2026 15:00:00 -0600"
     },
     {
       "title": "Militants attack Barrick Mining’s Reko Diq project in Pakistan",
@@ -78,12 +84,6 @@
       "link": "https://www.mining.com/australias-largest-rare-earth-deposit-tied-to-ancient-continental-breakup/",
       "source": "mining.com",
       "date": "Fri, 04 Dec 2026 19:03:11 +0000"
-    },
-    {
-      "title": "U.S. Oil, Gas Rig Count Still Stuck in the Mud",
-      "link": "https://oilprice.com/Energy/Crude-Oil/US-Oil-Gas-Rig-Count-Still-Stuck-in-the-Mud.html",
-      "source": "OilPrice",
-      "date": "Fri, 04 Dec 2026 12:32:00 -0600"
     },
     {
       "title": "Critical Metals completes pilot plant build at Tanbreez rare earth project in Greenland",
