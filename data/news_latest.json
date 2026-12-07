@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-12-07T07:20:07+09:00",
+  "run_at_kst": "2026-12-07T20:10:07+09:00",
   "schema_version": "1.0",
   "sources": [
     "mining.com",
@@ -7,6 +7,36 @@
   ],
   "count": 14,
   "items": [
+    {
+      "title": "UK Power Grid Issues Fresh Warning as Wind Generation Slumps",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/UK-Power-Grid-Issues-Fresh-Warning-as-Wind-Generation-Slumps.html",
+      "source": "OilPrice",
+      "date": "Mon, 07 Dec 2026 05:00:00 -0600"
+    },
+    {
+      "title": "Tanker Attacks Beyond Hormuz Threaten Gulf Oil Export Recovery",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Tanker-Attacks-Beyond-Hormuz-Threaten-Gulf-Oil-Export-Recovery.html",
+      "source": "OilPrice",
+      "date": "Mon, 07 Dec 2026 03:45:00 -0600"
+    },
+    {
+      "title": "Cyberattack Forces LG Energy Solution to Halt Battery Production Worldwide",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Cyberattack-Forces-LG-Energy-Solution-to-Halt-Battery-Production-Worldwide.html",
+      "source": "OilPrice",
+      "date": "Mon, 07 Dec 2026 02:30:00 -0600"
+    },
+    {
+      "title": "China’s Offshore Wind Power Capacity Smashes Through 50 GW Milestone",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Chinas-Offshore-Wind-Power-Capacity-Smashes-Through-50-GW-Milestone.html",
+      "source": "OilPrice",
+      "date": "Mon, 07 Dec 2026 01:15:00 -0600"
+    },
+    {
+      "title": "Oil Prices Edge Higher as Fresh Tanker Attacks Rattle Markets",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Edge-Higher-as-Fresh-Tanker-Attacks-Rattle-Markets.html",
+      "source": "OilPrice",
+      "date": "Sun, 06 Dec 2026 23:40:36 -0600"
+    },
     {
       "title": "Asia Turns to Coal as Europe Is Forced to Buy Expensive LNG",
       "link": "https://oilprice.com/Energy/Natural-Gas/Asia-Turns-to-Coal-as-Europe-Is-Forced-to-Buy-Expensive-LNG.html",
@@ -30,36 +60,6 @@
       "link": "https://oilprice.com/Energy/Energy-General/Londons-AI-Boom-Is-Short-on-Jobs-Oxford-Economics-Warns.html",
       "source": "OilPrice",
       "date": "Sun, 06 Dec 2026 12:00:00 -0600"
-    },
-    {
-      "title": "How the Iran War Is Permanently Reshaping Global Energy Markets",
-      "link": "https://oilprice.com/Energy/Energy-General/How-the-Iran-War-Is-Permanently-Reshaping-Global-Energy-Markets.html",
-      "source": "OilPrice",
-      "date": "Sun, 06 Dec 2026 10:00:00 -0600"
-    },
-    {
-      "title": "Russia Nears a Second Gas Route to China as Europe Closes Its Market",
-      "link": "https://oilprice.com/Energy/Natural-Gas/Russia-Nears-a-Second-Gas-Route-to-China-as-Europe-Closes-Its-Market.html",
-      "source": "OilPrice",
-      "date": "Sat, 05 Dec 2026 18:00:00 -0600"
-    },
-    {
-      "title": "Trump Officials Claim U.S. Could Get $3.5B from Bizarre Lukoil Deal",
-      "link": "https://oilprice.com/Energy/Energy-General/Trump-Officials-Claim-US-Could-Get-35B-from-Bizarre-Lukoil-Deal.html",
-      "source": "OilPrice",
-      "date": "Sat, 05 Dec 2026 16:00:00 -0600"
-    },
-    {
-      "title": "Iran Braces for a Winter of Blackouts and Gas Shortages",
-      "link": "https://oilprice.com/Energy/Energy-General/Iran-Braces-for-a-Winter-of-Blackouts-and-Gas-Shortages.html",
-      "source": "OilPrice",
-      "date": "Sat, 05 Dec 2026 14:00:00 -0600"
-    },
-    {
-      "title": "Can an Underwater Kite Finally Make Tidal Power Commercially Viable?",
-      "link": "https://oilprice.com/Energy/Energy-General/Can-an-Underwater-Kite-Finally-Make-Tidal-Power-Commercially-Viable.html",
-      "source": "OilPrice",
-      "date": "Sat, 05 Dec 2026 12:00:00 -0600"
     },
     {
       "title": "World’s biggest mining companies lose $617 billion in three months as copper joins the rout",

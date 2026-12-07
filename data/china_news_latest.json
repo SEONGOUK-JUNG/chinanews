@@ -1,39 +1,57 @@
 {
-  "run_at_kst": "2026-12-07T14:10:08+09:00",
+  "run_at_kst": "2026-12-07T20:10:07+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
     {
-      "title": "시흥시, 중국 덕주시와 자매결연 21주년…경제협력 확대 논의",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pY1JIQWVoVjBDZzRLQVNhOWlFQnIzV1Jva1FrX1UyaUx2cjJpdUYxbWRoNDRvZ2U4TG9MUzdCSW83dXNMSm9oVVhieFREbFpheDhiRTQyVXNuRjA?oc=5",
-      "source": "경기일보",
-      "date": "Mon, 07 Dec 2026 01:41:49 GMT"
+      "title": "中, 내년 경제정책 최우선에 내수·고용…증시 떠받치고 부동산 침체 막는다",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lb3BJU2hHUVZuSWFRV2E1LXQ5YWw5clFnMkxDb3ZpWlA1QUxEcDFtNHFjaEJZRkNhNkdYSXhnbUVjejNLdzJfRHM4Y2hjUWxTVFhacWQ0NXV5UQ?oc=5",
+      "source": "한국경제",
+      "date": "Mon, 07 Dec 2026 09:02:09 GMT"
     },
     {
-      "title": "부패 관리 잡던 中 전 공안부 부부장도 낙마…퇴임 6년 만에 조사",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9hYmYxb25VLXZzVVE5OXJyckpXSTNZdVl4UTZLRm8tRUl1QU16bV9uZHU2dTVqejFoVWVlb0NhOWJhUU9GNkZnWmFaV2ZlcEJ4d1otZ256SmNBY0RoZXl2OUd6d29naVZVZlo5NldR0gFzQVVfeXFMTm9uQU1XQmVMV1JqMnVudzhCbDYtYVI0Yy1iQ2dtQmctQmVWdDFnaVZZbDNXQWU4T3Y4YmExeDFYcjRZcUhnZEFYYnpTNGdnakFkVlZCcldSOV80a0cycFNoNllWaUJlX3BtX1VteC1jeTItUQ?oc=5",
-      "source": "한국일보",
-      "date": "Sun, 06 Dec 2026 23:58:00 GMT"
+      "title": "시진핑 \"내년 경제환경 여전히 엄중\"…내수 확대, 고용 우선 강조",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHclNjc1Q1ckRHTUpnenJza0lHemdWcVlScmF5YWk3STcxYlo2cHRqZnBhN3NZQjdVcXZZb1Q1TVB0b1RHenlPbGJuVTVQb09CVHh5YlE4Tmt1RzI4RnFVMFZ0LUZlMVBu0gFuQVVfeXFMTkpaSEpRc0piNmZxa2MtMjloeW9sNHJ0YjJiVWl0bmRNaW9sYnJHaERhT3F5aDdKbGhQX01XWmZ6eURBR2dveTlMNEJkWHFkNkJhM1ZBMjdLS3ZvRUVvT3hSbUR6a2hfWlNxeGpiVHc?oc=5",
+      "source": "머니투데이",
+      "date": "Mon, 07 Dec 2026 08:58:20 GMT"
     },
     {
-      "title": "시흥시·중국 덕주시, 21년 우호교류 넘어 경제협력 확대",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zclBWc210eFU4dC1pZTZINUl5WmNvdVM2S09yWWpWc3NHcHJab0tTNmJoS3pOZ2xKMFJRWVlzS1ZKaWQwSEtRZFl1dW1hS1hTM3d0SWwwc0dWT2tYQU1EM3hqWWMyMklULWdtcnV6RDE?oc=5",
-      "source": "신아일보",
-      "date": "Sun, 06 Dec 2026 23:17:15 GMT"
+      "title": "[2027 중국전망] 전병서소장 분석, 중국경제 세 개의 '지갑'이 바뀐다",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zZnFienk4MEVjSXdjQUM0OVRDVnliSTJrMF9mRG40eHBqLURyY2loc3pZU1RkWkdTVEE0V0tfNEFsa1YtMlZzUF8xeTBUMk9IdTlHX21iSGg2OWgx?oc=5",
+      "source": "뉴스핌",
+      "date": "Mon, 07 Dec 2026 08:20:00 GMT"
     },
     {
-      "title": "중국 4개 지방정부, L3·L4 자율주행 상용화 앞당길 전용 조례·육성 정책 가동",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYXhrU19LX2pVNHZMVTFEYUxUT2dGZkh1RmVwOFRweU1wd3IxRlFnUVpKblZIV1BJQjh3eW4wb09qb1pGYUhSeUNSVlBldDVaVmo0c1Z6RE9yU2d2NUt2QW0zOFNHWnB5WUxVakpYU2M3OEhBd040TGFaNkdmY2dBSlpJMi0?oc=5",
-      "source": "글로벌이코노믹",
-      "date": "Sun, 06 Dec 2026 20:00:00 GMT"
+      "title": "중국공산당 정치국회의, 내년 내수진작·고용안정 최우선 목표",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VWXoyYWNJTGNGLVBfZGR0dTRwVXFtMzVQcC00WmoySExBNnhnakJvSmJDZW5wb2lXaWJkVUtQLW9ZTGN2UmFPZHRLQUljbzczT3dvTkpSMExEd9IBWEFVX3lxTFBOZGZYTzZfc1JyOWdIaDhXMjZqeHExYklldHJPNi1Jd0FkbTltSy1GT09UWXlSdmh3azQtTmNoNmdXeDEwMlQ5UkdOYk1hT2Z3dk5Jc0VHOTY?oc=5",
+      "source": "아주경제",
+      "date": "Mon, 07 Dec 2026 07:57:44 GMT"
     },
     {
-      "title": "[중국증시 주간 포인트] ①美 연준 금리인상, 中 정치국회의 개최, 中 11월 물가∙수출입 지표, 中 금 매입 랠리, 美 주식 23시간 거래 시대, A주∙홍콩지수 리밸런싱 등",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5OX0x3ZWRUNXJ1SElBU3A1RHFRTUJ4dlNDTC1ZR1hZMWhHMUxxZC1vMUhkYVlyTjZPdUZydW5tUThuZzlDMFhxeGg5WE1pOEJvcXpzbEliOHZRN2dGRVFxYkRkMWNpTW15MHZsdzRiZHRSWGNPY3JfWlE2Yw?oc=5",
-      "source": "네이버 프리미엄콘텐츠",
-      "date": "Sun, 06 Dec 2026 14:57:00 GMT"
+      "title": "중국 '공동부유' 시험대…300만 가족기업 세대교체 임박",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1peEVoRDZkdjRLRklHTUhFRzdYX3I5czJIdTVqY2FncnZXNDBlcmRzSTZGaU1nRmw1aGZOSnREampPZWtoTi1NWlNJNE1CLTlZanE3dkVXY090N3dSX21xVi1XYmdENjhiaS14SkRJUTdKLXp5?oc=5",
+      "source": "연합뉴스 한민족센터",
+      "date": "Mon, 07 Dec 2026 07:47:56 GMT"
+    },
+    {
+      "title": "내년 경제정책 짜는 중국… 내수 부양보다 기술 자립 힘 싣나",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOXlYcEJPamRRemdJandEMU5UZGcydXVTaW95MkRjTXdwX0V6dEVXUU5qeG56UGVGYm84aDZPd3QwU3JoM01hTFlkZXVJVmdEQlAwU1E1ODRkRDFtaDRxTVJTQXRpUzhid3pDdnRfQzE3UUxzdkdXRjVXSW53UDFLcGRQMVA5SWxxLU43N2w4RGpETUJWeTRaZHRmYmI1UdIBsgFBVV95cUxNWDRlNk9xSWdlaXV2QnlvUHRZNEpJNTBlR2hfR1lSbVhxREI4amVtSEJuRnpJSnB0ekRhVGItZVRWTkJMS3o2TFppUHBrVElIQVVxa1hYRWp0MmktTW81SmdWUlVVRWZwSkRRcWhSbEdaamZ1WEkwWlJwTUZ5S1dRVE5iazVTeG9QRXFwclFPNzljdFgtTzQzRzdXU0xuZVZkRXpNMEIzM21UUXg0d1NZZjB3?oc=5",
+      "source": "Chosunbiz",
+      "date": "Mon, 07 Dec 2026 07:21:00 GMT"
+    },
+    {
+      "title": "[2027년 중국전망] 中 경제공작회의, '주민지갑 충전, 소득증대' 최우선 목표로...",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmSm5wMVkzRnp2MDF5dnE1R1hSLThxNHNiODVDQW9rNEhPbzZuNFhheDI0LWZaVEdWaXpLTFJQcXl6MU5KcW1wMEFGdWZzNkFORmVxbW1RRDVOeWFo?oc=5",
+      "source": "뉴스핌",
+      "date": "Mon, 07 Dec 2026 07:12:00 GMT"
+    },
+    {
+      "title": "[2027 중국전망] 내년 성장률 4.5%, 곧 열릴 정치국회의 中 '통화 재정부양'에 방점",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xV1dONlpuX0NtbnBhR0tRNzdTTkgtbHlTOWdUdWpwcjJtMi1wZ2xfVlJYcURQejZRWkttMFBBb3J3ZnJBeXNqeGlUeGRIZ3JyLVdULWoxRWtsOUI1?oc=5",
+      "source": "뉴스핌",
+      "date": "Mon, 07 Dec 2026 06:30:00 GMT"
     },
     {
       "title": "중국 경제 복병 된 ‘젠슨 황 사태’···이번 주 중앙경제공작회의에서 해법 내놓을까",
@@ -54,28 +72,10 @@
       "date": "Fri, 04 Dec 2026 22:23:28 GMT"
     },
     {
-      "title": "아문디는 중국 경제에 대해 낙관적인 전망을 보이고 있지만, 중국 주식에 대해서는 신중한 태도를 보이고 있다.",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zNUFCOEduN18yLXRkS1BzUEtpMi1XSWtIOWNqd3ltYjZFZnp1MHZyY0dablVnVnBIREhNWjRfdGJvaFBnR1ZYZFluM3BuazhDc2g1c2hOUkxZVFpyMGd4Q19wQmdsdjQwaWp2bHFOV0Q3eHI5SXBv?oc=5",
-      "source": "TradingView",
-      "date": "Fri, 04 Dec 2026 08:02:24 GMT"
-    },
-    {
-      "title": "AI 수출은 뛰는데 소비는 멈춰…중국 경제에 짙어지는 ‘K자형 양극화’",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBGUjlXLWZBOGpBbWxVangxZC1LeDg5bExSVFZuUlBqdWc5dF83bWQwVWVyMnRLcjZESEJwU0hVY1pKcjMwREVjUnJqWGtlSnY4dUNJUg?oc=5",
-      "source": ":: 위즈경제 ::",
-      "date": "Thu, 03 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "title": "김정은, 베이징 떠나 톈진 도착... 중국 경제발전 현장 시찰 관측",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0SXVDQnRid0RLRVEyRkVrb1J5eDJvSG95NXgyTkhXX0lhbFZoa21fYjBzaG5JNlFuZlN3SjR4bC05NlVrNXZQQnZ2NVEwdVFzUmVDWWRySFR3VGZhSjJQR0ZYWmxrSnRlUW1UdzRnNEVqOURSelY00gF0QVVfeXFMTUxjclBEcUtnazhxYmZoSnRPMG1VREVZUGdNUWhHLTM4VUVZMXNhNk84WGhLZi1iNDlPTC1EaXpWNThtVzVFcWtOU1k2YWludmVtc0FWLVNJaWVvZzhGSGxwT0ZlWU9FZUlBRkJrREd1LThnT1A?oc=5",
-      "source": "OhmyNews",
-      "date": "Wed, 02 Dec 2026 12:31:00 GMT"
-    },
-    {
-      "title": "AI투자 늘리는 중국 '불균등 이중 경제’는 더 악화",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XY3lTOE1aQWxSNlRVVVR4VjVPdWI2NGRrbkJjdnBuOFpkUzhZRC1nbUVqS3ZSSTA0UWE5ZUdrNVhHb3dyUjlfUGJEY2FxbnBHUVBaeHRCcGUwZ3ZCNHBMWmI5blI5aW1QbkNIMw?oc=5",
-      "source": "세상을 바꾸는 시민언론 민들레",
-      "date": "Mon, 23 Nov 2026 08:00:00 GMT"
+      "title": "현대차 위기론보다 더 심각한 ‘중국화’",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xMWZwWGNQUWhqT1VNdWlvNkREbmJyS1l0cG9OWUltZTNWVEc3OHVlNW84RXlyV0RlR1RUOXp0N2ROYUkzQWN2NXV1SUZYbW5Xa3BXRzA1amhJMlFKN0R5ODdsNFpIdjBBbFRGOUhQMHFwQQ?oc=5",
+      "source": "한겨레",
+      "date": "Fri, 04 Dec 2026 05:05:00 GMT"
     }
   ]
 }
