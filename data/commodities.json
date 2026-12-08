@@ -1,39 +1,39 @@
 {
-  "updated_at_kst": "2026-12-07T20:10:06+09:00",
-  "ref_date": "2026-12-07",
+  "updated_at_kst": "2026-12-08T20:10:08+09:00",
+  "ref_date": "2026-12-08",
   "schema_version": "1.0",
   "adjustment_applied": true,
   "pulse": {
     "up_count": 36,
-    "down_count": 80,
-    "flat_count": 324,
-    "total": 440,
+    "down_count": 75,
+    "flat_count": 330,
+    "total": 441,
     "top_gainers": [
       {
         "name": "글리옥살 수용액",
-        "change_pct": 5.33
+        "change_pct": 8.86
       },
       {
-        "name": "폐종이",
-        "change_pct": 2.43
+        "name": "n-헵탄",
+        "change_pct": 4.0
       },
       {
-        "name": "천연 고무",
-        "change_pct": 1.61
+        "name": "폴리프로필렌",
+        "change_pct": 3.61
       }
     ],
     "top_losers": [
       {
-        "name": "액체 암모니아",
-        "change_pct": -5.03
+        "name": "노말부탄올",
+        "change_pct": -5.45
       },
       {
-        "name": "디젤유",
-        "change_pct": -4.22
+        "name": "코발트",
+        "change_pct": -4.93
       },
       {
-        "name": "아스팔트",
-        "change_pct": -4.17
+        "name": "파라페놀",
+        "change_pct": -4.92
       }
     ]
   },
@@ -45,9 +45,9 @@
       "sector": "비철금속",
       "unit": "CNY/g",
       "chart_id": "gold",
-      "price_prev": 792.35,
-      "price_today": 792.35,
-      "change_pct": 0.0
+      "price_prev": 810.17,
+      "price_today": 812.56,
+      "change_pct": 0.3
     },
     {
       "display_name": "은",
@@ -56,9 +56,9 @@
       "sector": "비철금속",
       "unit": "CNY/kg",
       "chart_id": "silver",
-      "price_prev": 10882.48,
-      "price_today": 10882.48,
-      "change_pct": 0.0
+      "price_prev": 10919.55,
+      "price_today": 10863.09,
+      "change_pct": -0.52
     },
     {
       "display_name": "구리",
@@ -67,9 +67,9 @@
       "sector": "비철금속",
       "unit": "CNY/t",
       "chart_id": "copper",
-      "price_prev": 100513.97,
-      "price_today": 101203.75,
-      "change_pct": 0.69
+      "price_prev": 101203.75,
+      "price_today": 100564.07,
+      "change_pct": -0.63
     },
     {
       "display_name": "알루미늄",
@@ -78,9 +78,9 @@
       "sector": "비철금속",
       "unit": "CNY/t",
       "chart_id": "aluminum",
-      "price_prev": 22440.36,
-      "price_today": 22440.36,
-      "change_pct": 0.0
+      "price_prev": 21981.06,
+      "price_today": 21558.51,
+      "change_pct": -1.92
     },
     {
       "display_name": "원유",
@@ -89,9 +89,9 @@
       "sector": "에너지",
       "unit": "USD/bbl",
       "chart_id": "crude_oil",
-      "price_prev": 93.03,
-      "price_today": 91.72,
-      "change_pct": -1.41
+      "price_prev": 91.72,
+      "price_today": 89.98,
+      "change_pct": -1.9
     },
     {
       "display_name": "석탄",
@@ -101,8 +101,8 @@
       "unit": "CNY/t",
       "chart_id": "coal",
       "price_prev": 1025.02,
-      "price_today": 1025.02,
-      "change_pct": 0.0
+      "price_today": 1025.52,
+      "change_pct": 0.05
     },
     {
       "display_name": "천연가스",
@@ -111,9 +111,9 @@
       "sector": "에너지",
       "unit": "CNY/t",
       "chart_id": "natural_gas",
-      "price_prev": 6118.11,
-      "price_today": 6082.08,
-      "change_pct": -0.59
+      "price_prev": 6082.08,
+      "price_today": 6042.04,
+      "change_pct": -0.66
     },
     {
       "display_name": "옥수수",
@@ -122,9 +122,9 @@
       "sector": "농산물 및 부산물",
       "unit": "CNY/t",
       "chart_id": "corn",
-      "price_prev": 2192.17,
-      "price_today": 2193.6,
-      "change_pct": 0.07
+      "price_prev": 2193.6,
+      "price_today": 2190.74,
+      "change_pct": -0.13
     },
     {
       "display_name": "대두",
@@ -144,9 +144,9 @@
       "sector": "농산물 및 부산물",
       "unit": "CNY/t",
       "chart_id": "corn_starch",
-      "price_prev": 2752.32,
+      "price_prev": 2748.31,
       "price_today": 2748.31,
-      "change_pct": -0.15
+      "change_pct": 0.0
     },
     {
       "display_name": "백설탕",
@@ -155,9 +155,9 @@
       "sector": "농산물 및 부산물",
       "unit": "CNY/t",
       "chart_id": "white_sugar",
-      "price_prev": 5165.18,
+      "price_prev": 5188.58,
       "price_today": 5188.58,
-      "change_pct": 0.45
+      "change_pct": 0.0
     },
     {
       "display_name": "달걀",
@@ -177,9 +177,9 @@
       "sector": "농산물 및 부산물",
       "unit": "CNY/kg",
       "chart_id": "live_pig",
-      "price_prev": 9.84,
-      "price_today": 9.8,
-      "change_pct": -0.41
+      "price_prev": 9.8,
+      "price_today": 9.72,
+      "change_pct": -0.82
     },
     {
       "display_name": "팜오일",
@@ -188,9 +188,9 @@
       "sector": "농산물 및 부산물",
       "unit": "CNY/t",
       "chart_id": "palm_oil",
-      "price_prev": 8409.3,
-      "price_today": 8459.41,
-      "change_pct": 0.6
+      "price_prev": 8459.41,
+      "price_today": 8309.07,
+      "change_pct": -1.78
     },
     {
       "display_name": "채종유",
@@ -199,9 +199,9 @@
       "sector": "농산물 및 부산물",
       "unit": "CNY/t",
       "chart_id": "rapeseed_oil",
-      "price_prev": 10646.43,
-      "price_today": 10684.52,
-      "change_pct": 0.36
+      "price_prev": 10684.52,
+      "price_today": 10594.31,
+      "change_pct": -0.84
     },
     {
       "display_name": "대두유",
@@ -210,283 +210,304 @@
       "sector": "농산물 및 부산물",
       "unit": "CNY/t",
       "chart_id": "soybean_oil",
-      "price_prev": 8665.89,
-      "price_today": 8766.12,
-      "change_pct": 1.16
+      "price_prev": 8766.12,
+      "price_today": 8718.01,
+      "change_pct": -0.55
     }
   ],
   "all_items": [
     {
       "display_name": "글리옥살 수용액",
       "sector": "화학공업",
-      "price_prev": 3755.25,
-      "price_today": 3955.53,
-      "change_pct": 5.33
+      "price_prev": 3955.53,
+      "price_today": 4306.02,
+      "change_pct": 8.86
     },
     {
-      "display_name": "폐종이",
-      "sector": "건축자재",
-      "price_prev": 1485.78,
-      "price_today": 1521.82,
-      "change_pct": 2.43
+      "display_name": "n-헵탄",
+      "sector": "화학공업",
+      "price_prev": 17524.5,
+      "price_today": 18225.48,
+      "change_pct": 4.0
     },
     {
-      "display_name": "천연 고무",
+      "display_name": "폴리프로필렌",
       "sector": "고무 및 프라스틱",
-      "price_prev": 19146.04,
-      "price_today": 19454.71,
-      "change_pct": 1.61
+      "price_prev": 10549.09,
+      "price_today": 10624.17,
+      "change_pct": 0.71
     },
     {
-      "display_name": "디메틸아민 수용액",
+      "display_name": "염산",
       "sector": "화학공업",
-      "price_prev": 2377.32,
-      "price_today": 2413.37,
-      "change_pct": 1.52
+      "price_prev": 185.97,
+      "price_today": 191.7,
+      "change_pct": 3.08
     },
     {
-      "display_name": "n - 프로파일 알코올",
+      "display_name": "메틸 터샤리 부틸에텔",
       "sector": "화학공업",
-      "price_prev": 7109.94,
-      "price_today": 7210.08,
-      "change_pct": 1.41
-    },
-    {
-      "display_name": "디클로로메탄",
-      "sector": "화학공업",
-      "price_prev": 3259.56,
-      "price_today": 3299.61,
-      "change_pct": 1.23
-    },
-    {
-      "display_name": "대두유",
-      "sector": "농산물 및 부산물",
-      "price_prev": 8665.89,
-      "price_today": 8766.12,
-      "change_pct": 1.16
-    },
-    {
-      "display_name": "테릴렌POY",
-      "sector": "방직",
-      "price_prev": 8827.74,
-      "price_today": 8927.79,
-      "change_pct": 1.13
-    },
-    {
-      "display_name": "고순도 텔레프탈산",
-      "sector": "방직",
-      "price_prev": 6820.41,
-      "price_today": 6884.94,
-      "change_pct": 0.95
-    },
-    {
-      "display_name": "안티모늄",
-      "sector": "비철금속",
-      "price_prev": 91942.68,
-      "price_today": 92694.25,
-      "change_pct": 0.82
-    },
-    {
-      "display_name": "동",
-      "sector": "비철금속",
-      "price_prev": 100513.97,
-      "price_today": 101203.75,
-      "change_pct": 0.69
-    },
-    {
-      "display_name": "카프로락탐",
-      "sector": "화학공업",
-      "price_prev": 12252.46,
-      "price_today": 12335.58,
-      "change_pct": 0.68
-    },
-    {
-      "display_name": "EVA",
-      "sector": "고무 및 프라스틱",
-      "price_prev": 10528.24,
-      "price_today": 10594.97,
-      "change_pct": 0.63
-    },
-    {
-      "display_name": "팜오일",
-      "sector": "농산물 및 부산물",
-      "price_prev": 8409.3,
-      "price_today": 8459.41,
-      "change_pct": 0.6
-    },
-    {
-      "display_name": "테릴렌DTY",
-      "sector": "방직",
-      "price_prev": 10062.53,
-      "price_today": 10120.89,
-      "change_pct": 0.58
-    },
-    {
-      "display_name": "냉간압연판",
-      "sector": "철강",
-      "price_prev": 3614.78,
-      "price_today": 3634.78,
-      "change_pct": 0.55
-    },
-    {
-      "display_name": "무수프탈산",
-      "sector": "화학공업",
-      "price_prev": 9129.43,
-      "price_today": 9179.5,
-      "change_pct": 0.55
-    },
-    {
-      "display_name": "포름산나트륨",
-      "sector": "화학공업",
-      "price_prev": 3167.76,
-      "price_today": 3184.45,
-      "change_pct": 0.53
-    },
-    {
-      "display_name": "백설탕",
-      "sector": "농산물 및 부산물",
-      "price_prev": 5165.18,
-      "price_today": 5188.58,
-      "change_pct": 0.45
-    },
-    {
-      "display_name": "스티렌 부타디엔 고무",
-      "sector": "고무 및 프라스틱",
-      "price_prev": 15758.99,
-      "price_today": 15825.72,
-      "change_pct": 0.42
+      "price_prev": 5975.02,
+      "price_today": 6125.23,
+      "change_pct": 2.51
     },
     {
       "display_name": "폴리부타디엔 고무",
       "sector": "고무 및 프라스틱",
-      "price_prev": 16898.57,
-      "price_today": 16968.65,
-      "change_pct": 0.41
+      "price_prev": 16968.65,
+      "price_today": 17359.07,
+      "change_pct": 2.3
     },
     {
-      "display_name": "염화칼륨",
+      "display_name": "스티렌 부타디엔 고무",
+      "sector": "고무 및 프라스틱",
+      "price_prev": 15825.72,
+      "price_today": 16176.1,
+      "change_pct": 2.21
+    },
+    {
+      "display_name": "폴리아미드6",
+      "sector": "고무 및 프라스틱",
+      "price_prev": 13281.26,
+      "price_today": 13514.85,
+      "change_pct": 1.76
+    },
+    {
+      "display_name": "천연 고무",
+      "sector": "고무 및 프라스틱",
+      "price_prev": 19454.71,
+      "price_today": 19771.73,
+      "change_pct": 1.63
+    },
+    {
+      "display_name": "주석(잉곳)",
+      "sector": "비철금속",
+      "price_prev": 326213.61,
+      "price_today": 331474.64,
+      "change_pct": 1.61
+    },
+    {
+      "display_name": "리 튬 수 산 화 물 (배 터 리 등 급)",
       "sector": "화학공업",
-      "price_prev": 3041.75,
-      "price_today": 3054.27,
-      "change_pct": 0.41
+      "price_prev": 77107.8,
+      "price_today": 78109.2,
+      "change_pct": 1.3
     },
     {
-      "display_name": "골판지",
+      "display_name": "폐종이",
       "sector": "건축자재",
-      "price_prev": 2695.23,
-      "price_today": 2705.24,
-      "change_pct": 0.37
+      "price_prev": 1521.82,
+      "price_today": 1539.85,
+      "change_pct": 1.18
     },
     {
-      "display_name": "NP-10",
-      "sector": "화학공업",
-      "price_prev": 11175.62,
-      "price_today": 11215.68,
-      "change_pct": 0.36
-    },
-    {
-      "display_name": "채종유",
-      "sector": "농산물 및 부산물",
-      "price_prev": 10646.43,
-      "price_today": 10684.52,
-      "change_pct": 0.36
+      "display_name": "암모늄 파라텅스테이트",
+      "sector": "비철금속",
+      "price_prev": 577877.69,
+      "price_today": 584558.31,
+      "change_pct": 1.16
     },
     {
       "display_name": "가성 소다",
       "sector": "화학공업",
-      "price_prev": 560.78,
-      "price_today": 562.79,
-      "change_pct": 0.36
+      "price_prev": 562.79,
+      "price_today": 568.8,
+      "change_pct": 1.07
     },
     {
-      "display_name": "목재 펄프",
-      "sector": "건축자재",
-      "price_prev": 4688.95,
-      "price_today": 4705.64,
-      "change_pct": 0.36
+      "display_name": "액화가스",
+      "sector": "에너지",
+      "price_prev": 6243.74,
+      "price_today": 6306.3,
+      "change_pct": 1.0
+    },
+    {
+      "display_name": "텅스텐 정광",
+      "sector": "비철금속",
+      "price_prev": 390819.0,
+      "price_today": 394159.34,
+      "change_pct": 0.85
+    },
+    {
+      "display_name": "텅스텐 정광",
+      "sector": "비철금속",
+      "price_prev": 391821.1,
+      "price_today": 395161.44,
+      "change_pct": 0.85
+    },
+    {
+      "display_name": "칼슘 카바이드",
+      "sector": "화학공업",
+      "price_prev": 2773.88,
+      "price_today": 2793.91,
+      "change_pct": 0.72
+    },
+    {
+      "display_name": "폴리프로필렌",
+      "sector": "고무 및 프라스틱",
+      "price_prev": 10161.17,
+      "price_today": 10528.24,
+      "change_pct": 3.61
+    },
+    {
+      "display_name": "이수염화칼슘",
+      "sector": "화학공업",
+      "price_prev": 985.38,
+      "price_today": 991.39,
+      "change_pct": 0.61
     },
     {
       "display_name": "폴리스티렌",
       "sector": "고무 및 프라스틱",
-      "price_prev": 11045.47,
-      "price_today": 11078.84,
-      "change_pct": 0.3
+      "price_prev": 11078.84,
+      "price_today": 11145.58,
+      "change_pct": 0.6
     },
     {
       "display_name": "부타디엔",
       "sector": "화학공업",
-      "price_prev": 14219.88,
-      "price_today": 14259.94,
-      "change_pct": 0.28
+      "price_prev": 14259.94,
+      "price_today": 14336.71,
+      "change_pct": 0.54
     },
     {
-      "display_name": "다이에틸 말로네이트",
+      "display_name": "게르마늄",
+      "sector": "비철금속",
+      "price_prev": 31566.15,
+      "price_today": 31733.17,
+      "change_pct": 0.53
+    },
+    {
+      "display_name": "스티렌",
       "sector": "화학공업",
-      "price_prev": 15141.17,
-      "price_today": 15181.22,
-      "change_pct": 0.26
+      "price_prev": 9303.01,
+      "price_today": 9349.07,
+      "change_pct": 0.5
     },
     {
-      "display_name": "멜라민",
+      "display_name": "포름알데히드",
       "sector": "화학공업",
-      "price_prev": 6283.79,
-      "price_today": 6296.3,
-      "change_pct": 0.2
+      "price_prev": 1594.73,
+      "price_today": 1602.24,
+      "change_pct": 0.47
     },
     {
-      "display_name": "테릴렌FDY",
-      "sector": "방직",
-      "price_prev": 9007.83,
-      "price_today": 9024.51,
-      "change_pct": 0.19
+      "display_name": "연(잉곳)",
+      "sector": "비철금속",
+      "price_prev": 15722.95,
+      "price_today": 15788.09,
+      "change_pct": 0.41
     },
     {
-      "display_name": "아크릴산",
+      "display_name": "폴리카보네이트",
+      "sector": "고무 및 프라스틱",
+      "price_prev": 13698.38,
+      "price_today": 13748.44,
+      "change_pct": 0.37
+    },
+    {
+      "display_name": "무수프탈산",
       "sector": "화학공업",
-      "price_prev": 8499.38,
-      "price_today": 8511.9,
-      "change_pct": 0.15
+      "price_prev": 9179.5,
+      "price_today": 9212.88,
+      "change_pct": 0.36
     },
     {
-      "display_name": "트리하이드록시메틸프로판",
-      "sector": "화학공업",
-      "price_prev": 11301.51,
-      "price_today": 11315.82,
-      "change_pct": 0.13
+      "display_name": "프라세오디뮴네오디뮴산화물",
+      "sector": "비철금속",
+      "price_prev": 736543.5,
+      "price_today": 739048.75,
+      "change_pct": 0.34
     },
     {
-      "display_name": "옥수수",
-      "sector": "농산물 및 부산물",
-      "price_prev": 2192.17,
-      "price_today": 2193.6,
-      "change_pct": 0.07
-    },
-    {
-      "display_name": "조면",
-      "sector": "방직",
-      "price_prev": 16821.58,
-      "price_today": 16827.74,
-      "change_pct": 0.04
+      "display_name": "가솔린",
+      "sector": "에너지",
+      "price_prev": 8387.67,
+      "price_today": 8413.4,
+      "change_pct": 0.31
     },
     {
       "display_name": "황금",
       "sector": "비철금속",
-      "price_prev": 792.35,
-      "price_today": 792.35,
+      "price_prev": 810.17,
+      "price_today": 812.56,
+      "change_pct": 0.3
+    },
+    {
+      "display_name": "나프타",
+      "sector": "에너지",
+      "price_prev": 7832.82,
+      "price_today": 7845.34,
+      "change_pct": 0.16
+    },
+    {
+      "display_name": "트리하이드록시메틸프로판",
+      "sector": "화학공업",
+      "price_prev": 11315.82,
+      "price_today": 11330.13,
+      "change_pct": 0.13
+    },
+    {
+      "display_name": "구 산 (수 입)",
+      "sector": "화학공업",
+      "price_prev": 11746.42,
+      "price_today": 11756.44,
+      "change_pct": 0.09
+    },
+    {
+      "display_name": "석탄",
+      "sector": "에너지",
+      "price_prev": 1025.02,
+      "price_today": 1025.52,
+      "change_pct": 0.05
+    },
+    {
+      "display_name": "폐강",
+      "sector": "철강",
+      "price_prev": 2256.82,
+      "price_today": 2257.65,
+      "change_pct": 0.04
+    },
+    {
+      "display_name": "크실렌",
+      "sector": "화학공업",
+      "price_prev": 6382.25,
+      "price_today": 6382.25,
       "change_pct": 0.0
     },
     {
-      "display_name": "은",
-      "sector": "비철금속",
-      "price_prev": 10882.48,
-      "price_today": 10882.48,
+      "display_name": "비틀",
+      "sector": "철강",
+      "price_prev": 2851.14,
+      "price_today": 2851.14,
       "change_pct": 0.0
     },
     {
-      "display_name": "알루미늄(알루미늄 잉곳)",
-      "sector": "비철금속",
-      "price_prev": 22440.36,
-      "price_today": 22440.36,
+      "display_name": "불수강판",
+      "sector": "철강",
+      "price_prev": 12821.8,
+      "price_today": 12821.8,
+      "change_pct": 0.0
+    },
+    {
+      "display_name": "불수강판",
+      "sector": "철강",
+      "price_prev": 14088.96,
+      "price_today": 14088.96,
+      "change_pct": 0.0
+    },
+    {
+      "display_name": "아연도금판",
+      "sector": "철강",
+      "price_prev": 3946.58,
+      "price_today": 3946.58,
+      "change_pct": 0.0
+    },
+    {
+      "display_name": "중판",
+      "sector": "철강",
+      "price_prev": 3163.26,
+      "price_today": 3163.26,
       "change_pct": 0.0
     },
     {
@@ -497,10 +518,24 @@
       "change_pct": 0.0
     },
     {
+      "display_name": "백설탕",
+      "sector": "농산물 및 부산물",
+      "price_prev": 5188.58,
+      "price_today": 5188.58,
+      "change_pct": 0.0
+    },
+    {
       "display_name": "생사",
       "sector": "방직",
       "price_prev": 445122.45,
       "price_today": 445122.45,
+      "change_pct": 0.0
+    },
+    {
+      "display_name": "안티모늄",
+      "sector": "비철금속",
+      "price_prev": 92694.25,
+      "price_today": 92694.25,
       "change_pct": 0.0
     },
     {
@@ -518,10 +553,10 @@
       "change_pct": 0.0
     },
     {
-      "display_name": "구 산 (수 입)",
+      "display_name": "보라사",
       "sector": "화학공업",
-      "price_prev": 11746.42,
-      "price_today": 11746.42,
+      "price_prev": 5948.32,
+      "price_today": 5948.32,
       "change_pct": 0.0
     },
     {
@@ -532,10 +567,10 @@
       "change_pct": 0.0
     },
     {
-      "display_name": "에탄올",
+      "display_name": "형석",
       "sector": "화학공업",
-      "price_prev": 5641.22,
-      "price_today": 5641.22,
+      "price_prev": 3605.04,
+      "price_today": 3605.04,
       "change_pct": 0.0
     },
     {
@@ -543,6 +578,20 @@
       "sector": "화학공업",
       "price_prev": 8511.9,
       "price_today": 8511.9,
+      "change_pct": 0.0
+    },
+    {
+      "display_name": "아크릴니트릴",
+      "sector": "방직",
+      "price_prev": 10288.47,
+      "price_today": 10288.47,
+      "change_pct": 0.0
+    },
+    {
+      "display_name": "니트라이트 고무",
+      "sector": "고무 및 프라스틱",
+      "price_prev": 18069.86,
+      "price_today": 18069.86,
       "change_pct": 0.0
     },
     {
@@ -588,45 +637,10 @@
       "change_pct": 0.0
     },
     {
-      "display_name": "폴리프로필렌",
-      "sector": "고무 및 프라스틱",
-      "price_prev": 10549.09,
-      "price_today": 10549.09,
-      "change_pct": 0.0
-    },
-    {
-      "display_name": "칼슘 카바이드",
-      "sector": "화학공업",
-      "price_prev": 2773.88,
-      "price_today": 2773.88,
-      "change_pct": 0.0
-    },
-    {
-      "display_name": "면사",
-      "sector": "방직",
-      "price_prev": 22644.65,
-      "price_today": 22644.65,
-      "change_pct": 0.0
-    },
-    {
-      "display_name": "면사",
-      "sector": "방직",
-      "price_prev": 24012.0,
-      "price_today": 24012.0,
-      "change_pct": 0.0
-    },
-    {
       "display_name": "테릴렌사",
       "sector": "방직",
       "price_prev": 12622.98,
       "price_today": 12622.98,
-      "change_pct": 0.0
-    },
-    {
-      "display_name": "글리콜",
-      "sector": "화학공업",
-      "price_prev": 6550.83,
-      "price_today": 6550.83,
       "change_pct": 0.0
     },
     {
@@ -658,17 +672,31 @@
       "change_pct": 0.0
     },
     {
-      "display_name": "황산",
-      "sector": "화학공업",
-      "price_prev": 1234.23,
-      "price_today": 1234.23,
+      "display_name": "연료유",
+      "sector": "에너지",
+      "price_prev": 694.69,
+      "price_today": 694.69,
       "change_pct": 0.0
     },
     {
-      "display_name": "뇨소",
+      "display_name": "멜라민",
       "sector": "화학공업",
-      "price_prev": 1749.95,
-      "price_today": 1749.95,
+      "price_prev": 6296.3,
+      "price_today": 6296.3,
+      "change_pct": 0.0
+    },
+    {
+      "display_name": "목재 펄프",
+      "sector": "건축자재",
+      "price_prev": 4705.64,
+      "price_today": 4705.64,
+      "change_pct": 0.0
+    },
+    {
+      "display_name": "액체 암모니아",
+      "sector": "화학공업",
+      "price_prev": 2647.03,
+      "price_today": 2647.03,
       "change_pct": 0.0
     },
     {
@@ -676,13 +704,6 @@
       "sector": "화학공업",
       "price_prev": 1018.09,
       "price_today": 1018.09,
-      "change_pct": 0.0
-    },
-    {
-      "display_name": "소다",
-      "sector": "화학공업",
-      "price_prev": 1058.15,
-      "price_today": 1058.15,
       "change_pct": 0.0
     },
     {
@@ -710,15 +731,8 @@
       "display_name": "인산",
       "sector": "화학공업",
       "price_prev": 8261.55,
-      "price_today": 8261.55,
-      "change_pct": 0.0
-    },
-    {
-      "display_name": "인산",
-      "sector": "화학공업",
-      "price_prev": 7727.47,
-      "price_today": 7727.47,
-      "change_pct": 0.0
+      "price_today": 8249.03,
+      "change_pct": -0.15
     },
     {
       "display_name": "황산암모늄",
@@ -735,17 +749,17 @@
       "change_pct": 0.0
     },
     {
-      "display_name": "인산삼나트륨",
-      "sector": "화학공업",
-      "price_prev": 3141.89,
-      "price_today": 3141.89,
-      "change_pct": 0.0
-    },
-    {
       "display_name": "인산수소이나트륨",
       "sector": "화학공업",
       "price_prev": 2904.06,
       "price_today": 2904.06,
+      "change_pct": 0.0
+    },
+    {
+      "display_name": "카프로락탐",
+      "sector": "화학공업",
+      "price_prev": 12335.58,
+      "price_today": 12335.58,
       "change_pct": 0.0
     },
     {
@@ -777,13 +791,6 @@
       "change_pct": 0.0
     },
     {
-      "display_name": "醋酐",
-      "sector": "화학공업",
-      "price_prev": 6158.61,
-      "price_today": 6158.61,
-      "change_pct": 0.0
-    },
-    {
       "display_name": "아크릴아마이드",
       "sector": "화학공업",
       "price_prev": 10447.94,
@@ -802,20 +809,6 @@
       "sector": "에너지",
       "price_prev": 5171.84,
       "price_today": 5171.84,
-      "change_pct": 0.0
-    },
-    {
-      "display_name": "석탄",
-      "sector": "에너지",
-      "price_prev": 1025.02,
-      "price_today": 1025.02,
-      "change_pct": 0.0
-    },
-    {
-      "display_name": "디옥틸 프탈레이트",
-      "sector": "화학공업",
-      "price_prev": 9722.76,
-      "price_today": 9722.76,
       "change_pct": 0.0
     },
     {
@@ -840,13 +833,6 @@
       "change_pct": 0.0
     },
     {
-      "display_name": "디페닐메탄 디이소시아네이트",
-      "sector": "화학공업",
-      "price_prev": 18091.96,
-      "price_today": 18091.96,
-      "change_pct": 0.0
-    },
-    {
       "display_name": "폴리아미드66",
       "sector": "고무 및 프라스틱",
       "price_prev": 18119.91,
@@ -854,17 +840,17 @@
       "change_pct": 0.0
     },
     {
-      "display_name": "폴리카보네이트",
-      "sector": "고무 및 프라스틱",
-      "price_prev": 13698.38,
-      "price_today": 13698.38,
+      "display_name": "냉간압연판",
+      "sector": "철강",
+      "price_prev": 3634.78,
+      "price_today": 3634.78,
       "change_pct": 0.0
     },
     {
-      "display_name": "폴리아미드6",
-      "sector": "고무 및 프라스틱",
-      "price_prev": 13281.26,
-      "price_today": 13281.26,
+      "display_name": "심레스파이프",
+      "sector": "철강",
+      "price_prev": 3899.56,
+      "price_today": 3899.56,
       "change_pct": 0.0
     },
     {
@@ -872,6 +858,27 @@
       "sector": "철강",
       "price_prev": 6402.56,
       "price_today": 6402.56,
+      "change_pct": 0.0
+    },
+    {
+      "display_name": "테릴렌POY",
+      "sector": "방직",
+      "price_prev": 8927.79,
+      "price_today": 8927.79,
+      "change_pct": 0.0
+    },
+    {
+      "display_name": "테릴렌DTY",
+      "sector": "방직",
+      "price_prev": 10120.89,
+      "price_today": 10120.89,
+      "change_pct": 0.0
+    },
+    {
+      "display_name": "테릴렌FDY",
+      "sector": "방직",
+      "price_prev": 9024.51,
+      "price_today": 9024.51,
       "change_pct": 0.0
     },
     {
@@ -903,6 +910,13 @@
       "change_pct": 0.0
     },
     {
+      "display_name": "염화칼륨",
+      "sector": "화학공업",
+      "price_prev": 3054.27,
+      "price_today": 3054.27,
+      "change_pct": 0.0
+    },
+    {
       "display_name": "질산",
       "sector": "화학공업",
       "price_prev": 1478.74,
@@ -931,20 +945,6 @@
       "change_pct": 0.0
     },
     {
-      "display_name": "부틸아세트산",
-      "sector": "화학공업",
-      "price_prev": 7360.29,
-      "price_today": 7360.29,
-      "change_pct": 0.0
-    },
-    {
-      "display_name": "게르마늄",
-      "sector": "비철금속",
-      "price_prev": 31566.15,
-      "price_today": 31566.15,
-      "change_pct": 0.0
-    },
-    {
       "display_name": "금속프레세오디뮴",
       "sector": "비철금속",
       "price_prev": 974542.25,
@@ -956,13 +956,6 @@
       "sector": "비철금속",
       "price_prev": 934458.25,
       "price_today": 934458.25,
-      "change_pct": 0.0
-    },
-    {
-      "display_name": "금속디스프로슘",
-      "sector": "비철금속",
-      "price_prev": 2079357.5,
-      "price_today": 2079357.5,
       "change_pct": 0.0
     },
     {
@@ -980,13 +973,6 @@
       "change_pct": 0.0
     },
     {
-      "display_name": "산화디스프로슘",
-      "sector": "비철금속",
-      "price_prev": 1473087.0,
-      "price_today": 1473087.0,
-      "change_pct": 0.0
-    },
-    {
       "display_name": "프라세오디뮴네오디뮴합금",
       "sector": "비철금속",
       "price_prev": 899384.75,
@@ -994,45 +980,17 @@
       "change_pct": 0.0
     },
     {
-      "display_name": "디스프로슘철합금",
-      "sector": "비철금속",
-      "price_prev": 1463066.0,
-      "price_today": 1463066.0,
-      "change_pct": 0.0
-    },
-    {
-      "display_name": "텅스텐 정광",
-      "sector": "비철금속",
-      "price_prev": 390819.0,
-      "price_today": 390819.0,
-      "change_pct": 0.0
-    },
-    {
-      "display_name": "텅스텐 정광",
-      "sector": "비철금속",
-      "price_prev": 391821.1,
-      "price_today": 391821.1,
-      "change_pct": 0.0
-    },
-    {
-      "display_name": "암모늄 파라텅스테이트",
-      "sector": "비철금속",
-      "price_prev": 577877.69,
-      "price_today": 577877.69,
-      "change_pct": 0.0
-    },
-    {
-      "display_name": "아세트산 에틸",
+      "display_name": "포름산나트륨",
       "sector": "화학공업",
-      "price_prev": 6115.22,
-      "price_today": 6115.22,
+      "price_prev": 3184.45,
+      "price_today": 3184.45,
       "change_pct": 0.0
     },
     {
-      "display_name": "폐강",
-      "sector": "철강",
-      "price_prev": 2256.82,
-      "price_today": 2256.82,
+      "display_name": "석유 코크스",
+      "sector": "에너지",
+      "price_prev": 2971.97,
+      "price_today": 2971.97,
       "change_pct": 0.0
     },
     {
@@ -1057,17 +1015,17 @@
       "change_pct": 0.0
     },
     {
-      "display_name": "노말부탄올",
-      "sector": "화학공업",
-      "price_prev": 7343.6,
-      "price_today": 7343.6,
-      "change_pct": 0.0
-    },
-    {
       "display_name": "불화알루미늄",
       "sector": "화학공업",
       "price_prev": 13869.39,
       "price_today": 13869.39,
+      "change_pct": 0.0
+    },
+    {
+      "display_name": "골판지",
+      "sector": "건축자재",
+      "price_prev": 2705.24,
+      "price_today": 2705.24,
       "change_pct": 0.0
     },
     {
@@ -1078,6 +1036,13 @@
       "change_pct": 0.0
     },
     {
+      "display_name": "n - 프로파일 알코올",
+      "sector": "화학공업",
+      "price_prev": 7210.08,
+      "price_today": 7210.08,
+      "change_pct": 0.0
+    },
+    {
       "display_name": "화이트 카본 블랙",
       "sector": "화학공업",
       "price_prev": 6175.3,
@@ -1085,10 +1050,10 @@
       "change_pct": 0.0
     },
     {
-      "display_name": "브롬",
+      "display_name": "아크릴산",
       "sector": "화학공업",
-      "price_prev": 43360.62,
-      "price_today": 43360.62,
+      "price_prev": 8511.9,
+      "price_today": 8511.9,
       "change_pct": 0.0
     },
     {
@@ -1096,13 +1061,6 @@
       "sector": "화학공업",
       "price_prev": 11375.9,
       "price_today": 11375.9,
-      "change_pct": 0.0
-    },
-    {
-      "display_name": "메틸 터샤리 부틸에텔",
-      "sector": "화학공업",
-      "price_prev": 5975.02,
-      "price_today": 5975.02,
       "change_pct": 0.0
     },
     {
@@ -1134,6 +1092,13 @@
       "change_pct": 0.0
     },
     {
+      "display_name": "프로필렌 글리콜",
+      "sector": "화학공업",
+      "price_prev": 9079.36,
+      "price_today": 9079.36,
+      "change_pct": 0.0
+    },
+    {
       "display_name": "트리에틸아민",
       "sector": "화학공업",
       "price_prev": 11365.89,
@@ -1141,10 +1106,10 @@
       "change_pct": 0.0
     },
     {
-      "display_name": "스테인리스 스틸 롤",
-      "sector": "철강",
-      "price_prev": 13968.08,
-      "price_today": 13968.08,
+      "display_name": "과산화수소",
+      "sector": "화학공업",
+      "price_prev": 717.67,
+      "price_today": 717.67,
       "change_pct": 0.0
     },
     {
@@ -1152,6 +1117,13 @@
       "sector": "화학공업",
       "price_prev": 12584.26,
       "price_today": 12584.26,
+      "change_pct": 0.0
+    },
+    {
+      "display_name": "메타이아황산 나트륨",
+      "sector": "화학공업",
+      "price_prev": 3471.52,
+      "price_today": 3471.52,
       "change_pct": 0.0
     },
     {
@@ -1166,6 +1138,27 @@
       "sector": "화학공업",
       "price_prev": 5040.38,
       "price_today": 5040.38,
+      "change_pct": 0.0
+    },
+    {
+      "display_name": "탄산리튬",
+      "sector": "화학공업",
+      "price_prev": 86120.4,
+      "price_today": 86120.4,
+      "change_pct": 0.0
+    },
+    {
+      "display_name": "탄산리튬",
+      "sector": "화학공업",
+      "price_prev": 83116.2,
+      "price_today": 83116.2,
+      "change_pct": 0.0
+    },
+    {
+      "display_name": "1, 4 - 부탄글리올",
+      "sector": "화학공업",
+      "price_prev": 10030.69,
+      "price_today": 10030.69,
       "change_pct": 0.0
     },
     {
@@ -1218,6 +1211,13 @@
       "change_pct": 0.0
     },
     {
+      "display_name": "Neopentyl glycol",
+      "sector": "화학공업",
+      "price_prev": 8787.28,
+      "price_today": 8787.28,
+      "change_pct": 0.0
+    },
+    {
       "display_name": "디에틸렌글리콜 메틸 에테르",
       "sector": "화학공업",
       "price_prev": 10681.6,
@@ -1253,6 +1253,13 @@
       "change_pct": 0.0
     },
     {
+      "display_name": "디클로로메탄",
+      "sector": "화학공업",
+      "price_prev": 3299.61,
+      "price_today": 3299.61,
+      "change_pct": 0.0
+    },
+    {
       "display_name": "석유 에테르",
       "sector": "화학공업",
       "price_prev": 8328.31,
@@ -1271,13 +1278,6 @@
       "sector": "화학공업",
       "price_prev": 13785.94,
       "price_today": 13785.94,
-      "change_pct": 0.0
-    },
-    {
-      "display_name": "파라페놀",
-      "sector": "화학공업",
-      "price_prev": 30542.7,
-      "price_today": 30542.7,
       "change_pct": 0.0
     },
     {
@@ -1318,8 +1318,8 @@
     {
       "display_name": "리 튬 수 산 화 물 (배 터 리 등 급)",
       "sector": "화학공업",
-      "price_prev": 77107.8,
-      "price_today": 77107.8,
+      "price_prev": 66593.1,
+      "price_today": 66593.1,
       "change_pct": 0.0
     },
     {
@@ -1344,10 +1344,10 @@
       "change_pct": 0.0
     },
     {
-      "display_name": "프라세오디뮴네오디뮴산화물",
-      "sector": "비철금속",
-      "price_prev": 736543.5,
-      "price_today": 736543.5,
+      "display_name": "다이에틸 말로네이트",
+      "sector": "화학공업",
+      "price_prev": 15181.22,
+      "price_today": 15181.22,
       "change_pct": 0.0
     },
     {
@@ -1463,6 +1463,13 @@
       "change_pct": 0.0
     },
     {
+      "display_name": "에틸렌글리콜모노부틸에테르",
+      "sector": "화학공업",
+      "price_prev": 10230.97,
+      "price_today": 10230.97,
+      "change_pct": 0.0
+    },
+    {
       "display_name": "옥살산",
       "sector": "화학공업",
       "price_prev": 3688.49,
@@ -1568,6 +1575,13 @@
       "change_pct": 0.0
     },
     {
+      "display_name": "과탄산나트륨",
+      "sector": "화학공업",
+      "price_prev": 3329.66,
+      "price_today": 3329.66,
+      "change_pct": 0.0
+    },
+    {
       "display_name": "이소부티르알데히드",
       "sector": "화학공업",
       "price_prev": 7510.5,
@@ -1582,24 +1596,10 @@
       "change_pct": 0.0
     },
     {
-      "display_name": "인산철",
-      "sector": "화학공업",
-      "price_prev": 16272.75,
-      "price_today": 16272.75,
-      "change_pct": 0.0
-    },
-    {
       "display_name": "메타크릴산",
       "sector": "화학공업",
       "price_prev": 14500.27,
       "price_today": 14500.27,
-      "change_pct": 0.0
-    },
-    {
-      "display_name": "모르플린",
-      "sector": "화학공업",
-      "price_prev": 15962.32,
-      "price_today": 15962.32,
       "change_pct": 0.0
     },
     {
@@ -1642,6 +1642,13 @@
       "sector": "농산물 및 부산물",
       "price_prev": 7.9,
       "price_today": 7.9,
+      "change_pct": 0.0
+    },
+    {
+      "display_name": "망간 실리콘",
+      "sector": "철강",
+      "price_prev": 5678.27,
+      "price_today": 5678.27,
       "change_pct": 0.0
     },
     {
@@ -1722,10 +1729,24 @@
       "change_pct": 0.0
     },
     {
+      "display_name": "EVA",
+      "sector": "고무 및 프라스틱",
+      "price_prev": 10594.97,
+      "price_today": 10594.97,
+      "change_pct": 0.0
+    },
+    {
       "display_name": "유채 식사",
       "sector": "농산물 및 부산물",
       "price_prev": 2427.57,
       "price_today": 2427.57,
+      "change_pct": 0.0
+    },
+    {
+      "display_name": "육불화인산리튬",
+      "sector": "화학공업",
+      "price_prev": 72351.15,
+      "price_today": 72351.15,
       "change_pct": 0.0
     },
     {
@@ -1764,6 +1785,13 @@
       "change_pct": 0.0
     },
     {
+      "display_name": "프로필렌글리콜메틸에테르아세테이트",
+      "sector": "화학공업",
+      "price_prev": 9353.08,
+      "price_today": 9353.08,
+      "change_pct": 0.0
+    },
+    {
       "display_name": "하이드록시에틸 메타크릴레이트",
       "sector": "화학공업",
       "price_prev": 14320.02,
@@ -1789,6 +1817,13 @@
       "sector": "화학공업",
       "price_prev": 12851.3,
       "price_today": 12851.3,
+      "change_pct": 0.0
+    },
+    {
+      "display_name": "옥수수 전분",
+      "sector": "농산물 및 부산물",
+      "price_prev": 2748.31,
+      "price_today": 2748.31,
       "change_pct": 0.0
     },
     {
@@ -1876,13 +1911,6 @@
       "change_pct": 0.0
     },
     {
-      "display_name": "오수 나트륨 메타실리케이트",
-      "sector": "화학공업",
-      "price_prev": 1539.65,
-      "price_today": 1539.65,
-      "change_pct": 0.0
-    },
-    {
       "display_name": "구연산 나트륨",
       "sector": "화학공업",
       "price_prev": 6342.2,
@@ -1918,24 +1946,10 @@
       "change_pct": 0.0
     },
     {
-      "display_name": "이수염화칼슘",
-      "sector": "화학공업",
-      "price_prev": 985.38,
-      "price_today": 985.38,
-      "change_pct": 0.0
-    },
-    {
       "display_name": "과황산암모늄",
       "sector": "화학공업",
       "price_prev": 5691.29,
       "price_today": 5691.29,
-      "change_pct": 0.0
-    },
-    {
-      "display_name": "n-헵탄",
-      "sector": "화학공업",
-      "price_prev": 17524.5,
-      "price_today": 17524.5,
       "change_pct": 0.0
     },
     {
@@ -2093,6 +2107,13 @@
       "change_pct": 0.0
     },
     {
+      "display_name": "메틸프로필렌글리콜",
+      "sector": "화학공업",
+      "price_prev": 16523.1,
+      "price_today": 16523.1,
+      "change_pct": 0.0
+    },
+    {
       "display_name": "무수염화칼슘",
       "sector": "화학공업",
       "price_prev": 1434.51,
@@ -2104,6 +2125,13 @@
       "sector": "화학공업",
       "price_prev": 12918.06,
       "price_today": 12918.06,
+      "change_pct": 0.0
+    },
+    {
+      "display_name": "알칼리",
+      "sector": "화학공업",
+      "price_prev": 2346.61,
+      "price_today": 2346.61,
       "change_pct": 0.0
     },
     {
@@ -2170,13 +2198,6 @@
       "change_pct": 0.0
     },
     {
-      "display_name": "무수 아세산 나트륨",
-      "sector": "화학공업",
-      "price_prev": 5636.45,
-      "price_today": 5636.45,
-      "change_pct": 0.0
-    },
-    {
       "display_name": "3,5-다이클로로아닐린",
       "sector": "화학공업",
       "price_prev": 87622.5,
@@ -2216,6 +2237,13 @@
       "sector": "화학공업",
       "price_prev": 6183.65,
       "price_today": 6183.65,
+      "change_pct": 0.0
+    },
+    {
+      "display_name": "NP-10",
+      "sector": "화학공업",
+      "price_prev": 11215.68,
+      "price_today": 11215.68,
       "change_pct": 0.0
     },
     {
@@ -2478,6 +2506,13 @@
       "change_pct": 0.0
     },
     {
+      "display_name": "디메틸아민 수용액",
+      "sector": "화학공업",
+      "price_prev": 2413.37,
+      "price_today": 2413.37,
+      "change_pct": 0.0
+    },
+    {
       "display_name": "트라이클로로아세트산 메틸",
       "sector": "화학공업",
       "price_prev": 53074.2,
@@ -2562,564 +2597,529 @@
       "change_pct": 0.0
     },
     {
-      "display_name": "아연도금판",
-      "sector": "철강",
-      "price_prev": 3949.08,
-      "price_today": 3946.58,
+      "display_name": "테릴렌 단섬유",
+      "sector": "방직",
+      "price_prev": 8574.28,
+      "price_today": 8569.9,
+      "change_pct": -0.05
+    },
+    {
+      "display_name": "콩비지",
+      "sector": "농산물 및 부산물",
+      "price_prev": 3237.43,
+      "price_today": 3235.42,
       "change_pct": -0.06
     },
     {
-      "display_name": "이형철근",
+      "display_name": "스테인리스 스틸 롤",
       "sector": "철강",
-      "price_prev": 3155.26,
-      "price_today": 3152.26,
+      "price_prev": 13968.08,
+      "price_today": 13955.58,
+      "change_pct": -0.09
+    },
+    {
+      "display_name": "에탄올",
+      "sector": "화학공업",
+      "price_prev": 5641.22,
+      "price_today": 5635.66,
       "change_pct": -0.1
     },
     {
-      "display_name": "메타이아황산 나트륨",
+      "display_name": "고밀도 폴리에틸렌",
+      "sector": "고무 및 프라스틱",
+      "price_prev": 10036.03,
+      "price_today": 10023.51,
+      "change_pct": -0.12
+    },
+    {
+      "display_name": "아연(잉곳)",
+      "sector": "비철금속",
+      "price_prev": 24054.41,
+      "price_today": 24024.35,
+      "change_pct": -0.12
+    },
+    {
+      "display_name": "프로필렌",
       "sector": "화학공업",
-      "price_prev": 3474.86,
-      "price_today": 3471.52,
-      "change_pct": -0.1
+      "price_prev": 9627.46,
+      "price_today": 9614.94,
+      "change_pct": -0.13
+    },
+    {
+      "display_name": "옥수수",
+      "sector": "농산물 및 부산물",
+      "price_prev": 2193.6,
+      "price_today": 2190.74,
+      "change_pct": -0.13
+    },
+    {
+      "display_name": "뇨소",
+      "sector": "화학공업",
+      "price_prev": 1749.95,
+      "price_today": 1747.44,
+      "change_pct": -0.14
+    },
+    {
+      "display_name": "폴리에스테르",
+      "sector": "고무 및 프라스틱",
+      "price_prev": 8494.0,
+      "price_today": 8481.65,
+      "change_pct": -0.15
+    },
+    {
+      "display_name": "인산",
+      "sector": "화학공업",
+      "price_prev": 7727.47,
+      "price_today": 7727.47,
+      "change_pct": 0.0
+    },
+    {
+      "display_name": "소다",
+      "sector": "화학공업",
+      "price_prev": 1056.48,
+      "price_today": 1054.8,
+      "change_pct": -0.16
+    },
+    {
+      "display_name": "아세트산 에틸",
+      "sector": "화학공업",
+      "price_prev": 6091.85,
+      "price_today": 6081.83,
+      "change_pct": -0.16
+    },
+    {
+      "display_name": "DBP",
+      "sector": "화학공업",
+      "price_prev": 9681.87,
+      "price_today": 9665.18,
+      "change_pct": -0.17
     },
     {
       "display_name": "이소프로파올",
       "sector": "화학공업",
-      "price_prev": 8077.95,
-      "price_today": 8069.62,
-      "change_pct": -0.1
+      "price_prev": 8069.62,
+      "price_today": 8052.92,
+      "change_pct": -0.21
     },
     {
-      "display_name": "불수강판",
+      "display_name": "와이어",
       "sector": "철강",
-      "price_prev": 12846.81,
-      "price_today": 12821.8,
-      "change_pct": -0.19
+      "price_prev": 3391.36,
+      "price_today": 3383.85,
+      "change_pct": -0.22
     },
     {
-      "display_name": "니트라이트 고무",
+      "display_name": "EPS",
       "sector": "고무 및 프라스틱",
-      "price_prev": 18094.88,
-      "price_today": 18069.86,
-      "change_pct": -0.14
+      "price_prev": 10811.88,
+      "price_today": 10786.85,
+      "change_pct": -0.23
     },
     {
-      "display_name": "옥수수 전분",
-      "sector": "농산물 및 부산물",
-      "price_prev": 2752.32,
-      "price_today": 2748.31,
-      "change_pct": -0.15
-    },
-    {
-      "display_name": "에틸렌글리콜모노부틸에테르",
+      "display_name": "모르플린",
       "sector": "화학공업",
-      "price_prev": 10247.66,
-      "price_today": 10230.97,
-      "change_pct": -0.16
-    },
-    {
-      "display_name": "스티렌",
-      "sector": "화학공업",
-      "price_prev": 9319.03,
-      "price_today": 9303.01,
-      "change_pct": -0.17
-    },
-    {
-      "display_name": "형석",
-      "sector": "화학공업",
-      "price_prev": 3611.3,
-      "price_today": 3605.04,
-      "change_pct": -0.17
-    },
-    {
-      "display_name": "디글리콜",
-      "sector": "화학공업",
-      "price_prev": 7707.45,
-      "price_today": 7694.09,
-      "change_pct": -0.17
-    },
-    {
-      "display_name": "불수강판",
-      "sector": "철강",
-      "price_prev": 14105.64,
-      "price_today": 14088.96,
-      "change_pct": -0.12
-    },
-    {
-      "display_name": "망간 실리콘",
-      "sector": "철강",
-      "price_prev": 5692.28,
-      "price_today": 5678.27,
+      "price_prev": 15962.32,
+      "price_today": 15922.26,
       "change_pct": -0.25
+    },
+    {
+      "display_name": "톨루엔",
+      "sector": "화학공업",
+      "price_prev": 6091.85,
+      "price_today": 6075.16,
+      "change_pct": -0.27
     },
     {
       "display_name": "전해 망간",
       "sector": "비철금속",
-      "price_prev": 17937.59,
-      "price_today": 17887.49,
-      "change_pct": -0.28
-    },
-    {
-      "display_name": "아크릴로니트릴-부타디엔-스티렌",
-      "sector": "고무 및 프라스틱",
-      "price_prev": 11913.09,
-      "price_today": 11879.72,
-      "change_pct": -0.28
-    },
-    {
-      "display_name": "Neopentyl glycol",
-      "sector": "화학공업",
-      "price_prev": 8812.32,
-      "price_today": 8787.28,
+      "price_prev": 17887.49,
+      "price_today": 17837.38,
       "change_pct": -0.28
     },
     {
       "display_name": "질산 칼륨",
       "sector": "화학공업",
-      "price_prev": 4356.09,
-      "price_today": 4343.57,
+      "price_prev": 4343.57,
+      "price_today": 4331.06,
       "change_pct": -0.29
-    },
-    {
-      "display_name": "목재 펄프",
-      "sector": "건축자재",
-      "price_prev": 4855.82,
-      "price_today": 4839.13,
-      "change_pct": -0.34
-    },
-    {
-      "display_name": "EPS",
-      "sector": "고무 및 프라스틱",
-      "price_prev": 10849.42,
-      "price_today": 10811.88,
-      "change_pct": -0.35
-    },
-    {
-      "display_name": "와이어",
-      "sector": "철강",
-      "price_prev": 3403.86,
-      "price_today": 3391.36,
-      "change_pct": -0.37
-    },
-    {
-      "display_name": "콩비지",
-      "sector": "농산물 및 부산물",
-      "price_prev": 3249.46,
-      "price_today": 3237.43,
-      "change_pct": -0.37
-    },
-    {
-      "display_name": "생 돼지",
-      "sector": "농산물 및 부산물",
-      "price_prev": 9.84,
-      "price_today": 9.8,
-      "change_pct": -0.41
-    },
-    {
-      "display_name": "폴리에스테르",
-      "sector": "고무 및 프라스틱",
-      "price_prev": 8529.45,
-      "price_today": 8494.0,
-      "change_pct": -0.42
-    },
-    {
-      "display_name": "테릴렌 단섬유",
-      "sector": "방직",
-      "price_prev": 8611.05,
-      "price_today": 8574.28,
-      "change_pct": -0.43
-    },
-    {
-      "display_name": "철광석",
-      "sector": "철강",
-      "price_prev": 670.16,
-      "price_today": 667.27,
-      "change_pct": -0.43
-    },
-    {
-      "display_name": "포름알데히드",
-      "sector": "화학공업",
-      "price_prev": 1602.24,
-      "price_today": 1594.73,
-      "change_pct": -0.47
-    },
-    {
-      "display_name": "DBP",
-      "sector": "화학공업",
-      "price_prev": 9731.94,
-      "price_today": 9681.87,
-      "change_pct": -0.51
-    },
-    {
-      "display_name": "천연가스",
-      "sector": "에너지",
-      "price_prev": 6118.11,
-      "price_today": 6082.08,
-      "change_pct": -0.59
-    },
-    {
-      "display_name": "중판",
-      "sector": "철강",
-      "price_prev": 3183.27,
-      "price_today": 3163.26,
-      "change_pct": -0.63
-    },
-    {
-      "display_name": "페놀",
-      "sector": "화학공업",
-      "price_prev": 7860.99,
-      "price_today": 7810.92,
-      "change_pct": -0.64
-    },
-    {
-      "display_name": "폴리프로필렌",
-      "sector": "고무 및 프라스틱",
-      "price_prev": 10227.91,
-      "price_today": 10161.17,
-      "change_pct": -0.65
-    },
-    {
-      "display_name": "보라사",
-      "sector": "화학공업",
-      "price_prev": 5988.37,
-      "price_today": 5948.32,
-      "change_pct": -0.67
-    },
-    {
-      "display_name": "고밀도 폴리에틸렌",
-      "sector": "고무 및 프라스틱",
-      "price_prev": 10111.11,
-      "price_today": 10036.03,
-      "change_pct": -0.74
-    },
-    {
-      "display_name": "과탄산나트륨",
-      "sector": "화학공업",
-      "price_prev": 3354.69,
-      "price_today": 3329.66,
-      "change_pct": -0.75
-    },
-    {
-      "display_name": "연(잉곳)",
-      "sector": "비철금속",
-      "price_prev": 15858.23,
-      "price_today": 15722.95,
-      "change_pct": -0.85
-    },
-    {
-      "display_name": "육불화인산리튬",
-      "sector": "화학공업",
-      "price_prev": 72977.03,
-      "price_today": 72351.15,
-      "change_pct": -0.86
-    },
-    {
-      "display_name": "마그네슘",
-      "sector": "비철금속",
-      "price_prev": 16021.07,
-      "price_today": 15883.28,
-      "change_pct": -0.86
-    },
-    {
-      "display_name": "심레스파이프",
-      "sector": "철강",
-      "price_prev": 3933.57,
-      "price_today": 3899.56,
-      "change_pct": -0.86
-    },
-    {
-      "display_name": "아연(잉곳)",
-      "sector": "비철금속",
-      "price_prev": 24268.86,
-      "price_today": 24054.41,
-      "change_pct": -0.88
-    },
-    {
-      "display_name": "메탄올",
-      "sector": "화학공업",
-      "price_prev": 3779.28,
-      "price_today": 3745.24,
-      "change_pct": -0.9
-    },
-    {
-      "display_name": "과산화수소",
-      "sector": "화학공업",
-      "price_prev": 724.34,
-      "price_today": 717.67,
-      "change_pct": -0.92
-    },
-    {
-      "display_name": "선형저밀도 폴리에틸렌",
-      "sector": "고무 및 프라스틱",
-      "price_prev": 9869.17,
-      "price_today": 9777.41,
-      "change_pct": -0.93
-    },
-    {
-      "display_name": "열간 압연 코일",
-      "sector": "철강",
-      "price_prev": 3227.29,
-      "price_today": 3195.28,
-      "change_pct": -0.99
-    },
-    {
-      "display_name": "프로필렌 글리콜",
-      "sector": "화학공업",
-      "price_prev": 9179.5,
-      "price_today": 9079.36,
-      "change_pct": -1.09
-    },
-    {
-      "display_name": "탄산리튬",
-      "sector": "화학공업",
-      "price_prev": 87121.8,
-      "price_today": 86120.4,
-      "change_pct": -1.15
-    },
-    {
-      "display_name": "옥탄올",
-      "sector": "화학공업",
-      "price_prev": 8578.66,
-      "price_today": 8478.52,
-      "change_pct": -1.17
-    },
-    {
-      "display_name": "탄산리튬",
-      "sector": "화학공업",
-      "price_prev": 84117.6,
-      "price_today": 83116.2,
-      "change_pct": -1.19
-    },
-    {
-      "display_name": "유황",
-      "sector": "화학공업",
-      "price_prev": 5108.89,
-      "price_today": 5046.3,
-      "change_pct": -1.23
-    },
-    {
-      "display_name": "1, 4 - 부탄글리올",
-      "sector": "화학공업",
-      "price_prev": 10164.21,
-      "price_today": 10030.69,
-      "change_pct": -1.31
-    },
-    {
-      "display_name": "니켈(잉곳)",
-      "sector": "비철금속",
-      "price_prev": 120435.71,
-      "price_today": 118782.25,
-      "change_pct": -1.37
-    },
-    {
-      "display_name": "원유",
-      "sector": "에너지",
-      "price_prev": 93.03,
-      "price_today": 91.72,
-      "change_pct": -1.41
-    },
-    {
-      "display_name": "아세트산",
-      "sector": "화학공업",
-      "price_prev": 3311.3,
-      "price_today": 3264.56,
-      "change_pct": -1.41
-    },
-    {
-      "display_name": "아세톤",
-      "sector": "화학공업",
-      "price_prev": 7059.87,
-      "price_today": 6959.73,
-      "change_pct": -1.42
-    },
-    {
-      "display_name": "원유",
-      "sector": "에너지",
-      "price_prev": 84.44,
-      "price_today": 83.23,
-      "change_pct": -1.43
-    },
-    {
-      "display_name": "리 튬 수 산 화 물 (배 터 리 등 급)",
-      "sector": "화학공업",
-      "price_prev": 67594.5,
-      "price_today": 66593.1,
-      "change_pct": -1.48
-    },
-    {
-      "display_name": "석유 코크스",
-      "sector": "에너지",
-      "price_prev": 3017.01,
-      "price_today": 2971.97,
-      "change_pct": -1.49
-    },
-    {
-      "display_name": "알칼리",
-      "sector": "화학공업",
-      "price_prev": 2386.67,
-      "price_today": 2346.61,
-      "change_pct": -1.68
-    },
-    {
-      "display_name": "코발트",
-      "sector": "비철금속",
-      "price_prev": 351636.89,
-      "price_today": 345724.5,
-      "change_pct": -1.68
-    },
-    {
-      "display_name": "규소철(철합금)",
-      "sector": "철강",
-      "price_prev": 5613.67,
-      "price_today": 5513.63,
-      "change_pct": -1.78
     },
     {
       "display_name": "폴리염화비닐",
       "sector": "고무 및 프라스틱",
-      "price_prev": 5150.66,
-      "price_today": 5055.56,
-      "change_pct": -1.85
+      "price_prev": 5055.56,
+      "price_today": 5040.54,
+      "change_pct": -0.3
+    },
+    {
+      "display_name": "디글리콜",
+      "sector": "화학공업",
+      "price_prev": 7694.09,
+      "price_today": 7670.72,
+      "change_pct": -0.3
+    },
+    {
+      "display_name": "인산철",
+      "sector": "화학공업",
+      "price_prev": 16272.75,
+      "price_today": 16222.68,
+      "change_pct": -0.31
     },
     {
       "display_name": "순수 벤젠",
       "sector": "화학공업",
-      "price_prev": 7854.31,
-      "price_today": 7707.45,
-      "change_pct": -1.87
+      "price_prev": 7707.45,
+      "price_today": 7674.06,
+      "change_pct": -0.43
     },
     {
-      "display_name": "프로필렌글리콜메틸에테르아세테이트",
+      "display_name": "이형철근",
+      "sector": "철강",
+      "price_prev": 3152.26,
+      "price_today": 3138.59,
+      "change_pct": -0.43
+    },
+    {
+      "display_name": "디옥틸 프탈레이트",
       "sector": "화학공업",
-      "price_prev": 9533.33,
-      "price_today": 9353.08,
-      "change_pct": -1.89
+      "price_prev": 9722.76,
+      "price_today": 9672.69,
+      "change_pct": -0.51
+    },
+    {
+      "display_name": "은",
+      "sector": "비철금속",
+      "price_prev": 10919.55,
+      "price_today": 10863.09,
+      "change_pct": -0.52
+    },
+    {
+      "display_name": "대두유",
+      "sector": "농산물 및 부산물",
+      "price_prev": 8766.12,
+      "price_today": 8718.01,
+      "change_pct": -0.55
+    },
+    {
+      "display_name": "조면",
+      "sector": "방직",
+      "price_prev": 16827.74,
+      "price_today": 16729.36,
+      "change_pct": -0.58
+    },
+    {
+      "display_name": "메탄올",
+      "sector": "화학공업",
+      "price_prev": 3745.24,
+      "price_today": 3723.21,
+      "change_pct": -0.59
+    },
+    {
+      "display_name": "마그네슘",
+      "sector": "비철금속",
+      "price_prev": 15883.28,
+      "price_today": 15783.08,
+      "change_pct": -0.63
+    },
+    {
+      "display_name": "동",
+      "sector": "비철금속",
+      "price_prev": 101203.75,
+      "price_today": 100564.07,
+      "change_pct": -0.63
+    },
+    {
+      "display_name": "글리콜",
+      "sector": "화학공업",
+      "price_prev": 6550.83,
+      "price_today": 6509.1,
+      "change_pct": -0.64
+    },
+    {
+      "display_name": "페놀",
+      "sector": "화학공업",
+      "price_prev": 7810.92,
+      "price_today": 7760.85,
+      "change_pct": -0.64
+    },
+    {
+      "display_name": "천연가스",
+      "sector": "에너지",
+      "price_prev": 6082.08,
+      "price_today": 6042.04,
+      "change_pct": -0.66
+    },
+    {
+      "display_name": "부틸아세트산",
+      "sector": "화학공업",
+      "price_prev": 7335.26,
+      "price_today": 7285.19,
+      "change_pct": -0.68
+    },
+    {
+      "display_name": "아크릴로니트릴-부타디엔-스티렌",
+      "sector": "고무 및 프라스틱",
+      "price_prev": 11879.72,
+      "price_today": 11796.29,
+      "change_pct": -0.7
+    },
+    {
+      "display_name": "아세톤",
+      "sector": "화학공업",
+      "price_prev": 6959.73,
+      "price_today": 6909.66,
+      "change_pct": -0.72
     },
     {
       "display_name": "저밀도 폴리에틸렌",
       "sector": "고무 및 프라스틱",
-      "price_prev": 11379.17,
-      "price_today": 11162.27,
-      "change_pct": -1.91
+      "price_prev": 11162.27,
+      "price_today": 11078.84,
+      "change_pct": -0.75
     },
     {
-      "display_name": "프로필렌",
-      "sector": "화학공업",
-      "price_prev": 9815.97,
-      "price_today": 9627.46,
-      "change_pct": -1.92
-    },
-    {
-      "display_name": "메틸프로필렌글리콜",
-      "sector": "화학공업",
-      "price_prev": 16856.9,
-      "price_today": 16523.1,
-      "change_pct": -1.98
-    },
-    {
-      "display_name": "가솔린",
-      "sector": "에너지",
-      "price_prev": 8564.42,
-      "price_today": 8387.67,
-      "change_pct": -2.06
-    },
-    {
-      "display_name": "염산",
-      "sector": "화학공업",
-      "price_prev": 190.27,
-      "price_today": 185.97,
-      "change_pct": -2.26
-    },
-    {
-      "display_name": "주석(잉곳)",
-      "sector": "비철금속",
-      "price_prev": 333859.64,
-      "price_today": 326213.61,
-      "change_pct": -2.29
-    },
-    {
-      "display_name": "아크릴니트릴",
-      "sector": "방직",
-      "price_prev": 10538.6,
-      "price_today": 10288.47,
-      "change_pct": -2.37
-    },
-    {
-      "display_name": "비틀",
+      "display_name": "열간 압연 코일",
       "sector": "철강",
-      "price_prev": 2921.17,
-      "price_today": 2851.14,
-      "change_pct": -2.4
-    },
-    {
-      "display_name": "톨루엔",
-      "sector": "화학공업",
-      "price_prev": 6242.06,
-      "price_today": 6091.85,
-      "change_pct": -2.41
-    },
-    {
-      "display_name": "크실렌",
-      "sector": "화학공업",
-      "price_prev": 6542.48,
-      "price_today": 6382.25,
-      "change_pct": -2.45
-    },
-    {
-      "display_name": "연료유",
-      "sector": "에너지",
-      "price_prev": 715.71,
-      "price_today": 694.69,
-      "change_pct": -2.94
+      "price_prev": 3195.28,
+      "price_today": 3171.27,
+      "change_pct": -0.75
     },
     {
       "display_name": "프로필렌 옥사이드",
       "sector": "화학공업",
-      "price_prev": 10114.14,
-      "price_today": 9788.69,
-      "change_pct": -3.22
+      "price_prev": 9788.69,
+      "price_today": 9713.58,
+      "change_pct": -0.77
     },
     {
-      "display_name": "액화가스",
-      "sector": "에너지",
-      "price_prev": 6468.96,
-      "price_today": 6243.74,
-      "change_pct": -3.48
-    },
-    {
-      "display_name": "나프타",
-      "sector": "에너지",
-      "price_prev": 8145.64,
-      "price_today": 7832.82,
-      "change_pct": -3.84
-    },
-    {
-      "display_name": "아닐린",
+      "display_name": "인산삼나트륨",
       "sector": "화학공업",
-      "price_prev": 12116.94,
-      "price_today": 11616.24,
-      "change_pct": -4.13
+      "price_prev": 3141.89,
+      "price_today": 3116.86,
+      "change_pct": -0.8
     },
     {
-      "display_name": "아스팔트",
+      "display_name": "오수 나트륨 메타실리케이트",
+      "sector": "화학공업",
+      "price_prev": 1539.65,
+      "price_today": 1527.13,
+      "change_pct": -0.81
+    },
+    {
+      "display_name": "생 돼지",
+      "sector": "농산물 및 부산물",
+      "price_prev": 9.8,
+      "price_today": 9.72,
+      "change_pct": -0.82
+    },
+    {
+      "display_name": "면사",
+      "sector": "방직",
+      "price_prev": 22644.65,
+      "price_today": 22444.55,
+      "change_pct": -0.88
+    },
+    {
+      "display_name": "채종유",
+      "sector": "농산물 및 부산물",
+      "price_prev": 10684.52,
+      "price_today": 10594.31,
+      "change_pct": -0.84
+    },
+    {
+      "display_name": "규소철(철합금)",
+      "sector": "철강",
+      "price_prev": 5513.63,
+      "price_today": 5466.48,
+      "change_pct": -0.86
+    },
+    {
+      "display_name": "고순도 텔레프탈산",
+      "sector": "방직",
+      "price_prev": 6884.94,
+      "price_today": 6824.66,
+      "change_pct": -0.88
+    },
+    {
+      "display_name": "면사",
+      "sector": "방직",
+      "price_prev": 24012.0,
+      "price_today": 23811.9,
+      "change_pct": -0.83
+    },
+    {
+      "display_name": "니켈(잉곳)",
+      "sector": "비철금속",
+      "price_prev": 118782.25,
+      "price_today": 117713.35,
+      "change_pct": -0.9
+    },
+    {
+      "display_name": "황산",
+      "sector": "화학공업",
+      "price_prev": 1234.23,
+      "price_today": 1221.71,
+      "change_pct": -1.01
+    },
+    {
+      "display_name": "디페닐메탄 디이소시아네이트",
+      "sector": "화학공업",
+      "price_prev": 18091.96,
+      "price_today": 17891.68,
+      "change_pct": -1.11
+    },
+    {
+      "display_name": "금속디스프로슘",
+      "sector": "비철금속",
+      "price_prev": 2079357.5,
+      "price_today": 2049294.5,
+      "change_pct": -1.45
+    },
+    {
+      "display_name": "선형저밀도 폴리에틸렌",
+      "sector": "고무 및 프라스틱",
+      "price_prev": 9777.41,
+      "price_today": 9635.59,
+      "change_pct": -1.45
+    },
+    {
+      "display_name": "철광석",
+      "sector": "철강",
+      "price_prev": 667.27,
+      "price_today": 657.48,
+      "change_pct": -1.47
+    },
+    {
+      "display_name": "브롬",
+      "sector": "화학공업",
+      "price_prev": 43360.62,
+      "price_today": 42719.72,
+      "change_pct": -1.48
+    },
+    {
+      "display_name": "옥탄올",
+      "sector": "화학공업",
+      "price_prev": 8478.52,
+      "price_today": 8345.0,
+      "change_pct": -1.57
+    },
+    {
+      "display_name": "아세트산",
+      "sector": "화학공업",
+      "price_prev": 3264.56,
+      "price_today": 3211.16,
+      "change_pct": -1.64
+    },
+    {
+      "display_name": "산화디스프로슘",
+      "sector": "비철금속",
+      "price_prev": 1473087.0,
+      "price_today": 1448034.5,
+      "change_pct": -1.7
+    },
+    {
+      "display_name": "목재 펄프",
       "sector": "건축자재",
-      "price_prev": 4805.76,
-      "price_today": 4605.52,
-      "change_pct": -4.17
+      "price_prev": 4839.13,
+      "price_today": 4755.7,
+      "change_pct": -1.72
+    },
+    {
+      "display_name": "팜오일",
+      "sector": "농산물 및 부산물",
+      "price_prev": 8459.41,
+      "price_today": 8309.07,
+      "change_pct": -1.78
+    },
+    {
+      "display_name": "원유",
+      "sector": "에너지",
+      "price_prev": 91.72,
+      "price_today": 89.98,
+      "change_pct": -1.9
+    },
+    {
+      "display_name": "원유",
+      "sector": "에너지",
+      "price_prev": 83.23,
+      "price_today": 81.67,
+      "change_pct": -1.88
+    },
+    {
+      "display_name": "알루미늄(알루미늄 잉곳)",
+      "sector": "비철금속",
+      "price_prev": 21981.06,
+      "price_today": 21558.51,
+      "change_pct": -1.92
+    },
+    {
+      "display_name": "醋酐",
+      "sector": "화학공업",
+      "price_prev": 6083.51,
+      "price_today": 5958.33,
+      "change_pct": -2.06
+    },
+    {
+      "display_name": "무수 아세산 나트륨",
+      "sector": "화학공업",
+      "price_prev": 5636.45,
+      "price_today": 5507.7,
+      "change_pct": -2.28
+    },
+    {
+      "display_name": "디스프로슘철합금",
+      "sector": "비철금속",
+      "price_prev": 1463066.0,
+      "price_today": 1427992.5,
+      "change_pct": -2.4
+    },
+    {
+      "display_name": "유황",
+      "sector": "화학공업",
+      "price_prev": 5046.3,
+      "price_today": 4921.13,
+      "change_pct": -2.48
     },
     {
       "display_name": "디젤유",
       "sector": "에너지",
-      "price_prev": 8703.84,
-      "price_today": 8336.33,
-      "change_pct": -4.22
+      "price_prev": 8336.33,
+      "price_today": 8122.25,
+      "change_pct": -2.57
     },
     {
-      "display_name": "액체 암모니아",
+      "display_name": "아스팔트",
+      "sector": "건축자재",
+      "price_prev": 4605.52,
+      "price_today": 4407.78,
+      "change_pct": -4.29
+    },
+    {
+      "display_name": "아닐린",
       "sector": "화학공업",
-      "price_prev": 2787.23,
-      "price_today": 2647.03,
-      "change_pct": -5.03
+      "price_prev": 11616.24,
+      "price_today": 11115.54,
+      "change_pct": -4.31
+    },
+    {
+      "display_name": "파라페놀",
+      "sector": "화학공업",
+      "price_prev": 30542.7,
+      "price_today": 29040.6,
+      "change_pct": -4.92
+    },
+    {
+      "display_name": "코발트",
+      "sector": "비철금속",
+      "price_prev": 345724.5,
+      "price_today": 328688.8,
+      "change_pct": -4.93
+    },
+    {
+      "display_name": "노말부탄올",
+      "sector": "화학공업",
+      "price_prev": 7343.6,
+      "price_today": 6943.04,
+      "change_pct": -5.45
     }
   ]
 }

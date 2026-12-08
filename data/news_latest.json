@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-12-08T10:10:07+09:00",
+  "run_at_kst": "2026-12-08T20:10:08+09:00",
   "schema_version": "1.0",
   "sources": [
     "mining.com",
@@ -7,6 +7,30 @@
   ],
   "count": 14,
   "items": [
+    {
+      "title": "China Set to Receive First Venezuelan Oil Since Maduro’s Capture",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/China-Set-to-Receive-First-Venezuelan-Oil-Since-Maduros-Capture.html",
+      "source": "OilPrice",
+      "date": "Tue, 08 Dec 2026 04:30:00 -0600"
+    },
+    {
+      "title": "Qatari LNG Tanker Ablaze After Strike in Strait of Hormuz",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Qatari-LNG-Tanker-Ablaze-After-Strike-in-Strait-of-Hormuz.html",
+      "source": "OilPrice",
+      "date": "Tue, 08 Dec 2026 03:15:00 -0600"
+    },
+    {
+      "title": "China’s Oil Imports Surge Above Pre-War Levels",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Chinas-Oil-Imports-Surge-Above-Pre-War-Levels.html",
+      "source": "OilPrice",
+      "date": "Tue, 08 Dec 2026 02:00:00 -0600"
+    },
+    {
+      "title": "Brent Crude Slips Below $90 as Traders Shrug Off Tanker Attacks",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Crude-Slips-Below-90-as-Traders-Shrug-Off-Tanker-Attacks.html",
+      "source": "OilPrice",
+      "date": "Tue, 08 Dec 2026 00:00:01 -0600"
+    },
     {
       "title": "Libya’s Oil Revival Threatened by Spillover From the Ukraine War",
       "link": "https://oilprice.com/Geopolitics/Africa/Libyas-Oil-Revival-Threatened-by-Spillover-From-the-Ukraine-War.html",
@@ -32,12 +56,6 @@
       "date": "Mon, 07 Dec 2026 16:00:00 -0600"
     },
     {
-      "title": "Cyberattack Shuts Down LG Energy’s Entire Global Battery Production Network",
-      "link": "https://oilprice.com/Energy/Energy-General/Cyberattack-Shuts-Down-LG-Energys-Entire-Global-Battery-Production-Network.html",
-      "source": "OilPrice",
-      "date": "Mon, 07 Dec 2026 15:00:00 -0600"
-    },
-    {
       "title": "IsoEnergy-backed DISA plans Utah uranium mill",
       "link": "https://www.mining.com/isoenergy-backed-disa-plans-utah-uranium-mill/",
       "source": "mining.com",
@@ -54,24 +72,6 @@
       "link": "https://www.mining.com/northern-star-resources-board-unanimously-rejects-gold-fields-takeover-bid/",
       "source": "mining.com",
       "date": "Mon, 07 Dec 2026 19:08:14 +0000"
-    },
-    {
-      "title": "How Qatar’s Latest LNG Deal Fits Into Trump’s New World Order",
-      "link": "https://oilprice.com/Geopolitics/Africa/How-Qatars-Latest-LNG-Deal-Fits-Into-Trumps-New-World-Order.html",
-      "source": "OilPrice",
-      "date": "Mon, 07 Dec 2026 13:00:00 -0600"
-    },
-    {
-      "title": "Central Asia Eyes New Trade Corridor Linking the Caspian and Arabian Seas",
-      "link": "https://oilprice.com/Geopolitics/Asia/Central-Asia-Eyes-New-Trade-Corridor-Linking-the-Caspian-and-Arabian-Seas.html",
-      "source": "OilPrice",
-      "date": "Mon, 07 Dec 2026 13:00:00 -0600"
-    },
-    {
-      "title": "Abu Dhabi's XRG, Aramco-Backed MidOcean Weigh Joint Bid for Santos",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Abu-Dhabis-XRG-Aramco-Backed-MidOcean-Weigh-Joint-Bid-for-Santos.html",
-      "source": "OilPrice",
-      "date": "Mon, 07 Dec 2026 12:30:00 -0600"
     },
     {
       "title": "Rio Tinto unveils $26 million-plus environmental strategy for Pilbara",

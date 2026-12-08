@@ -2,8 +2,8 @@
   "id": "germanium",
   "name": "게르마늄",
   "unit": "CNY/kg",
-  "updated_at_kst": "2026-12-07T20:11:08+09:00",
-  "count": 69,
+  "updated_at_kst": "2026-12-08T20:11:01+09:00",
+  "count": 70,
   "candles": [
     {
       "time": "2026-09-02",
@@ -280,6 +280,10 @@
     {
       "time": "2026-12-07",
       "value": 31566.15
+    },
+    {
+      "time": "2026-12-08",
+      "value": 31733.17
     }
   ],
   "adjustment_applied": true
