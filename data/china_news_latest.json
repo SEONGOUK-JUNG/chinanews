@@ -1,10 +1,22 @@
 {
-  "run_at_kst": "2026-12-08T10:10:07+09:00",
+  "run_at_kst": "2026-12-08T14:10:13+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
+    {
+      "title": "中, 독일과 경제협력 강조…대만 문제엔 \"하나의중국 철저 준수\"",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBYkhiLTU0bDhKRHMzaEEwMWx0TnlMeVlGZXNCYU5YUmNmWk1xTFMzUEltNHBtaUdpRWNMWGd0aFlVT0ZsNTQyOUQ3VVBONU1nOGwwMHFtc3I0c2_SAWBBVV95cUxNOGR5NGpKVXRZdXhRUDNNeVQzXzBSTnFnVWJUNnN6clVqdXo1cWp5QW5kRXl4a2lQTXJ6ejNxREhYbDhid0JkWFI5TEoyTHR6V0NQS3dGelVma3BwZWFrRjk?oc=5",
+      "source": "연합뉴스",
+      "date": "Tue, 08 Dec 2026 03:52:40 GMT"
+    },
+    {
+      "title": "서울·상하이, 미래산업 경제협력 확대",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA1Z1FaeHhZM1RmckE4MDVEdXB4clFEcW0xRGNjQTdUTHJMZmJ5b3p2VUVKMEFtVFRHMWhMa09fVmUxZ0JKeERBQlFPUHVrWHU4WWlHb3MwZ1E1ak10RElrbXI0WVk?oc=5",
+      "source": "매일일보",
+      "date": "Tue, 08 Dec 2026 03:28:51 GMT"
+    },
     {
       "title": "중국, 세계 제조업 30% 차지…서방 공급망 흔들고 경제위기 경고",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1uTzJlM09YWFRQMkdEM1M5UFV0MVdKNGM4TEJsTGkzVGp1WFJ2WFY5R2Z1MDlKUUFlRkJBdjZXa0o2N285ZGZ0ZjJ4c1RvYk1acGZIT2pTTFN5NDRzaDFYTlhmN3VtRlhZNVJSTWx0dw?oc=5",
@@ -12,14 +24,8 @@
       "date": "Tue, 08 Dec 2026 00:35:44 GMT"
     },
     {
-      "title": "WSJ \"中, 세계 제조업 30% 장악\"…중국發 글로벌 경제위기 경고도",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jSzE2OEFnNmNwVHN2bVBsLVcyc25Jd3JaQzBmLXQ2UFFQMlk4ZWF5NUdFbHAtREdvc1BwOWxhUjVLTGxYazFta0Y5VFRvTzZ2ZDNBQXNrTjdsLU45SktKX0FlSlZHWmN2Y0VnZdIBcEFVX3lxTE5PWTB0VzJYaTlsM0xDb0lBUzMzQnJVbW10OVRZTzgzd2xsbFFqWno1NjJlVHl6OTc2bkhqVm5jQjYxUVg0eWxzMlUxZC1GODRjcm5DNW5aSzgxLUtqSFZUeXVJNmkwSmc4eTVtRzVRYjA?oc=5",
-      "source": "글로벌경제신문",
-      "date": "Tue, 08 Dec 2026 00:07:15 GMT"
-    },
-    {
       "title": "“중국, 세계 제조업 30% 장악”…중국發 글로벌 경제위기 경고도",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xbkVseVNxUWdfMlAzdzJ0VHBnenVEbk1XWF81SURRREx6Wk1KcDRwa0diTEVoZEtoX3NQeFJJbmgzTTMybzZJNF9TMkRIbTJ2aHFqbUFKdmQzU0k?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tbnBhbkVHSVZwdUFRMzBieUVyZl84RG5haWNqUjcwc2JNWWc5ZDEtUGRTNm15U2RnQWpLNVMxQWdpWWF0ZkZhMUZvXy13ay1hZjk3S1hCWF9ScFk1bHRPbWhGdHFVdw?oc=5",
       "source": "KBS 뉴스",
       "date": "Mon, 07 Dec 2026 22:21:00 GMT"
     },
@@ -28,12 +34,6 @@
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00TTNqRzlraEhOX2N6bjBDb0FYZHZVdC11SVotRy1DUHBKV28wWnpiZWM2VVBId0wzRXNxdUJ1dGFqQXNFTmN5dlRnZnRPX3FWcU5HSE1Sa2luS1nSAWBBVV95cUxOZ0plWU9UaU45cS1Tc1JmYktUNzhqTGRKOFNWcjJxR1dydTJVYVhNcDF6eUlBWURFdGlXNFR3NmRhblM2NkpHSHlxRHFpN1FvVGR6SVhHbTFzOXRueTNlU2g?oc=5",
       "source": "연합뉴스",
       "date": "Mon, 07 Dec 2026 21:25:18 GMT"
-    },
-    {
-      "title": "IMF “중국 기저 인플레이션 마이너스 전환”… ‘일본식 장기 디플레’ 경고등",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbUpvQVZNcXpRV1A4ZkotaldneE5ROFY5MTdJYWhiM3pCOTBZRnNqVkdrUUlQakZySU5UUDhrRHZNeFVzV0JJUUFFbUxiWU5RV052dWdXd0k2Yk5WcG4xZW9VdEVMUWxuWUpjNUdRNXBlaVJtMXVMTnRMb0ZrNF9Jb2N3?oc=5",
-      "source": "글로벌이코노믹",
-      "date": "Mon, 07 Dec 2026 20:25:00 GMT"
     },
     {
       "title": "시진핑 \"내년 경제환경 여전히 엄중\"…내수 확대, 고용 우선 강조",
@@ -46,12 +46,6 @@
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zZnFienk4MEVjSXdjQUM0OVRDVnliSTJrMF9mRG40eHBqLURyY2loc3pZU1RkWkdTVEE0V0tfNEFsa1YtMlZzUF8xeTBUMk9IdTlHX21iSGg2OWgx?oc=5",
       "source": "뉴스핌",
       "date": "Mon, 07 Dec 2026 08:20:00 GMT"
-    },
-    {
-      "title": "중국공산당 정치국회의, 내년 내수진작·고용안정 최우선 목표",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VWXoyYWNJTGNGLVBfZGR0dTRwVXFtMzVQcC00WmoySExBNnhnakJvSmJDZW5wb2lXaWJkVUtQLW9ZTGN2UmFPZHRLQUljbzczT3dvTkpSMExEd9IBWEFVX3lxTFBOZGZYTzZfc1JyOWdIaDhXMjZqeHExYklldHJPNi1Jd0FkbTltSy1GT09UWXlSdmh3azQtTmNoNmdXeDEwMlQ5UkdOYk1hT2Z3dk5Jc0VHOTY?oc=5",
-      "source": "아주경제",
-      "date": "Mon, 07 Dec 2026 07:57:44 GMT"
     },
     {
       "title": "내년 경제정책 짜는 중국… 내수 부양보다 기술 자립 힘 싣나",
@@ -76,6 +70,12 @@
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVZjdpNEJ1NUZ0V0ZLUEZNWElnUzVfbXo4M20yazZOUFVJazFaUkRndjdmZTBha0ktZTRtM25uSlVNbUZ3cENpbnlJdkRaME9jZk1OTHQ4UnU0UdIBX0FVX3lxTE5TVk44OVZhRGYtblIyb1hkdTR4bE9wci1GLVFEYXlmX3ZMWUlacTJSMWgzYlZvOGhpd1Y4YlJ4YUphcHB2cjJwRjRURmxZWFB2S1RoZ3BKQlFSdkpHSlc4?oc=5",
       "source": "경향신문",
       "date": "Sun, 06 Dec 2026 06:47:00 GMT"
+    },
+    {
+      "title": "중국경제 중장기 성장 전망과 성장구조 변화에 대한 연구 | 기타 | 보고서 | 발간물",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQaW5vU3UyVGNtVU95NWk4bGx2d0ZZdDFpcWhyanI4RFA3Mjd1UHcwT1k0dG1wZjBUSy1oaUhhNDVGOEJEZnNLYlU5Ukt2cDBpSUQ3amcyTTNwTkUwY3RvQ2NVazIzdVp0VTJYcmVwS0MxeDR4V0hISVVpLXdYa0ZtejJQSktUbnhCQXZRUUJ5NWFRWEFqNDdWSnZoMnluS1JpUzI1aW1LNFR5aHJuZWhyajlRdVZ1NHpoQk44RTZDU3Zob2RFbC1wRzZyVDdMcmR6T1FUSmV0VlhaM25vU1J6RFZYbXc?oc=5",
+      "source": "대외경제정책연구원",
+      "date": "Fri, 04 Dec 2026 22:23:28 GMT"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-12-08T07:20:05+09:00",
+  "updated_at_kst": "2026-12-08T14:10:08+09:00",
   "as_of": "2026-12-08",
   "source": "Trading Economics",
   "source_url": "https://tradingeconomics.com/china/indicators",
@@ -116,14 +116,14 @@
     {
       "label": "무역수지",
       "label_en": "Trade Balance",
-      "value": 105.0,
-      "previous": 134.0,
-      "display": "$105.0B",
-      "ref": "2026-10",
+      "value": 118.0,
+      "previous": 105.0,
+      "display": "$118.0B",
+      "ref": "2026-11",
       "hint": "발표치 · 기준기간 확인",
       "hint_en": "published actual · reference period shown",
       "source_url": "https://tradingeconomics.com/china/balance-of-trade",
-      "ref_en": "2026-10"
+      "ref_en": "2026-11"
     },
     {
       "label": "소매판매 (MoM)",
@@ -140,9 +140,9 @@
     {
       "label": "USD/CNY",
       "label_en": "USD/CNY",
-      "value": 6.67,
+      "value": 6.68,
       "previous": 6.67,
-      "display": "6.67",
+      "display": "6.68",
       "ref": "2026-12",
       "hint": "발표치 · 기준기간 확인",
       "hint_en": "published actual · reference period shown",
@@ -152,9 +152,9 @@
     {
       "label": "상하이종합지수",
       "label_en": "SSE Composite",
-      "value": 3601.0,
-      "previous": 3619.0,
-      "display": "3,601",
+      "value": 3633.0,
+      "previous": 3601.0,
+      "display": "3,633",
       "ref": "2026-12",
       "hint": "발표치 · 기준기간 확인",
       "hint_en": "published actual · reference period shown",
