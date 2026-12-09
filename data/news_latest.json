@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-12-09T07:20:06+09:00",
+  "run_at_kst": "2026-12-09T10:10:06+09:00",
   "schema_version": "1.0",
   "sources": [
     "mining.com",
@@ -8,10 +8,52 @@
   "count": 14,
   "items": [
     {
+      "title": "LNG Exports Could Lift Canadian Gas Prices to U.S. Levels, Not Asia's",
+      "link": "https://oilprice.com/Energy/Natural-Gas/LNG-Exports-Could-Lift-Canadian-Gas-Prices-to-US-Levels-Not-Asias.html",
+      "source": "OilPrice",
+      "date": "Tue, 08 Dec 2026 19:00:00 -0600"
+    },
+    {
+      "title": "US Gasoline, Distillate Inventories See Huge Gains",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/US-Gasoline-Distillate-Inventories-See-Huge-Gains.html",
+      "source": "OilPrice",
+      "date": "Tue, 08 Dec 2026 18:12:26 -0600"
+    },
+    {
+      "title": "Soaring Freight Costs Wipe Out Asian Refiners’ Profits",
+      "link": "https://oilprice.com/Energy/Crude-Oil/Soaring-Freight-Costs-Wipe-Out-Asian-Refiners-Profits.html",
+      "source": "OilPrice",
+      "date": "Tue, 08 Dec 2026 18:00:00 -0600"
+    },
+    {
+      "title": "Op-Ed: Mining’s biggest risks lie above the ground",
+      "link": "https://www.mining.com/op-ed-minings-biggest-risks-lie-above-the-ground/",
+      "source": "mining.com",
+      "date": "Tue, 08 Dec 2026 23:04:04 +0000"
+    },
+    {
+      "title": "EU Gas Storage Retreat Leaves Europe Exposed to LNG Prices",
+      "link": "https://oilprice.com/Energy/Natural-Gas/EU-Gas-Storage-Retreat-Leaves-Europe-Exposed-to-LNG-Prices.html",
+      "source": "OilPrice",
+      "date": "Tue, 08 Dec 2026 17:00:00 -0600"
+    },
+    {
+      "title": "Rio Tinto invests $2.9B to extend Kennecott copper mine life",
+      "link": "https://www.mining.com/rio-tinto-invests-2-9b-to-extend-kennecott-copper-mine-life/",
+      "source": "mining.com",
+      "date": "Tue, 08 Dec 2026 22:04:00 +0000"
+    },
+    {
       "title": "5 Energy Stocks to Watch as a Record El Niño Warms the Winter",
       "link": "https://oilprice.com/Energy/Energy-General/5-Energy-Stocks-to-Watch-as-a-Record-El-Nio-Warms-the-Winter.html",
       "source": "OilPrice",
       "date": "Tue, 08 Dec 2026 16:00:00 -0600"
+    },
+    {
+      "title": "EU names Norway’s Fen rare earths project strategic",
+      "link": "https://www.mining.com/eu-names-norways-fen-rare-earths-project-strategic/",
+      "source": "mining.com",
+      "date": "Tue, 08 Dec 2026 21:08:00 +0000"
     },
     {
       "title": "Electrified Homes Could Cut Energy Bills by up to 76%, Study Finds",
@@ -20,10 +62,22 @@
       "date": "Tue, 08 Dec 2026 15:00:00 -0600"
     },
     {
+      "title": "Mongolia’s road to Swiss Better Gold",
+      "link": "https://www.mining.com/mongolias-road-to-swiss-better-gold/",
+      "source": "mining.com",
+      "date": "Tue, 08 Dec 2026 20:28:59 +0000"
+    },
+    {
       "title": "Saudi Arabia’s Siemens Deal Is About More Than Just Electricity",
       "link": "https://oilprice.com/Geopolitics/Middle-East/Saudi-Arabias-Siemens-Deal-Is-About-More-Than-Just-Electricity.html",
       "source": "OilPrice",
       "date": "Tue, 08 Dec 2026 14:00:00 -0600"
+    },
+    {
+      "title": "EXIM ups potential financing for HyProMag’s Texas rare earth recycling plant to $144 million",
+      "link": "https://www.mining.com/exim-ups-potential-financing-for-hypromags-texas-are-earth-magnet-recycling-plant-to-144-million/",
+      "source": "mining.com",
+      "date": "Tue, 08 Dec 2026 19:23:59 +0000"
     },
     {
       "title": "Central Asia’s Trade and Energy Dreams Collide With Afghan Instability",
@@ -36,60 +90,6 @@
       "link": "https://www.mining.com/glencore-commits-282-million-to-quebecs-horne-smelter/",
       "source": "mining.com",
       "date": "Tue, 08 Dec 2026 18:46:00 +0000"
-    },
-    {
-      "title": "India Eases Chinese Tanker Ban as Shipping Costs Soar",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/India-Eases-Chinese-Tanker-Ban-as-Shipping-Costs-Soar.html",
-      "source": "OilPrice",
-      "date": "Tue, 08 Dec 2026 12:30:00 -0600"
-    },
-    {
-      "title": "Equinor Expects to Pay Norway Over $60,000 a Minute in Taxes in 2026",
-      "link": "https://oilprice.com/Energy/Energy-General/Equinor-Expects-to-Pay-Norway-Over-60000-a-Minute-in-Taxes-in-2026.html",
-      "source": "OilPrice",
-      "date": "Tue, 08 Dec 2026 12:00:00 -0600"
-    },
-    {
-      "title": "U.S. Sanctions Oil Smuggling Network With Russian Ties",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/US-Sanctions-Oil-Smuggling-Network-With-Russian-Ties.html",
-      "source": "OilPrice",
-      "date": "Tue, 08 Dec 2026 11:30:00 -0600"
-    },
-    {
-      "title": "Rossland’s Record Ridge mine permit judicial review rescheduled",
-      "link": "https://www.mining.com/rosslands-record-ridge-mine-permit-judicial-review-rescheduled/",
-      "source": "mining.com",
-      "date": "Tue, 08 Dec 2026 17:29:09 +0000"
-    },
-    {
-      "title": "The Iran War Is Reshaping China’s Eurasian Trade Routes",
-      "link": "https://oilprice.com/Geopolitics/Asia/The-Iran-War-Is-Reshaping-Chinas-Eurasian-Trade-Routes.html",
-      "source": "OilPrice",
-      "date": "Tue, 08 Dec 2026 11:00:00 -0600"
-    },
-    {
-      "title": "Chile tightens oversight of Anglo American’s Los Bronces mine",
-      "link": "https://www.mining.com/chile-tightens-oversight-of-anglo-americans-los-bronces-mine/",
-      "source": "mining.com",
-      "date": "Tue, 08 Dec 2026 15:46:11 +0000"
-    },
-    {
-      "title": "Gold Fields drops $26B bid for Australia’s top gold miner",
-      "link": "https://www.mining.com/gold-fields-drops-26b-bid-for-australias-top-gold-miner/",
-      "source": "mining.com",
-      "date": "Tue, 08 Dec 2026 14:42:42 +0000"
-    },
-    {
-      "title": "Canada takes centre stage on EU’s critical minerals list",
-      "link": "https://www.mining.com/canada-takes-centre-stage-in-eus-critical-minerals-list/",
-      "source": "mining.com",
-      "date": "Tue, 08 Dec 2026 13:06:00 +0000"
-    },
-    {
-      "title": "Mining Americas eyes open-pit expansion at Copperstone",
-      "link": "https://www.mining.com/mining-americas-eyes-open-pit-expansion-at-copperstone/",
-      "source": "mining.com",
-      "date": "Tue, 08 Dec 2026 13:04:00 +0000"
     }
   ]
 }
