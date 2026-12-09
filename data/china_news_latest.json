@@ -1,10 +1,22 @@
 {
-  "run_at_kst": "2026-12-09T20:10:11+09:00",
+  "run_at_kst": "2026-12-10T07:20:08+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
+    {
+      "title": "중국이 다시 쓰는 글로벌 원자재 지형도",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vSVcxbVNPR3dOOE92RXhjRHAwX01CeWhTTjVDSDIzY1ExRDlfRDc4MDlrQk9WYk9EM0l5T1laNGZtODNUaTcxSGc4b2Fsb1N3SWcxc2hCUzZNUQ?oc=5",
+      "source": "네이버페이 머니스토리",
+      "date": "Wed, 09 Dec 2026 14:42:06 GMT"
+    },
+    {
+      "title": "빚까지 끌어 돈 풀었는데…'중국만 노났다' 곳곳서 비명",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnOHk5RW4xaFZoeVBNZE9JcUs3QzVUUlhGSU1FQUo3UmN2WktpYlF4ZWlUNnFxQWIyRGtqOFl2ZWxZQ3BwdHRCa0szVEV4WGhhRTdxS3lyNVN1dw?oc=5",
+      "source": "한국경제",
+      "date": "Wed, 09 Dec 2026 08:36:24 GMT"
+    },
     {
       "title": "CIA, 美 AI기업에 경제기밀 공유…중국 기술패권 견제에 총력",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1sNHdvY0hHdmpLcFJoemIyWWFPV1ZzRFhkcGVKWTJtaWEyaE5RR2RWYWZzT1dnQU9WMEtYTmo5VEFpYXpteHV2TEt4R3pHeFhueGc3MmpMalIzQWprdjRybHRYOE8yQjNnaks3X3RFbw?oc=5",
@@ -12,40 +24,22 @@
       "date": "Wed, 09 Dec 2026 08:21:35 GMT"
     },
     {
-      "title": "중국 소비자물가 0.6% 상승 그쳐...다시 고개드는 디플레",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xUUl3SHEyV3JKdmZFWTJXbmxJM1pYLWR2UHJubEJzbEN4NDBuaDRNQ0F6VkJyaGlFd2J2a0ZMa0xLeEppVXlLUVkzVnhpTzh6UGJOSm1vSVY5d9IBWEFVX3lxTFBuWlVyaEdZVVpLMVNRYm45YXNTR3Z6Y1k2d0xSNkg2MllNcy1TNHRpeTF4dHlPZ0dEMEtrb0VuQUc3aThKTkJ5Sks0ODVtWHhkTGFyQ1pkQzc?oc=5",
-      "source": "아주경제",
-      "date": "Wed, 09 Dec 2026 05:26:24 GMT"
+      "title": "중국·러시아·몽골, 안보 협력 강화...외부 간섭 배제·경제회랑 건설 가속",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91ak9fdkhkS0JXSlpyTjVjZF9YSFhmeS1udmt3UzFnVlpoLTVGeVFPMXBOWVFsX3ZMQ2t5LWg0TnRtVm9Cc0dVQUhZeE1xYmFybllOSm15dTBVaGZ0MFFzd2VVNjYyUDA?oc=5",
+      "source": "M이코노미뉴스",
+      "date": "Wed, 09 Dec 2026 05:22:13 GMT"
     },
     {
-      "title": "중국이 다시 쓰는 글로벌 원자재 지형도",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vSVcxbVNPR3dOOE92RXhjRHAwX01CeWhTTjVDSDIzY1ExRDlfRDc4MDlrQk9WYk9EM0l5T1laNGZtODNUaTcxSGc4b2Fsb1N3SWcxc2hCUzZNUQ?oc=5",
-      "source": "네이버페이 머니스토리",
-      "date": "Tue, 08 Dec 2026 17:31:40 GMT"
+      "title": "EU, 중국 의존 공급망 대수술…배터리·희토류·전력기기 등 경제안보 영역으로",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lT0ZORTZsSWdidEk1UV9OaDA4Y3NEc3NyalRoMF9CUzhnZV9ET0pIc1k2Nnh5dklMVGxMTEtjV0R0M1FEaWotRXJVZExaQlZoSnhBeXRtTDBzREF6cER0UmxVTWt1emFOY3ZYaw?oc=5",
+      "source": "ESG경제",
+      "date": "Wed, 09 Dec 2026 01:43:17 GMT"
     },
     {
-      "title": "‘제조업 초강대국’ 중국, 인건비 뛰어도 질주 안멈춰",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XRXRUQ001cFhrVGhlY0RRNGdZV2pPUnBPTG15QkZidlpqNDJaU3dadlVLTUMxeTJrQ1p2SGxzMkxIOEl2T3RNNUVocXAtUUIxZ1QwQi1zdFh2S3RObk1hV3BtM25PRmlLUlFMeQ?oc=5",
-      "source": "세상을 바꾸는 시민언론 민들레",
-      "date": "Tue, 08 Dec 2026 10:55:00 GMT"
-    },
-    {
-      "title": "또 ‘내수’ 강조한 시진핑, 올해 중앙경제공작회의 핵심 주제는",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4zb0h3MUd2bmltR3k4LURpQ0tudU9Sa20teDVpUHU5RU5NWWxyejF4ejJYTEo5N29VOUwxeDA3SHVYQWdLQWpORlpna19Nd1RFSHRfSEJSODF1dDRmUTN2bFNHYjZtdEhMYjlSazBQVWstN3M?oc=5",
-      "source": "마켓인",
-      "date": "Tue, 08 Dec 2026 06:10:14 GMT"
-    },
-    {
-      "title": "중국 11월에도 수출 30.2% 고공행진…연간 최대 흑자 눈앞",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPanJ1a1c0Vk1tenBMWWJ2UmtQR09CT1dKWUYySTR4VG5CdFNrSjlSY3ZDM3lnNS1lTm5IcFFNTklHU3BJMXdZUnJJd0F1TWdKY3R6Vi1NTjN3c202ZE9wTDM5M0tGb0hTV2NZTUJvdlhNVGdxLURXSGdiZXR0VllPaQ?oc=5",
-      "source": "이데일리",
-      "date": "Tue, 08 Dec 2026 03:54:33 GMT"
-    },
-    {
-      "title": "中, 독일과 경제협력 강조…대만 문제엔 \"하나의중국 철저 준수\"",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBYkhiLTU0bDhKRHMzaEEwMWx0TnlMeVlGZXNCYU5YUmNmWk1xTFMzUEltNHBtaUdpRWNMWGd0aFlVT0ZsNTQyOUQ3VVBONU1nOGwwMHFtc3I0c2_SAWBBVV95cUxNOGR5NGpKVXRZdXhRUDNNeVQzXzBSTnFnVWJUNnN6clVqdXo1cWp5QW5kRXl4a2lQTXJ6ejNxREhYbDhid0JkWFI5TEoyTHR6V0NQS3dGelVma3BwZWFrRjk?oc=5",
-      "source": "연합뉴스",
-      "date": "Tue, 08 Dec 2026 03:52:40 GMT"
+      "title": "“중국, 세계 제조업 30% 장악”…중국發 글로벌 경제위기 경고도",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tbnBhbkVHSVZwdUFRMzBieUVyZl84RG5haWNqUjcwc2JNWWc5ZDEtUGRTNm15U2RnQWpLNVMxQWdpWWF0ZkZhMUZvXy13ay1hZjk3S1hCWF9ScFk1bHRPbWhGdHFVdw?oc=5",
+      "source": "KBS 뉴스",
+      "date": "Mon, 07 Dec 2026 22:21:00 GMT"
     },
     {
       "title": "\"중국, 세계 제조업 30% 장악\"…중국發 글로벌 경제위기 경고도",
@@ -60,22 +54,28 @@
       "date": "Mon, 07 Dec 2026 08:20:00 GMT"
     },
     {
-      "title": "[2027 중국전망] 中 경제공작회의, '주민지갑 충전, 소득증대' 최우선 목표로...",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmSm5wMVkzRnp2MDF5dnE1R1hSLThxNHNiODVDQW9rNEhPbzZuNFhheDI0LWZaVEdWaXpLTFJQcXl6MU5KcW1wMEFGdWZzNkFORmVxbW1RRDVOeWFo?oc=5",
-      "source": "뉴스핌",
-      "date": "Mon, 07 Dec 2026 07:12:00 GMT"
-    },
-    {
-      "title": "[2027 중국전망] 내년 성장률 4.5%, 곧 열릴 정치국회의 中 '통화 재정부양'에 방점",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xV1dONlpuX0NtbnBhR0tRNzdTTkgtbHlTOWdUdWpwcjJtMi1wZ2xfVlJYcURQejZRWkttMFBBb3J3ZnJBeXNqeGlUeGRIZ3JyLVdULWoxRWtsOUI1?oc=5",
-      "source": "뉴스핌",
-      "date": "Mon, 07 Dec 2026 06:30:00 GMT"
-    },
-    {
       "title": "중국 경제 복병 된 ‘젠슨 황 사태’···이번 주 중앙경제공작회의에서 해법 내놓을까",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVZjdpNEJ1NUZ0V0ZLUEZNWElnUzVfbXo4M20yazZOUFVJazFaUkRndjdmZTBha0ktZTRtM25uSlVNbUZ3cENpbnlJdkRaME9jZk1OTHQ4UnU0UQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVZjdpNEJ1NUZ0V0ZLUEZNWElnUzVfbXo4M20yazZOUFVJazFaUkRndjdmZTBha0ktZTRtM25uSlVNbUZ3cENpbnlJdkRaME9jZk1OTHQ4UnU0UdIBX0FVX3lxTE5TVk44OVZhRGYtblIyb1hkdTR4bE9wci1GLVFEYXlmX3ZMWUlacTJSMWgzYlZvOGhpd1Y4YlJ4YUphcHB2cjJwRjRURmxZWFB2S1RoZ3BKQlFSdkpHSlc4?oc=5",
       "source": "경향신문",
       "date": "Sun, 06 Dec 2026 06:47:00 GMT"
+    },
+    {
+      "title": "중국의 26. 3/4분기 경제성장률(4.5%)에 대한 현지 평가",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQVViTXBXTTVRZzFFQVNNR3FralZiOE1KcUFoeFY3QnIzTXNUa3NRa3ZlbDlZTDlxeWYyVEMyWFZ0THNhN0FTMWk1aEhJcWJWODVkR0lvN1p1cjFsYTNkYlljZkxqTnpiekVtV3htcVdFRnFRbThOOE5sRkgyXzlXMA?oc=5",
+      "source": "KDI 경제교육정보센터",
+      "date": "Sat, 05 Dec 2026 22:51:08 GMT"
+    },
+    {
+      "title": "중국경제 중장기 성장 전망과 성장구조 변화에 대한 연구 | 기타 | 보고서 | 발간물",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQaW5vU3UyVGNtVU95NWk4bGx2d0ZZdDFpcWhyanI4RFA3Mjd1UHcwT1k0dG1wZjBUSy1oaUhhNDVGOEJEZnNLYlU5Ukt2cDBpSUQ3amcyTTNwTkUwY3RvQ2NVazIzdVp0VTJYcmVwS0MxeDR4V0hISVVpLXdYa0ZtejJQSktUbnhCQXZRUUJ5NWFRWEFqNDdWSnZoMnluS1JpUzI1aW1LNFR5aHJuZWhyajlRdVZ1NHpoQk44RTZDU3Zob2RFbC1wRzZyVDdMcmR6T1FUSmV0VlhaM25vU1J6RFZYbXc?oc=5",
+      "source": "대외경제정책연구원",
+      "date": "Fri, 04 Dec 2026 22:23:28 GMT"
+    },
+    {
+      "title": "AI 수출은 뛰는데 소비는 멈춰…중국 경제에 짙어지는 ‘K자형 양극화’",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBGUjlXLWZBOGpBbWxVangxZC1LeDg5bExSVFZuUlBqdWc5dF83bWQwVWVyMnRLcjZESEJwU0hVY1pKcjMwREVjUnJqWGtlSnY4dUNJUg?oc=5",
+      "source": ":: 위즈경제 ::",
+      "date": "Fri, 04 Dec 2026 08:00:00 GMT"
     }
   ]
 }
