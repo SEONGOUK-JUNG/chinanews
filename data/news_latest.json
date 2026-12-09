@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-12-09T10:10:06+09:00",
+  "run_at_kst": "2026-12-09T20:10:11+09:00",
   "schema_version": "1.0",
   "sources": [
     "mining.com",
@@ -7,6 +7,30 @@
   ],
   "count": 14,
   "items": [
+    {
+      "title": "Morgan Stanley Cuts Oil Price Forecast as 2027 Supply Glut Looms",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Morgan-Stanley-Cuts-Oil-Price-Forecast-as-2027-Supply-Glut-Looms.html",
+      "source": "OilPrice",
+      "date": "Wed, 09 Dec 2026 03:45:00 -0600"
+    },
+    {
+      "title": "Asian Diesel Premiums Triple as Buyers Scramble to Secure 2027 Supplies",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Asian-Diesel-Premiums-Triple-as-Buyers-Scramble-to-Secure-2027-Supplies.html",
+      "source": "OilPrice",
+      "date": "Wed, 09 Dec 2026 02:30:00 -0600"
+    },
+    {
+      "title": "Goldman Sachs Sees Gulf Oil Exports Recovering Despite Tanker Attacks",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Sees-Gulf-Oil-Exports-Recovering-Despite-Tanker-Attacks.html",
+      "source": "OilPrice",
+      "date": "Wed, 09 Dec 2026 01:00:00 -0600"
+    },
+    {
+      "title": "Brent Climbs Back Above $90 as Middle East Tensions Rise",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Climbs-Back-Above-90-as-Middle-East-Tensions-Rise.html",
+      "source": "OilPrice",
+      "date": "Wed, 09 Dec 2026 00:00:00 -0600"
+    },
     {
       "title": "LNG Exports Could Lift Canadian Gas Prices to U.S. Levels, Not Asia's",
       "link": "https://oilprice.com/Energy/Natural-Gas/LNG-Exports-Could-Lift-Canadian-Gas-Prices-to-US-Levels-Not-Asias.html",
@@ -44,22 +68,10 @@
       "date": "Tue, 08 Dec 2026 22:04:00 +0000"
     },
     {
-      "title": "5 Energy Stocks to Watch as a Record El Niño Warms the Winter",
-      "link": "https://oilprice.com/Energy/Energy-General/5-Energy-Stocks-to-Watch-as-a-Record-El-Nio-Warms-the-Winter.html",
-      "source": "OilPrice",
-      "date": "Tue, 08 Dec 2026 16:00:00 -0600"
-    },
-    {
       "title": "EU names Norway’s Fen rare earths project strategic",
       "link": "https://www.mining.com/eu-names-norways-fen-rare-earths-project-strategic/",
       "source": "mining.com",
       "date": "Tue, 08 Dec 2026 21:08:00 +0000"
-    },
-    {
-      "title": "Electrified Homes Could Cut Energy Bills by up to 76%, Study Finds",
-      "link": "https://oilprice.com/Energy/Energy-General/Electrified-Homes-Could-Cut-Energy-Bills-by-up-to-76-Study-Finds.html",
-      "source": "OilPrice",
-      "date": "Tue, 08 Dec 2026 15:00:00 -0600"
     },
     {
       "title": "Mongolia’s road to Swiss Better Gold",
@@ -68,22 +80,10 @@
       "date": "Tue, 08 Dec 2026 20:28:59 +0000"
     },
     {
-      "title": "Saudi Arabia’s Siemens Deal Is About More Than Just Electricity",
-      "link": "https://oilprice.com/Geopolitics/Middle-East/Saudi-Arabias-Siemens-Deal-Is-About-More-Than-Just-Electricity.html",
-      "source": "OilPrice",
-      "date": "Tue, 08 Dec 2026 14:00:00 -0600"
-    },
-    {
       "title": "EXIM ups potential financing for HyProMag’s Texas rare earth recycling plant to $144 million",
       "link": "https://www.mining.com/exim-ups-potential-financing-for-hypromags-texas-are-earth-magnet-recycling-plant-to-144-million/",
       "source": "mining.com",
       "date": "Tue, 08 Dec 2026 19:23:59 +0000"
-    },
-    {
-      "title": "Central Asia’s Trade and Energy Dreams Collide With Afghan Instability",
-      "link": "https://oilprice.com/Energy/Energy-General/Central-Asias-Trade-and-Energy-Dreams-Collide-With-Afghan-Instability.html",
-      "source": "OilPrice",
-      "date": "Tue, 08 Dec 2026 13:00:00 -0600"
     },
     {
       "title": "Glencore commits $282 million to Quebec’s Horne smelter",

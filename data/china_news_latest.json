@@ -1,15 +1,21 @@
 {
-  "run_at_kst": "2026-12-09T14:10:08+09:00",
+  "run_at_kst": "2026-12-09T20:10:11+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
     {
-      "title": "中 인민일보, 중앙경제공작회의 시즌 정책 연속성 강조,\"안정속 전진\"",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Ba3lqVG9WUEg0WVZoeFI2Q1R0dzVDRWJERWRpT2RhV1ZkcmJnanZUYlotbmQ1WjRGeGc4RS1VSlFvdmVlTmdQbDFZUWVZeVVEdG9jYWd2eEt6aU5j?oc=5",
-      "source": "뉴스핌",
-      "date": "Wed, 09 Dec 2026 02:39:00 GMT"
+      "title": "CIA, 美 AI기업에 경제기밀 공유…중국 기술패권 견제에 총력",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1sNHdvY0hHdmpLcFJoemIyWWFPV1ZzRFhkcGVKWTJtaWEyaE5RR2RWYWZzT1dnQU9WMEtYTmo5VEFpYXpteHV2TEt4R3pHeFhueGc3MmpMalIzQWprdjRybHRYOE8yQjNnaks3X3RFbw?oc=5",
+      "source": "전남일보|진일보",
+      "date": "Wed, 09 Dec 2026 08:21:35 GMT"
+    },
+    {
+      "title": "중국 소비자물가 0.6% 상승 그쳐...다시 고개드는 디플레",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xUUl3SHEyV3JKdmZFWTJXbmxJM1pYLWR2UHJubEJzbEN4NDBuaDRNQ0F6VkJyaGlFd2J2a0ZMa0xLeEppVXlLUVkzVnhpTzh6UGJOSm1vSVY5d9IBWEFVX3lxTFBuWlVyaEdZVVpLMVNRYm45YXNTR3Z6Y1k2d0xSNkg2MllNcy1TNHRpeTF4dHlPZ0dEMEtrb0VuQUc3aThKTkJ5Sks0ODVtWHhkTGFyQ1pkQzc?oc=5",
+      "source": "아주경제",
+      "date": "Wed, 09 Dec 2026 05:26:24 GMT"
     },
     {
       "title": "중국이 다시 쓰는 글로벌 원자재 지형도",
@@ -18,22 +24,10 @@
       "date": "Tue, 08 Dec 2026 17:31:40 GMT"
     },
     {
-      "title": "독일과 경제협력 강조 中, ‘하나의 중국’ 수용 촉구",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1BRC1wSHdKbHkzSGE5TlVEcXdjb0FfbU9HUF9NOFYzMDBjZmpJOVNwTWpCOGVVX2NwdXFocExTWnNzZWw0RmFvN1dzcmtVb2I2Y0xHYkxTSWxUazNJY2xJZHFrX1dtcWxMNEJrelVB?oc=5",
-      "source": "아시아투데이",
-      "date": "Tue, 08 Dec 2026 13:24:32 GMT"
-    },
-    {
       "title": "‘제조업 초강대국’ 중국, 인건비 뛰어도 질주 안멈춰",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XRXRUQ001cFhrVGhlY0RRNGdZV2pPUnBPTG15QkZidlpqNDJaU3dadlVLTUMxeTJrQ1p2SGxzMkxIOEl2T3RNNUVocXAtUUIxZ1QwQi1zdFh2S3RObk1hV3BtM25PRmlLUlFMeQ?oc=5",
       "source": "세상을 바꾸는 시민언론 민들레",
       "date": "Tue, 08 Dec 2026 10:55:00 GMT"
-    },
-    {
-      "title": "AIㆍ첨단제품 수출에 중국 무역흑자 눈덩이⋯연간 최대 기록 가시권",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9HeDA0cXdlRGtLdU55RklLaDRuTjg5WlNValI2UW1vcE9NbnZHanhQSTJ3YlpFZnN6Y1FaMFZtS005eWpSZlpvSzVKV0o5RmxLNmhaQQ?oc=5",
-      "source": "이투데이",
-      "date": "Tue, 08 Dec 2026 06:39:00 GMT"
     },
     {
       "title": "또 ‘내수’ 강조한 시진핑, 올해 중앙경제공작회의 핵심 주제는",
@@ -46,6 +40,12 @@
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPanJ1a1c0Vk1tenBMWWJ2UmtQR09CT1dKWUYySTR4VG5CdFNrSjlSY3ZDM3lnNS1lTm5IcFFNTklHU3BJMXdZUnJJd0F1TWdKY3R6Vi1NTjN3c202ZE9wTDM5M0tGb0hTV2NZTUJvdlhNVGdxLURXSGdiZXR0VllPaQ?oc=5",
       "source": "이데일리",
       "date": "Tue, 08 Dec 2026 03:54:33 GMT"
+    },
+    {
+      "title": "中, 독일과 경제협력 강조…대만 문제엔 \"하나의중국 철저 준수\"",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBYkhiLTU0bDhKRHMzaEEwMWx0TnlMeVlGZXNCYU5YUmNmWk1xTFMzUEltNHBtaUdpRWNMWGd0aFlVT0ZsNTQyOUQ3VVBONU1nOGwwMHFtc3I0c2_SAWBBVV95cUxNOGR5NGpKVXRZdXhRUDNNeVQzXzBSTnFnVWJUNnN6clVqdXo1cWp5QW5kRXl4a2lQTXJ6ejNxREhYbDhid0JkWFI5TEoyTHR6V0NQS3dGelVma3BwZWFrRjk?oc=5",
+      "source": "연합뉴스",
+      "date": "Tue, 08 Dec 2026 03:52:40 GMT"
     },
     {
       "title": "\"중국, 세계 제조업 30% 장악\"…중국發 글로벌 경제위기 경고도",
