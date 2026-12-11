@@ -1,10 +1,34 @@
 {
-  "run_at_kst": "2026-12-11T14:10:07+09:00",
+  "run_at_kst": "2026-12-11T20:10:13+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
+    {
+      "title": "중국, 5년 만에 ‘공동부유’ 꺼내…당대회 앞 내수 살리기에 무게",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ua3JnWVFRLTRFcEk5Q0RnZ0FtQ2pDZHJ2TnVfWFQzTjNnMGFBY3htTGVDME05U2NRZTBmYldkTzl5OUFtSTdOeG9scThhLTFnbmVxZW5NVW5kdnFSbGpTTXN2VlRzMXN5MzBYNQ?oc=5",
+      "source": "한겨레",
+      "date": "Fri, 11 Dec 2026 10:04:00 GMT"
+    },
+    {
+      "title": "중국 외교부 “시진핑, G20 참석차 美 마이애미 방문”",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5LZ216MkNSVC1yb2lVaVdFVnZ3b1k0Y294Smt5eGU3Wk03NHQtNGdRVXNNMzIzMzlGbFU5U3J4WjlfVDVvR1g1SVdWVkYwNWlpcmfSAVNBVV95cUxNUlhqbEtsTHpWS084X3VBVVlGNXlkNkt2eGIxSnZnZTJ2VUdYU2F0WHNDaExLMFlMVVRlWVROQjVKcUl2cHNsN0RPb2ZRMVRCTHZxcw?oc=5",
+      "source": "서울경제",
+      "date": "Fri, 11 Dec 2026 10:01:37 GMT"
+    },
+    {
+      "title": "중국발 디플레이션, 한국 수출 가격까지 흔든다",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92dVNoNWdBenF2YWw4YmVDcC1IeGx2ZWY5aXQwUnlDWkRUSzB4OFcwRWN6OVNBTzBmSUY5TjlsWVkyWmdGUHBDZmY1NDBZbVBXQTFMQg?oc=5",
+      "source": ":: 위즈경제 ::",
+      "date": "Fri, 11 Dec 2026 08:00:56 GMT"
+    },
+    {
+      "title": "고빈도 단어로 살펴보는 2026년 중국 경제의 활력",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpaFpONG5GYWZXR05MZ21UTXBvWnlDX1EtT044SmlkU2JRVEtoZjJTVU83LWFEQ08yZlpzb21TOHhXOWdYOURBV3V2RkhXTFpwaVIyVW44OFVORmV6T0didDJDTDdaTjNvS1E?oc=5",
+      "source": "인민망 한국어판",
+      "date": "Fri, 11 Dec 2026 06:54:04 GMT"
+    },
     {
       "title": "세계 6위서 1위까지 올라섰다…중국이 내놓은 새 청사진 [차이나 워치]",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oVV9HVE1LZ1pkeGdTa2hEQTNkVzJCWm9vTnFtMXZ2MGFMSE1wV2JlMHhJZkMzcE9pR09FWXVVelZvdDVoemRNVmpkZmNpN2hkSTRKS2RQQVVhQQ?oc=5",
@@ -12,7 +36,7 @@
       "date": "Fri, 11 Dec 2026 03:37:30 GMT"
     },
     {
-      "title": "[최헌규의 오늘 중국] '習 4기 집권'과 '경제대국 생활소국'의 고민",
+      "title": "[최헌규의 오늘 중국] '4기 집권'과 '경제대국 생활소국'의 고민",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5peFllWHpmU0x2NjZ2aEVubHhObWJnZEVsQXR0NmNiWTlnRlRCamlXRjVfU08tN19KU1V1RlBsZ0w5RE13OTFYMzBWZjk4RDVyU2g1TVhZUFMwT240?oc=5",
       "source": "뉴스핌",
       "date": "Fri, 11 Dec 2026 02:40:00 GMT"
@@ -22,18 +46,6 @@
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40TVZoTkM0TmcwMXhOUEVBQVpiS1R4bTh0NGEwT3pxUnVhekdhUTV1UG94NzFCUlNCbmcxV0Q2MnlweHVfT2NnMDFUOEJlMDNBU0pyMmxLd2luU3JPclI1OTI2QlNuNVZIYzd1WS1NYjNBa00?oc=5",
       "source": "마켓인",
       "date": "Fri, 11 Dec 2026 01:25:21 GMT"
-    },
-    {
-      "title": "세계 시장 휩쓸고도 웃지 못했다…중국이 꺼내든 '새 전략' [차이나 워치]",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zTWRYLWZVUXd3MWs4a05sZ2ZNbVkyYmhoU3NyYlJ6UzJwVHd2UXUxbXhDS3dIMHpCZnBhLWwxTEJxMVRZaFBFYnlPZlN5V0JZeWpYeXNPV0pBZw?oc=5",
-      "source": "한국경제",
-      "date": "Fri, 11 Dec 2026 00:30:46 GMT"
-    },
-    {
-      "title": "중국 경제는 세계에 방향감을 가져다준다",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5mdjJGWGtCMWVKYjNEUVVraUxLZ2pjb0g3Z0pFWHZXMzJ6Y1F2XzlsU0xycnp1bjNQeWlWdEZSQ3l2Tkp3R1NycHNpampjQUs0ZXd2TXFjQ1ZJVTNQV1pyalpheWNyZWViVUE?oc=5",
-      "source": "www.cn-insight.kr",
-      "date": "Thu, 10 Dec 2026 21:43:11 GMT"
     },
     {
       "title": "중국, 내년 경제정책 최우선 과제는 고용…“AI가 일자리에 미치는 영향 평가”",
@@ -46,12 +58,6 @@
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAxcFpLOGpXU3ZHTmdyNjd2c3BBRjR1REVreWd4MXZ2c3FTV05wVmU5SEhlYUdSQXYtdWZudHNYNWNvLXh6S2V1VHlOdXB1NUNNa0tzaw?oc=5",
       "source": "이투데이",
       "date": "Thu, 10 Dec 2026 21:00:00 GMT"
-    },
-    {
-      "title": "중국이 다시 쓰는 글로벌 원자재 지형도",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vSVcxbVNPR3dOOE92RXhjRHAwX01CeWhTTjVDSDIzY1ExRDlfRDc4MDlrQk9WYk9EM0l5T1laNGZtODNUaTcxSGc4b2Fsb1N3SWcxc2hCUzZNUQ?oc=5",
-      "source": "네이버페이 머니스토리",
-      "date": "Thu, 10 Dec 2026 16:14:19 GMT"
     },
     {
       "title": "[2027 중국전망] 고용 소득으로 내수 회생, 중앙경제공작회의 결과 분석",
@@ -70,12 +76,6 @@
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xUUl3SHEyV3JKdmZFWTJXbmxJM1pYLWR2UHJubEJzbEN4NDBuaDRNQ0F6VkJyaGlFd2J2a0ZMa0xLeEppVXlLUVkzVnhpTzh6UGJOSm1vSVY5d9IBWEFVX3lxTFBuWlVyaEdZVVpLMVNRYm45YXNTR3Z6Y1k2d0xSNkg2MllNcy1TNHRpeTF4dHlPZ0dEMEtrb0VuQUc3aThKTkJ5Sks0ODVtWHhkTGFyQ1pkQzc?oc=5",
       "source": "아주경제",
       "date": "Wed, 09 Dec 2026 05:26:24 GMT"
-    },
-    {
-      "title": "中, 독일과 경제협력 강조…대만 문제엔 \"하나의중국 철저 준수\"",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBYkhiLTU0bDhKRHMzaEEwMWx0TnlMeVlGZXNCYU5YUmNmWk1xTFMzUEltNHBtaUdpRWNMWGd0aFlVT0ZsNTQyOUQ3VVBONU1nOGwwMHFtc3I0c2_SAWBBVV95cUxNOGR5NGpKVXRZdXhRUDNNeVQzXzBSTnFnVWJUNnN6clVqdXo1cWp5QW5kRXl4a2lQTXJ6ejNxREhYbDhid0JkWFI5TEoyTHR6V0NQS3dGelVma3BwZWFrRjk?oc=5",
-      "source": "연합뉴스",
-      "date": "Tue, 08 Dec 2026 03:52:40 GMT"
     }
   ]
 }

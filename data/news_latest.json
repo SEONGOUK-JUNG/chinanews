@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-12-11T12:00:37+09:00",
+  "run_at_kst": "2026-12-11T20:10:13+09:00",
   "schema_version": "1.0",
   "sources": [
     "mining.com",
@@ -7,6 +7,30 @@
   ],
   "count": 14,
   "items": [
+    {
+      "title": "Goldman Sachs Sees Gulf Oil Exports Rising Despite Attacks",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Sees-Gulf-Oil-Exports-Rising-Despite-Attacks.html",
+      "source": "OilPrice",
+      "date": "Fri, 11 Dec 2026 04:30:00 -0600"
+    },
+    {
+      "title": "Data Center Boom Could Triple Texas Electricity Demand by 2032",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Data-Center-Boom-Could-Triple-Texas-Electricity-Demand-by-2032.html",
+      "source": "OilPrice",
+      "date": "Fri, 11 Dec 2026 03:15:00 -0600"
+    },
+    {
+      "title": "Russia’s Largest LNG Producer Turns to China Ahead of EU Import Ban",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Largest-LNG-Producer-Turns-to-China-Ahead-of-EU-Import-Ban.html",
+      "source": "OilPrice",
+      "date": "Fri, 11 Dec 2026 02:00:00 -0600"
+    },
+    {
+      "title": "Oil Prices Slide as Markets Bet on a Middle East Supply Recovery",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slide-as-Markets-Bet-on-a-Middle-East-Supply-Recovery.html",
+      "source": "OilPrice",
+      "date": "Fri, 11 Dec 2026 00:15:00 -0600"
+    },
     {
       "title": "Standard Chartered: Strategic Stockpiling Putting a Floor Under Oil in 2027",
       "link": "https://oilprice.com/Energy/Crude-Oil/Standard-Chartered-Strategic-Stockpiling-Putting-a-Floor-Under-Oil-in-2027.html",
@@ -38,40 +62,16 @@
       "date": "Thu, 10 Dec 2026 16:00:00 -0600"
     },
     {
-      "title": "Higher Costs Could Derail The Next U.S. LNG Expansion Wave",
-      "link": "https://oilprice.com/Energy/Crude-Oil/Higher-Costs-Could-Derail-The-Next-US-LNG-Expansion-Wave.html",
-      "source": "OilPrice",
-      "date": "Thu, 10 Dec 2026 15:00:00 -0600"
-    },
-    {
       "title": "Deep Sea Minerals clears key US regulatory hurdle for seabed exploration",
       "link": "https://www.mining.com/deep-sea-minerals-clears-key-us-regulatory-hurdle-for-seabed-exploration/",
       "source": "mining.com",
       "date": "Thu, 10 Dec 2026 19:40:58 +0000"
     },
     {
-      "title": "JPMorgan Sees Bigger AI Opportunity in Power Than Data Centers",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/JPMorgan-Sees-Bigger-AI-Opportunity-in-Power-Than-Data-Centers.html",
-      "source": "OilPrice",
-      "date": "Thu, 10 Dec 2026 13:30:00 -0600"
-    },
-    {
-      "title": "Azerbaijan Looks Beyond Oil in Its Bid to Become a Eurasian Middle Power",
-      "link": "https://oilprice.com/Geopolitics/Asia/Azerbaijan-Looks-Beyond-Oil-in-Its-Bid-to-Become-a-Eurasian-Middle-Power.html",
-      "source": "OilPrice",
-      "date": "Thu, 10 Dec 2026 13:00:00 -0600"
-    },
-    {
       "title": "HUB Cyber Security eyes $350M deal with Brazilian Transition Metals",
       "link": "https://www.mining.com/hub-cyber-security-eyes-350m-deal-with-brazilian-transition-metals/",
       "source": "mining.com",
       "date": "Thu, 10 Dec 2026 18:48:59 +0000"
-    },
-    {
-      "title": "U.S. Claims Iran Has Lost $35 Billion in Oil Revenue",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/US-Claims-Iran-Has-Lost-35-Billion-in-Oil-Revenue.html",
-      "source": "OilPrice",
-      "date": "Thu, 10 Dec 2026 12:30:00 -0600"
     },
     {
       "title": "A closer look at Troilus and Hitachi’s $316 million deal",
