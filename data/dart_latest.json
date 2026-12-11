@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-12-11T13:01:08.067326+09:00",
+  "run_at_kst": "2026-12-11T15:46:04.387232+09:00",
   "source": "DART OpenAPI",
   "source_url": "https://opendart.fss.or.kr/",
   "period": "20261127~20261211",
@@ -7,6 +7,16 @@
   "success_companies": 20,
   "total_disclosures": 64,
   "disclosures": [
+    {
+      "stock_code": "035420",
+      "corp_name": "NAVER",
+      "report_nm": "특수관계인과의내부거래",
+      "flr_nm": "NAVER",
+      "rcept_dt": "2026-12-11",
+      "rcept_no": "20261211000388",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000388",
+      "rm": "공"
+    },
     {
       "stock_code": "005490",
       "corp_name": "POSCO홀딩스",
@@ -21,6 +31,36 @@
       "stock_code": "000270",
       "corp_name": "케이티",
       "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "flr_nm": "박정석",
+      "rcept_dt": "2026-12-11",
+      "rcept_no": "20261211000364",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000364",
+      "rm": ""
+    },
+    {
+      "stock_code": "000270",
+      "corp_name": "케이티",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "flr_nm": "강호성",
+      "rcept_dt": "2026-12-11",
+      "rcept_no": "20261211000350",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000350",
+      "rm": ""
+    },
+    {
+      "stock_code": "000270",
+      "corp_name": "케이티",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "flr_nm": "김창식",
+      "rcept_dt": "2026-12-11",
+      "rcept_no": "20261211000341",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000341",
+      "rm": ""
+    },
+    {
+      "stock_code": "000270",
+      "corp_name": "케이티",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
       "flr_nm": "서상규",
       "rcept_dt": "2026-12-11",
       "rcept_no": "20261211000092",
@@ -38,33 +78,33 @@
       "rm": ""
     },
     {
-      "stock_code": "000270",
+      "stock_code": "066570",
       "corp_name": "케이티",
       "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "공유식",
+      "flr_nm": "박정석",
       "rcept_dt": "2026-12-11",
-      "rcept_no": "20261211000076",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000076",
+      "rcept_no": "20261211000364",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000364",
       "rm": ""
     },
     {
-      "stock_code": "000270",
+      "stock_code": "066570",
       "corp_name": "케이티",
       "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "오진성",
+      "flr_nm": "강호성",
       "rcept_dt": "2026-12-11",
-      "rcept_no": "20261211000072",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000072",
+      "rcept_no": "20261211000350",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000350",
       "rm": ""
     },
     {
-      "stock_code": "000270",
+      "stock_code": "066570",
       "corp_name": "케이티",
       "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "정제민",
+      "flr_nm": "김창식",
       "rcept_dt": "2026-12-11",
-      "rcept_no": "20261211000063",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000063",
+      "rcept_no": "20261211000341",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000341",
       "rm": ""
     },
     {
@@ -85,36 +125,6 @@
       "rcept_dt": "2026-12-11",
       "rcept_no": "20261211000089",
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000089",
-      "rm": ""
-    },
-    {
-      "stock_code": "066570",
-      "corp_name": "케이티",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "공유식",
-      "rcept_dt": "2026-12-11",
-      "rcept_no": "20261211000076",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000076",
-      "rm": ""
-    },
-    {
-      "stock_code": "066570",
-      "corp_name": "케이티",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "오진성",
-      "rcept_dt": "2026-12-11",
-      "rcept_no": "20261211000072",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000072",
-      "rm": ""
-    },
-    {
-      "stock_code": "066570",
-      "corp_name": "케이티",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "정제민",
-      "rcept_dt": "2026-12-11",
-      "rcept_no": "20261211000063",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000063",
       "rm": ""
     },
     {
@@ -496,16 +506,6 @@
       "rcept_no": "20261130001793",
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001793",
       "rm": ""
-    },
-    {
-      "stock_code": "373220",
-      "corp_name": "LG에너지솔루션",
-      "report_nm": "최대주주등소유주식변동신고서              ",
-      "flr_nm": "LG에너지솔루션",
-      "rcept_dt": "2026-12-01",
-      "rcept_no": "20261201800608",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800608",
-      "rm": "유"
     }
   ]
 }

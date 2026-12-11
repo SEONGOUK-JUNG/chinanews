@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-12-11T13:01:06.856268+09:00",
+  "updated_at_kst": "2026-12-11T15:46:03.169283+09:00",
   "source": {
     "watchlist": "data/stocks_latest.json",
     "charts": "data/charts/*.json"
@@ -10,23 +10,31 @@
     "breadth_universe": "a_stock + hk_stock + us_adr"
   },
   "china_market": {
-    "status": "LUNCH",
-    "label": "점심 휴장",
-    "color": "muted"
+    "status": "OPEN",
+    "label": "개장 (오후장)",
+    "color": "up"
   },
   "breadth": {
-    "up": 19,
-    "down": 30,
-    "flat": 1,
+    "up": 21,
+    "down": 27,
+    "flat": 2,
     "total": 50,
-    "label": "19 / 30"
+    "label": "21 / 27"
   },
   "high_low_52w": {
     "checked": 50,
     "no_chart": 0,
     "new_high_count": 0,
-    "new_low_count": 0,
+    "new_low_count": 1,
     "new_highs": [],
-    "new_lows": []
+    "new_lows": [
+      {
+        "id": "601012",
+        "name": "LONGi Green Energy",
+        "close": 10.53,
+        "yr_low": 10.43,
+        "gap_pct": 0.96
+      }
+    ]
   }
 }
