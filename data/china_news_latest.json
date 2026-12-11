@@ -1,21 +1,27 @@
 {
-  "run_at_kst": "2026-12-11T20:10:13+09:00",
+  "run_at_kst": "2026-12-12T07:20:06+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
     {
+      "title": "중국 WTO 가입 25주년...빗장 풀었던 미국, 되려 장벽",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBoaGhqbzYyZHRRX05malFrS20wdnB0NlUwbkpaWXFFdjZqaktScDRwbFhVdnZJR00zNXB6M2JQTlhvaE9jdFJRcVZ4N2NIRERaaThabTFDdkFyQW5JMlE?oc=5",
+      "source": "YTN",
+      "date": "Fri, 11 Dec 2026 18:57:00 GMT"
+    },
+    {
+      "title": "8가지 차원으로 읽어보는 내년 중국 경제 청사진",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9HWTIzbG1nRDVLZlJYRS05WjBpTUtRZVViSkdNd0JCVVNvV3VnbEpUZE5jWXJBVFhKdld4eWhHSzZySFJ5MWdHZUVRd3ltZllrLTZBaWdFWWFEbFVNT1ZjUWFGRGxBRy1Ta0E?oc=5",
+      "source": "www.cn-insight.kr",
+      "date": "Fri, 11 Dec 2026 12:46:50 GMT"
+    },
+    {
       "title": "중국, 5년 만에 ‘공동부유’ 꺼내…당대회 앞 내수 살리기에 무게",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ua3JnWVFRLTRFcEk5Q0RnZ0FtQ2pDZHJ2TnVfWFQzTjNnMGFBY3htTGVDME05U2NRZTBmYldkTzl5OUFtSTdOeG9scThhLTFnbmVxZW5NVW5kdnFSbGpTTXN2VlRzMXN5MzBYNQ?oc=5",
       "source": "한겨레",
       "date": "Fri, 11 Dec 2026 10:04:00 GMT"
-    },
-    {
-      "title": "중국 외교부 “시진핑, G20 참석차 美 마이애미 방문”",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5LZ216MkNSVC1yb2lVaVdFVnZ3b1k0Y294Smt5eGU3Wk03NHQtNGdRVXNNMzIzMzlGbFU5U3J4WjlfVDVvR1g1SVdWVkYwNWlpcmfSAVNBVV95cUxNUlhqbEtsTHpWS084X3VBVVlGNXlkNkt2eGIxSnZnZTJ2VUdYU2F0WHNDaExLMFlMVVRlWVROQjVKcUl2cHNsN0RPb2ZRMVRCTHZxcw?oc=5",
-      "source": "서울경제",
-      "date": "Fri, 11 Dec 2026 10:01:37 GMT"
     },
     {
       "title": "중국발 디플레이션, 한국 수출 가격까지 흔든다",
@@ -66,16 +72,10 @@
       "date": "Thu, 10 Dec 2026 14:20:00 GMT"
     },
     {
-      "title": "중국 장쑤성 경제사절단, 대구·경북 찾아 투자·협력 모색",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xWUVBQXFPNHM3ZDJsYU8tRnBJa1ZHbmhKNmF1QXR0ZVNZZ2J0R2RydTFrRFo0eE5oNlpHMGZCTkg0WjZXZ3NBSFliUzhlLXJmMUN4ZjQ1NXZPbU0xb0dWU9IBeEFVX3lxTE9CVlV1ZG5QWjZLQjJwTmU4NF9xMkxLYnlsamFrRDk3aFBXeUh4dUNiWV9fX0xUTGliMXI2aDA3NmY5dXV0bUpSZmVpdnRLbkVHX0k1R1ZfQWZTYVBsRmZxaGJhTjhRYTZoSXJhdFhINjQ4b2NoYVRrNQ?oc=5",
-      "source": "뉴시스",
-      "date": "Thu, 10 Dec 2026 07:50:03 GMT"
-    },
-    {
-      "title": "중국 소비자물가 0.6% 상승 그쳐...다시 고개드는 디플레",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xUUl3SHEyV3JKdmZFWTJXbmxJM1pYLWR2UHJubEJzbEN4NDBuaDRNQ0F6VkJyaGlFd2J2a0ZMa0xLeEppVXlLUVkzVnhpTzh6UGJOSm1vSVY5d9IBWEFVX3lxTFBuWlVyaEdZVVpLMVNRYm45YXNTR3Z6Y1k2d0xSNkg2MllNcy1TNHRpeTF4dHlPZ0dEMEtrb0VuQUc3aThKTkJ5Sks0ODVtWHhkTGFyQ1pkQzc?oc=5",
-      "source": "아주경제",
-      "date": "Wed, 09 Dec 2026 05:26:24 GMT"
+      "title": "[북한 경제 성공담] ① 중국, 러시아에 의존했나",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBYMnNURVROLS1ZZG9Iek8xd1JaNDBGZG9uaXRwNkU0Yk5naW93MjBrOWFFZkpLZXU1dWp5ZkIzdHJ5X01TbW55NlVhYXFvZTYy?oc=5",
+      "source": "자주시보",
+      "date": "Wed, 09 Dec 2026 00:00:00 GMT"
     }
   ]
 }
