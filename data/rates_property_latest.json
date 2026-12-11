@@ -1,6 +1,6 @@
 {
-  "updated_at_kst": "2026-12-10T07:20:04+09:00",
-  "as_of": "2026-12-10",
+  "updated_at_kst": "2026-12-11T11:52:16+09:00",
+  "as_of": "2026-12-11",
   "source": "Trading Economics",
   "source_url": "https://tradingeconomics.com/china/indicators",
   "note": "Daily source check; each card shows its observation period. Latest published actuals only.",
@@ -20,11 +20,11 @@
     {
       "label": "10년 국채금리",
       "label_en": "10Y Govt Bond",
-      "value": 1.55,
+      "value": 1.53,
       "previous": null,
-      "display": "1.55%",
-      "ref": "2026-12-09",
-      "ref_en": "2026-12-09",
+      "display": "1.53%",
+      "ref": "2026-12-11",
+      "ref_en": "2026-12-11",
       "hint": "발표치 · 기준기간 확인",
       "hint_en": "published actual · reference period shown",
       "source_url": "https://tradingeconomics.com/china/government-bond-yield"
@@ -33,7 +33,7 @@
       "label": "SHIBOR 3개월",
       "label_en": "SHIBOR 3M",
       "value": 1.38,
-      "previous": 1.39,
+      "previous": 1.38,
       "display": "1.38%",
       "ref": "2026-12",
       "ref_en": "2026-12",
