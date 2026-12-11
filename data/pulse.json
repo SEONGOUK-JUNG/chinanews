@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-12-11T23:31:01.130094+09:00",
+  "updated_at_kst": "2026-12-12T07:00:56.898150+09:00",
   "source": {
     "watchlist": "data/stocks_latest.json",
     "charts": "data/charts/*.json"
@@ -10,8 +10,8 @@
     "breadth_universe": "a_stock + hk_stock + us_adr"
   },
   "china_market": {
-    "status": "CLOSED",
-    "label": "장 마감",
+    "status": "WEEKEND",
+    "label": "휴장 (주말)",
     "color": "muted"
   },
   "breadth": {
