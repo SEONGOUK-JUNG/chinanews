@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-12-12T20:10:09+09:00",
+  "run_at_kst": "2026-12-13T07:20:05+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
@@ -18,12 +18,6 @@
       "date": "Sat, 12 Dec 2026 01:36:48 GMT"
     },
     {
-      "title": "[이슈&한반도] 김정은은 중국·경제단은 러시아…“실리 극대화” 외",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaOWViTjdIdFN0YW9oNUs5WFdFclhzSkZTRXEtOHhrVEcxZ05td0RoWVlHSHp0Z1ZmZW1kbmhzTFFhY0wxbkMzTF9fbmtsM0Z5V0NwNzdoZEZKNEk?oc=5",
-      "source": "KBS 뉴스",
-      "date": "Fri, 11 Dec 2026 22:51:00 GMT"
-    },
-    {
       "title": "중국 WTO 가입 25주년...빗장 풀었던 미국, 되려 장벽",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBoaGhqbzYyZHRRX05malFrS20wdnB0NlUwbkpaWXFFdjZqaktScDRwbFhVdnZJR00zNXB6M2JQTlhvaE9jdFJRcVZ4N2NIRERaaThabTFDdkFyQW5JMlE?oc=5",
       "source": "YTN",
@@ -34,6 +28,18 @@
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ua3JnWVFRLTRFcEk5Q0RnZ0FtQ2pDZHJ2TnVfWFQzTjNnMGFBY3htTGVDME05U2NRZTBmYldkTzl5OUFtSTdOeG9scThhLTFnbmVxZW5NVW5kdnFSbGpTTXN2VlRzMXN5MzBYNQ?oc=5",
       "source": "한겨레",
       "date": "Fri, 11 Dec 2026 10:04:00 GMT"
+    },
+    {
+      "title": "‘세계화’ 본격화한 중국 WTO 가입 25주년…미·중 뒤바뀐 입장, 세계는 논쟁 중",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LdDdDVVZ6bklOeEVCd0ZrWXlwelVNcUFaaWlYdHJSZ25UTnZaMEIwczhBQklQRXdyYWZxc3dCNWxSYTd6VDVwU1hxelRVd2RXR1ZmdDNRVlZHdw?oc=5",
+      "source": "경향신문",
+      "date": "Fri, 11 Dec 2026 09:00:00 GMT"
+    },
+    {
+      "title": "중국발 디플레이션, 한국 수출 가격까지 흔든다",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92dVNoNWdBenF2YWw4YmVDcC1IeGx2ZWY5aXQwUnlDWkRUSzB4OFcwRWN6OVNBTzBmSUY5TjlsWVkyWmdGUHBDZmY1NDBZbVBXQTFMQg?oc=5",
+      "source": ":: 위즈경제 ::",
+      "date": "Fri, 11 Dec 2026 08:00:56 GMT"
     },
     {
       "title": "고빈도 단어로 살펴보는 2026년 중국 경제의 활력",
@@ -60,7 +66,7 @@
       "date": "Fri, 11 Dec 2026 01:25:21 GMT"
     },
     {
-      "title": "중국, 내년 경제정책 최우선 과제는 고용…“AI가 일자리에 미치는 영향 평가”",
+      "title": "중국, 내년 경제정책 최우선 과제는 고용···AI가 일자리에 미치는 영향 평가",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14eDRMUC1Od2U0R2pONGNlZmwyNk5CaWQ5dXlJbjdJaUdLejgxOGNrakQ1MjIxZFNqcEVrdXRuVlZ1S0hDdzRKb280OHFLR2phLVRlVHp4b3Jzdw?oc=5",
       "source": "경향신문",
       "date": "Thu, 10 Dec 2026 21:43:00 GMT"
@@ -70,12 +76,6 @@
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1azRKQ0NSeE1qZEl2aUtPZjd1VTgyY3c3bzgyakt4Q1VFT2FsVkd5VGlBV0RkQ3JMQm9lOHlTQjY3WHdDWk5MOHRzb3IxSk4wSWpYVXVTaEY2NVM2?oc=5",
       "source": "뉴스핌",
       "date": "Thu, 10 Dec 2026 14:20:00 GMT"
-    },
-    {
-      "title": "[북한 경제 성공담] ① 중국, 러시아에 의존했나",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBYMnNURVROLS1ZZG9Iek8xd1JaNDBGZG9uaXRwNkU0Yk5naW93MjBrOWFFZkpLZXU1dWp5ZkIzdHJ5X01TbW55NlVhYXFvZTYy?oc=5",
-      "source": "자주시보",
-      "date": "Wed, 09 Dec 2026 00:00:00 GMT"
     }
   ]
 }
