@@ -1,21 +1,21 @@
 {
-  "run_at_kst": "2026-12-12T07:20:06+09:00",
+  "run_at_kst": "2026-12-12T10:10:07+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
     {
+      "title": "[이슈&한반도] 김정은은 중국·경제단은 러시아…“실리 극대화” 외",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40VEtvbnh5bkxSYXMzV3VtZVF2M041eFgwN1gxNkZjXzFWdXNmNEJsZjM1dC1MLWM5V2JoSFQwdExNcFU3dXNSZVl2SW01OXh4UW0zSlhFUHZsRGdFU0Q1ZTZPTVJQZw?oc=5",
+      "source": "KBS 뉴스",
+      "date": "Fri, 11 Dec 2026 22:51:00 GMT"
+    },
+    {
       "title": "중국 WTO 가입 25주년...빗장 풀었던 미국, 되려 장벽",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBoaGhqbzYyZHRRX05malFrS20wdnB0NlUwbkpaWXFFdjZqaktScDRwbFhVdnZJR00zNXB6M2JQTlhvaE9jdFJRcVZ4N2NIRERaaThabTFDdkFyQW5JMlE?oc=5",
       "source": "YTN",
       "date": "Fri, 11 Dec 2026 18:57:00 GMT"
-    },
-    {
-      "title": "8가지 차원으로 읽어보는 내년 중국 경제 청사진",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9HWTIzbG1nRDVLZlJYRS05WjBpTUtRZVViSkdNd0JCVVNvV3VnbEpUZE5jWXJBVFhKdld4eWhHSzZySFJ5MWdHZUVRd3ltZllrLTZBaWdFWWFEbFVNT1ZjUWFGRGxBRy1Ta0E?oc=5",
-      "source": "www.cn-insight.kr",
-      "date": "Fri, 11 Dec 2026 12:46:50 GMT"
     },
     {
       "title": "중국, 5년 만에 ‘공동부유’ 꺼내…당대회 앞 내수 살리기에 무게",

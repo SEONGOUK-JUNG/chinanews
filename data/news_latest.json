@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-12-12T07:20:06+09:00",
+  "run_at_kst": "2026-12-12T10:10:07+09:00",
   "schema_version": "1.0",
   "sources": [
     "mining.com",
@@ -8,10 +8,22 @@
   "count": 14,
   "items": [
     {
+      "title": "The Harsh Economics Behind Venezuela’s Oil Comeback",
+      "link": "https://oilprice.com/Energy/Energy-General/The-Harsh-Economics-Behind-Venezuelas-Oil-Comeback.html",
+      "source": "OilPrice",
+      "date": "Fri, 11 Dec 2026 17:00:00 -0600"
+    },
+    {
       "title": "Will America's New Permitting Law Actually Lower Your Power Bill?",
       "link": "https://oilprice.com/Energy/Energy-General/Will-Americas-New-Permitting-Law-Actually-Lower-Your-Power-Bill.html",
       "source": "OilPrice",
       "date": "Fri, 11 Dec 2026 16:00:00 -0600"
+    },
+    {
+      "title": "Almonty kicks off expansion to nearly double Sangdong tungsten mine capacity",
+      "link": "https://www.mining.com/almonty-kicks-off-expansion-to-nearly-double-sangdong-tungsten-mine-capacity/",
+      "source": "mining.com",
+      "date": "Fri, 11 Dec 2026 19:59:17 +0000"
     },
     {
       "title": "Iamgold nearly doubles Côté gold reserves",
@@ -68,12 +80,6 @@
       "date": "Fri, 11 Dec 2026 10:30:00 -0600"
     },
     {
-      "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
-      "link": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
-      "source": "OilPrice",
-      "date": "Fri, 11 Dec 2026 10:00:11 -0600"
-    },
-    {
       "title": "Glencore sells New Caledonia nickel stake for just $1",
       "link": "https://www.mining.com/glencore-sells-new-caledonia-nickel-stake-for-just-1/",
       "source": "mining.com",
@@ -84,12 +90,6 @@
       "link": "https://www.mining.com/great-bear-team-takes-french-gold-play-public-in-c100m-ipo/",
       "source": "mining.com",
       "date": "Fri, 11 Dec 2026 11:06:00 +0000"
-    },
-    {
-      "title": "Argentina’s mining fee hike puts pressure on juniors",
-      "link": "https://www.mining.com/argentinas-mining-fee-hike-puts-pressure-on-juniors/",
-      "source": "mining.com",
-      "date": "Fri, 11 Dec 2026 10:58:00 +0000"
     }
   ]
 }
