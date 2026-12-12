@@ -1,13 +1,25 @@
 {
-  "run_at_kst": "2026-12-12T10:10:07+09:00",
+  "run_at_kst": "2026-12-12T20:10:09+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
     {
+      "title": "중국 장쑤성 경제사절단 대구·경산 방문, 지역기업 중국 진출 모색",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA2UXFFdUtzYTZIblkyc1B0UWViYjBzOUl5VjFFZjg0UkpGUmlrbVpONkU1RXpxZ0RaUG9VZGVLdW5wOXpJeTNmdk1BXzFCUUh1eU1PWFI3bFE?oc=5",
+      "source": "경북신문",
+      "date": "Sat, 12 Dec 2026 07:48:47 GMT"
+    },
+    {
+      "title": "중국이 다시 쓰는 글로벌 원자재 지형도",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vSVcxbVNPR3dOOE92RXhjRHAwX01CeWhTTjVDSDIzY1ExRDlfRDc4MDlrQk9WYk9EM0l5T1laNGZtODNUaTcxSGc4b2Fsb1N3SWcxc2hCUzZNUQ?oc=5",
+      "source": "네이버페이 머니스토리",
+      "date": "Sat, 12 Dec 2026 01:36:48 GMT"
+    },
+    {
       "title": "[이슈&한반도] 김정은은 중국·경제단은 러시아…“실리 극대화” 외",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40VEtvbnh5bkxSYXMzV3VtZVF2M041eFgwN1gxNkZjXzFWdXNmNEJsZjM1dC1MLWM5V2JoSFQwdExNcFU3dXNSZVl2SW01OXh4UW0zSlhFUHZsRGdFU0Q1ZTZPTVJQZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaOWViTjdIdFN0YW9oNUs5WFdFclhzSkZTRXEtOHhrVEcxZ05td0RoWVlHSHp0Z1ZmZW1kbmhzTFFhY0wxbkMzTF9fbmtsM0Z5V0NwNzdoZEZKNEk?oc=5",
       "source": "KBS 뉴스",
       "date": "Fri, 11 Dec 2026 22:51:00 GMT"
     },
@@ -22,12 +34,6 @@
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ua3JnWVFRLTRFcEk5Q0RnZ0FtQ2pDZHJ2TnVfWFQzTjNnMGFBY3htTGVDME05U2NRZTBmYldkTzl5OUFtSTdOeG9scThhLTFnbmVxZW5NVW5kdnFSbGpTTXN2VlRzMXN5MzBYNQ?oc=5",
       "source": "한겨레",
       "date": "Fri, 11 Dec 2026 10:04:00 GMT"
-    },
-    {
-      "title": "중국발 디플레이션, 한국 수출 가격까지 흔든다",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92dVNoNWdBenF2YWw4YmVDcC1IeGx2ZWY5aXQwUnlDWkRUSzB4OFcwRWN6OVNBTzBmSUY5TjlsWVkyWmdGUHBDZmY1NDBZbVBXQTFMQg?oc=5",
-      "source": ":: 위즈경제 ::",
-      "date": "Fri, 11 Dec 2026 08:00:56 GMT"
     },
     {
       "title": "고빈도 단어로 살펴보는 2026년 중국 경제의 활력",
@@ -58,12 +64,6 @@
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14eDRMUC1Od2U0R2pONGNlZmwyNk5CaWQ5dXlJbjdJaUdLejgxOGNrakQ1MjIxZFNqcEVrdXRuVlZ1S0hDdzRKb280OHFLR2phLVRlVHp4b3Jzdw?oc=5",
       "source": "경향신문",
       "date": "Thu, 10 Dec 2026 21:43:00 GMT"
-    },
-    {
-      "title": "[논현광장-김영윤의 통일경제] 중국은 왜 다시 北을 끌어안았나",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAxcFpLOGpXU3ZHTmdyNjd2c3BBRjR1REVreWd4MXZ2c3FTV05wVmU5SEhlYUdSQXYtdWZudHNYNWNvLXh6S2V1VHlOdXB1NUNNa0tzaw?oc=5",
-      "source": "이투데이",
-      "date": "Thu, 10 Dec 2026 21:00:00 GMT"
     },
     {
       "title": "[2027 중국전망] 고용 소득으로 내수 회생, 중앙경제공작회의 결과 분석",
