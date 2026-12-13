@@ -1,15 +1,39 @@
 {
-  "run_at_kst": "2026-12-13T14:10:08+09:00",
+  "run_at_kst": "2026-12-14T07:20:06+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
     {
-      "title": "中 내년 일자리·소득 방점…고용 위협하는 AI 굴기의 역설",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9yWFg5cVBibHRITXZObGp6TmdoVnZxVG9sQ29xbkRTUG9DV0p2Y3QxNFFHVTEwRkhkT3dGQ256R2NqM2NYQk1VRUFMTG5CbkVncVdZQ3NUOFpYbE5DMXhIekJvY1FyV2pWbWtSaFpFSzM4Q3c?oc=5",
-      "source": "마켓인",
-      "date": "Sun, 13 Dec 2026 02:15:00 GMT"
+      "title": "[AI MY 뉴스] 14일 중국증시 '미중 정상 회동·中 경제지표 촉각…AI 반도체주 시험대'",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9nbzF5LUJhN0tFTUNPQ0R2R1hVMUhZcGN5azFKZzdtY0tBZXRjRGo2SGlhY3pWb2tWR0UxS3JJM1NmenhsVENnSnNxSVVpc3JNRmZvYk1BMF82Y1dG?oc=5",
+      "source": "뉴스핌",
+      "date": "Sun, 13 Dec 2026 22:09:00 GMT"
+    },
+    {
+      "title": "[한-중 경제] 신발도 반도체도 다 만드는 중국…'거위 떼' 사다리 끊긴 韓, 오를 칸이 없다",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQZHBMWkJST2xxdUU2blBsbmZoV29OcW45V05Nb3g5THV4NkpYNmdybEJVSFlraHZDLUFoYm5uYmJXRlh0WEdSZ3hFampvVXpKSnBJNVZybEJiZ2JvVVNybTZybzRPRVY5akd3eGhrcGQ?oc=5",
+      "source": "위키리크스한국",
+      "date": "Sun, 13 Dec 2026 21:00:00 GMT"
+    },
+    {
+      "title": "[국제 경제 흐름 읽기] 中, 美 '중국차 2042년까지 차단' 법안 반발…GM 등 불러 경고",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nTWtEUHJfSVNBQ21kc2tyWE9LeHZ3dk53UGFqQlZYVjktVkt0dFlGUkw0cUdBTXNrMGFuUlg1bWtOWFV5WGFDUXV2VnozSUtGdTVBTDBDQS1jNGMxMnhj?oc=5",
+      "source": "포커스온경제",
+      "date": "Sun, 13 Dec 2026 20:03:36 GMT"
+    },
+    {
+      "title": "[2027 지경학] '차이나쇼크 2.0'에 맞서는 서방의 '경제안보 NATO'",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zTmdqX1ZUOEZhc1pYSDRVbHhXY1ZRbFpEREpJb0xodEE1M1NjRHdoWWU4dkgwb3k3MnFsNzhYanpvNTFXYTc5TVdfemd4Wmp4blVDTzFYeEczVGtD?oc=5",
+      "source": "뉴스핌",
+      "date": "Sun, 13 Dec 2026 02:10:00 GMT"
+    },
+    {
+      "title": "중국, 미국 자동차업체들에 경고…“미중 경제관계 훼손 말라”",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VdUlpejJEUHk0SURtT1RZbE01S2xFMnIzdXpvLXVuVVpMOHdvSl9qS1dpOEFTTzcxVU5fczNMY2VsRzNLVmd0N1FzRlowbXE0S1lEODdWOGF2U2s?oc=5",
+      "source": "KBS 뉴스",
+      "date": "Sun, 13 Dec 2026 01:17:00 GMT"
     },
     {
       "title": "中, G20 앞두고 美자동차업체 면담…\"미중 경제관계 훼손 말라\"",
@@ -24,22 +48,10 @@
       "date": "Sat, 12 Dec 2026 11:04:00 GMT"
     },
     {
-      "title": "중국이 다시 쓰는 글로벌 원자재 지형도",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vSVcxbVNPR3dOOE92RXhjRHAwX01CeWhTTjVDSDIzY1ExRDlfRDc4MDlrQk9WYk9EM0l5T1laNGZtODNUaTcxSGc4b2Fsb1N3SWcxc2hCUzZNUQ?oc=5",
-      "source": "네이버페이 머니스토리",
-      "date": "Sat, 12 Dec 2026 01:36:48 GMT"
-    },
-    {
       "title": "중국, 5년 만에 ‘공동부유’ 꺼내…당대회 앞 내수 살리기에 무게",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ua3JnWVFRLTRFcEk5Q0RnZ0FtQ2pDZHJ2TnVfWFQzTjNnMGFBY3htTGVDME05U2NRZTBmYldkTzl5OUFtSTdOeG9scThhLTFnbmVxZW5NVW5kdnFSbGpTTXN2VlRzMXN5MzBYNQ?oc=5",
       "source": "한겨레",
       "date": "Fri, 11 Dec 2026 10:04:00 GMT"
-    },
-    {
-      "title": "‘세계화’ 본격화한 중국 WTO 가입 25주년…미·중 뒤바뀐 입장, 세계는 논쟁 중",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LdDdDVVZ6bklOeEVCd0ZrWXlwelVNcUFaaWlYdHJSZ25UTnZaMEIwczhBQklQRXdyYWZxc3dCNWxSYTd6VDVwU1hxelRVd2RXR1ZmdDNRVlZHdw?oc=5",
-      "source": "경향신문",
-      "date": "Fri, 11 Dec 2026 09:00:00 GMT"
     },
     {
       "title": "AI 수출은 뛰는데 소비는 멈춰…중국 경제에 짙어지는 ‘K자형 양극화’",
@@ -60,22 +72,10 @@
       "date": "Fri, 11 Dec 2026 02:40:00 GMT"
     },
     {
-      "title": "중국 내년 경제 정책 내수·고용 방점…AI+ 정책 심층적으로 추진",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40TVZoTkM0TmcwMXhOUEVBQVpiS1R4bTh0NGEwT3pxUnVhekdhUTV1UG94NzFCUlNCbmcxV0Q2MnlweHVfT2NnMDFUOEJlMDNBU0pyMmxLd2luU3JPclI1OTI2QlNuNVZIYzd1WS1NYjNBa00?oc=5",
-      "source": "마켓인",
-      "date": "Fri, 11 Dec 2026 01:25:21 GMT"
-    },
-    {
       "title": "중국, 내년 경제정책 최우선 과제는 고용···AI가 일자리에 미치는 영향 평가",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14eDRMUC1Od2U0R2pONGNlZmwyNk5CaWQ5dXlJbjdJaUdLejgxOGNrakQ1MjIxZFNqcEVrdXRuVlZ1S0hDdzRKb280OHFLR2phLVRlVHp4b3Jzdw?oc=5",
       "source": "경향신문",
       "date": "Thu, 10 Dec 2026 21:43:00 GMT"
-    },
-    {
-      "title": "[2027 중국전망] 고용 소득으로 내수 회생, 중앙경제공작회의 결과 분석",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1azRKQ0NSeE1qZEl2aUtPZjd1VTgyY3c3bzgyakt4Q1VFT2FsVkd5VGlBV0RkQ3JMQm9lOHlTQjY3WHdDWk5MOHRzb3IxSk4wSWpYVXVTaEY2NVM2?oc=5",
-      "source": "뉴스핌",
-      "date": "Thu, 10 Dec 2026 14:20:00 GMT"
     }
   ]
 }

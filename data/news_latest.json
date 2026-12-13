@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-12-13T14:10:08+09:00",
+  "run_at_kst": "2026-12-14T07:20:06+09:00",
   "schema_version": "1.0",
   "sources": [
     "mining.com",
@@ -7,6 +7,24 @@
   ],
   "count": 14,
   "items": [
+    {
+      "title": "Exxon Hits 1.1 Million Bpd in Guyana, but Its Newest Block Is in Limbo",
+      "link": "https://oilprice.com/Energy/Crude-Oil/Exxon-Hits-11-Million-Bpd-in-Guyana-but-Its-Newest-Block-Is-in-Limbo.html",
+      "source": "OilPrice",
+      "date": "Sun, 13 Dec 2026 16:00:00 -0600"
+    },
+    {
+      "title": "Britain’s Energy Storage Push Risks Deepening Dependence on China",
+      "link": "https://oilprice.com/Energy/Energy-General/Britains-Energy-Storage-Push-Risks-Deepening-Dependence-on-China.html",
+      "source": "OilPrice",
+      "date": "Sun, 13 Dec 2026 14:00:00 -0600"
+    },
+    {
+      "title": "Germany’s Renewable Energy Boom Enters a Critical New Phase",
+      "link": "https://oilprice.com/Energy/Energy-General/Germanys-Renewable-Energy-Boom-Enters-a-Critical-New-Phase.html",
+      "source": "OilPrice",
+      "date": "Sun, 13 Dec 2026 10:00:00 -0600"
+    },
     {
       "title": "Airlines Face 18% Higher Fuel Spending as Cheap Hedges Expire",
       "link": "https://oilprice.com/Energy/Energy-General/Airlines-Face-18-Higher-Fuel-Spending-as-Cheap-Hedges-Expire.html",
@@ -38,12 +56,6 @@
       "date": "Fri, 11 Dec 2026 17:00:00 -0600"
     },
     {
-      "title": "Will America's New Permitting Law Actually Lower Your Power Bill?",
-      "link": "https://oilprice.com/Energy/Energy-General/Will-Americas-New-Permitting-Law-Actually-Lower-Your-Power-Bill.html",
-      "source": "OilPrice",
-      "date": "Fri, 11 Dec 2026 16:00:00 -0600"
-    },
-    {
       "title": "Almonty kicks off expansion to nearly double Sangdong tungsten mine capacity",
       "link": "https://www.mining.com/almonty-kicks-off-expansion-to-nearly-double-sangdong-tungsten-mine-capacity/",
       "source": "mining.com",
@@ -56,22 +68,10 @@
       "date": "Fri, 11 Dec 2026 19:38:00 +0000"
     },
     {
-      "title": "U.S. Oil Drilling Inches Up Just as Prices Crash",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/US-Oil-Drilling-Inches-Up-Just-as-Prices-Crash.html",
-      "source": "OilPrice",
-      "date": "Fri, 11 Dec 2026 13:30:00 -0600"
-    },
-    {
       "title": "Texas taps rainy-day fund for $500M gold buy",
       "link": "https://www.mining.com/texas-taps-rainy-day-fund-for-500m-gold-buy/",
       "source": "mining.com",
       "date": "Fri, 11 Dec 2026 19:22:00 +0000"
-    },
-    {
-      "title": "Inside the New Law Designed to Unlock America’s Energy Potential",
-      "link": "https://oilprice.com/Energy/Energy-General/Inside-the-New-Law-Designed-to-Unlock-Americas-Energy-Potential.html",
-      "source": "OilPrice",
-      "date": "Fri, 11 Dec 2026 13:00:00 -0600"
     },
     {
       "title": "EU taps British Columbia rare earth project to diversify supply",
