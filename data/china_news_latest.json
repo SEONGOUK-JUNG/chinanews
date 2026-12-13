@@ -1,27 +1,33 @@
 {
-  "run_at_kst": "2026-12-13T07:20:05+09:00",
+  "run_at_kst": "2026-12-13T14:10:08+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
     {
-      "title": "중국 장쑤성 경제사절단 대구·경산 방문, 지역기업 중국 진출 모색",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA2UXFFdUtzYTZIblkyc1B0UWViYjBzOUl5VjFFZjg0UkpGUmlrbVpONkU1RXpxZ0RaUG9VZGVLdW5wOXpJeTNmdk1BXzFCUUh1eU1PWFI3bFE?oc=5",
-      "source": "경북신문",
-      "date": "Sat, 12 Dec 2026 07:48:47 GMT"
+      "title": "中 내년 일자리·소득 방점…고용 위협하는 AI 굴기의 역설",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9yWFg5cVBibHRITXZObGp6TmdoVnZxVG9sQ29xbkRTUG9DV0p2Y3QxNFFHVTEwRkhkT3dGQ256R2NqM2NYQk1VRUFMTG5CbkVncVdZQ3NUOFpYbE5DMXhIekJvY1FyV2pWbWtSaFpFSzM4Q3c?oc=5",
+      "source": "마켓인",
+      "date": "Sun, 13 Dec 2026 02:15:00 GMT"
+    },
+    {
+      "title": "中, G20 앞두고 美자동차업체 면담…\"미중 경제관계 훼손 말라\"",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wNWdyQ2syb21kd0RSUFVDb2txVGxOWEJmUTRzSkZhVmhsa0Z3Qm9MQmtmSlNBdzZETllMTVprdm8zV1Z3VVJxbEhjalR6azhIZFZCM3ZNWU9UclXSAWBBVV95cUxOZzJwQXducXpEcEJTYU1iWUhtVWZzbDctTkNtbE0zcGVCaWctNU1yWkl5bkRhZGVsRVNuOGExdVRvQ21JNDFlZG9TeUZyWkNCU1czSE5IM0ZVWGFTTGVHOFk?oc=5",
+      "source": "연합뉴스",
+      "date": "Sun, 13 Dec 2026 01:02:37 GMT"
+    },
+    {
+      "title": "“프랑스·이탈리아도 제쳤다”…중국은 왜 이렇게 금을 사 모을까 [디브리핑]",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tREE4MVduaXR2V3JMdVJoNFB1d3QtNWlTMUxYaHpoWTE3bGVqMVRDVkg1NThCeV8zYjltbW1pbk04U0hUSXN2OHA3TVlvczN3bkt1YTNR?oc=5",
+      "source": "헤럴드경제",
+      "date": "Sat, 12 Dec 2026 11:04:00 GMT"
     },
     {
       "title": "중국이 다시 쓰는 글로벌 원자재 지형도",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vSVcxbVNPR3dOOE92RXhjRHAwX01CeWhTTjVDSDIzY1ExRDlfRDc4MDlrQk9WYk9EM0l5T1laNGZtODNUaTcxSGc4b2Fsb1N3SWcxc2hCUzZNUQ?oc=5",
       "source": "네이버페이 머니스토리",
       "date": "Sat, 12 Dec 2026 01:36:48 GMT"
-    },
-    {
-      "title": "중국 WTO 가입 25주년...빗장 풀었던 미국, 되려 장벽",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBoaGhqbzYyZHRRX05malFrS20wdnB0NlUwbkpaWXFFdjZqaktScDRwbFhVdnZJR00zNXB6M2JQTlhvaE9jdFJRcVZ4N2NIRERaaThabTFDdkFyQW5JMlE?oc=5",
-      "source": "YTN",
-      "date": "Fri, 11 Dec 2026 18:57:00 GMT"
     },
     {
       "title": "중국, 5년 만에 ‘공동부유’ 꺼내…당대회 앞 내수 살리기에 무게",
@@ -36,16 +42,10 @@
       "date": "Fri, 11 Dec 2026 09:00:00 GMT"
     },
     {
-      "title": "중국발 디플레이션, 한국 수출 가격까지 흔든다",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92dVNoNWdBenF2YWw4YmVDcC1IeGx2ZWY5aXQwUnlDWkRUSzB4OFcwRWN6OVNBTzBmSUY5TjlsWVkyWmdGUHBDZmY1NDBZbVBXQTFMQg?oc=5",
+      "title": "AI 수출은 뛰는데 소비는 멈춰…중국 경제에 짙어지는 ‘K자형 양극화’",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBGUjlXLWZBOGpBbWxVangxZC1LeDg5bExSVFZuUlBqdWc5dF83bWQwVWVyMnRLcjZESEJwU0hVY1pKcjMwREVjUnJqWGtlSnY4dUNJUg?oc=5",
       "source": ":: 위즈경제 ::",
-      "date": "Fri, 11 Dec 2026 08:00:56 GMT"
-    },
-    {
-      "title": "고빈도 단어로 살펴보는 2026년 중국 경제의 활력",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpaFpONG5GYWZXR05MZ21UTXBvWnlDX1EtT044SmlkU2JRVEtoZjJTVU83LWFEQ08yZlpzb21TOHhXOWdYOURBV3V2RkhXTFpwaVIyVW44OFVORmV6T0didDJDTDdaTjNvS1E?oc=5",
-      "source": "인민망 한국어판",
-      "date": "Fri, 11 Dec 2026 06:54:04 GMT"
+      "date": "Fri, 11 Dec 2026 08:00:00 GMT"
     },
     {
       "title": "세계 6위서 1위까지 올라섰다…중국이 내놓은 새 청사진 [차이나 워치]",

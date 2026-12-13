@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-12-13T07:20:05+09:00",
+  "run_at_kst": "2026-12-13T14:10:08+09:00",
   "schema_version": "1.0",
   "sources": [
     "mining.com",
@@ -7,6 +7,12 @@
   ],
   "count": 14,
   "items": [
+    {
+      "title": "Airlines Face 18% Higher Fuel Spending as Cheap Hedges Expire",
+      "link": "https://oilprice.com/Energy/Energy-General/Airlines-Face-18-Higher-Fuel-Spending-as-Cheap-Hedges-Expire.html",
+      "source": "OilPrice",
+      "date": "Sat, 12 Dec 2026 18:00:00 -0600"
+    },
     {
       "title": "China and Europe Lead a Global Push for Electrification",
       "link": "https://oilprice.com/Energy/Energy-General/China-and-Europe-Lead-a-Global-Push-for-Electrification.html",
@@ -66,12 +72,6 @@
       "link": "https://oilprice.com/Energy/Energy-General/Inside-the-New-Law-Designed-to-Unlock-Americas-Energy-Potential.html",
       "source": "OilPrice",
       "date": "Fri, 11 Dec 2026 13:00:00 -0600"
-    },
-    {
-      "title": "U.S. Oil Rig Count Inches Up Just as Prices Crash",
-      "link": "https://oilprice.com/Energy/Energy-General/US-Oil-Drilling-Inches-Up-Just-as-Prices-Crash.html",
-      "source": "OilPrice",
-      "date": "Fri, 11 Dec 2026 12:14:00 -0600"
     },
     {
       "title": "EU taps British Columbia rare earth project to diversify supply",
