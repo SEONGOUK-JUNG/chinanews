@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-12-14T10:10:06+09:00",
+  "run_at_kst": "2026-12-14T20:10:06+09:00",
   "schema_version": "1.0",
   "sources": [
     "mining.com",
@@ -7,6 +7,30 @@
   ],
   "count": 14,
   "items": [
+    {
+      "title": "Iran Claims Three More Oil Tankers Hit Mines Near Hormuz",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Oil-Tankers-Hit-Mines-Near-Hormuz.html",
+      "source": "OilPrice",
+      "date": "Mon, 14 Dec 2026 04:30:00 -0600"
+    },
+    {
+      "title": "Iraq Vows to Stay in OPEC as It Pushes for Higher Oil Production",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Vows-to-Stay-in-OPEC-as-It-Pushes-for-Higher-Oil-Production.html",
+      "source": "OilPrice",
+      "date": "Mon, 14 Dec 2026 03:15:00 -0600"
+    },
+    {
+      "title": "Europe Gets a Lifeline as Asian LNG Demand Slumps",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Europe-Gets-a-Lifeline-as-Asian-LNG-Demand-Slumps.html",
+      "source": "OilPrice",
+      "date": "Mon, 14 Dec 2026 02:00:00 -0600"
+    },
+    {
+      "title": "Oil Prices Rebound After Reports of Houthi Attacks on Saudi Arabia",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rebound-After-Reports-of-Houthi-Attacks-on-Saudi-Arabia.html",
+      "source": "OilPrice",
+      "date": "Sun, 13 Dec 2026 23:50:00 -0600"
+    },
     {
       "title": "Europe’s Energy Crisis Forces a Return to Fossil Fuels",
       "link": "https://oilprice.com/Energy/Energy-General/Europes-Energy-Crisis-Forces-a-Return-to-Fossil-Fuels.html",
@@ -30,30 +54,6 @@
       "link": "https://oilprice.com/Energy/Energy-General/Germanys-Renewable-Energy-Boom-Enters-a-Critical-New-Phase.html",
       "source": "OilPrice",
       "date": "Sun, 13 Dec 2026 10:00:00 -0600"
-    },
-    {
-      "title": "Airlines Face 18% Higher Fuel Spending as Cheap Hedges Expire",
-      "link": "https://oilprice.com/Energy/Energy-General/Airlines-Face-18-Higher-Fuel-Spending-as-Cheap-Hedges-Expire.html",
-      "source": "OilPrice",
-      "date": "Sat, 12 Dec 2026 18:00:00 -0600"
-    },
-    {
-      "title": "China and Europe Lead a Global Push for Electrification",
-      "link": "https://oilprice.com/Energy/Energy-General/China-and-Europe-Lead-a-Global-Push-for-Electrification.html",
-      "source": "OilPrice",
-      "date": "Sat, 12 Dec 2026 14:00:00 -0600"
-    },
-    {
-      "title": "64% of Britons Say New Data Centers Would Hurt the Environment",
-      "link": "https://oilprice.com/Energy/Energy-General/64-of-Britons-Say-New-Data-Centers-Would-Hurt-the-Environment.html",
-      "source": "OilPrice",
-      "date": "Sat, 12 Dec 2026 12:00:00 -0600"
-    },
-    {
-      "title": "Spain’s Shift to the Right Could Transform Its Energy Future",
-      "link": "https://oilprice.com/Energy/Energy-General/Spains-Shift-to-the-Right-Could-Transform-Its-Energy-Future.html",
-      "source": "OilPrice",
-      "date": "Sat, 12 Dec 2026 10:00:00 -0600"
     },
     {
       "title": "Almonty kicks off expansion to nearly double Sangdong tungsten mine capacity",
