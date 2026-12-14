@@ -1,10 +1,28 @@
 {
-  "run_at_kst": "2026-12-14T07:20:06+09:00",
+  "run_at_kst": "2026-12-14T14:10:08+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
+    {
+      "title": "美 AI 거품 터지면 중국도 휘청… 시진핑까지 나서 과잉 투자 경고",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUkotbmhIenpMZGNTMmRrYVRUWDRDRDdxc2s5RUdKR1psM240b3JXeVhjUFV2dGhhYVZxMXhqa0laVENMZDFveV9wNVZnaU1JZk1uR0JhYkFLcWJ6NV8yT2JJQkhMZzJyWjdIQlJVLTA5dmVlRm12UUc3MlNfN05tRW9Jdw?oc=5",
+      "source": "조선일보",
+      "date": "Mon, 14 Dec 2026 02:11:00 GMT"
+    },
+    {
+      "title": "시진핑, EU에 “중국은 문제아 아닌 동반자…경제무역 해결안 찾자”",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ucVRTNlBPRXJpeGRWNzRnV3ZRY1pjV2xwT3R0dlNfWGVZT0FtWFdaVWRyM050TktVaHdXLTlOcDVXNkpsR0NxbzA0cWozMXJHVl9WMWItSnZVVDhJYThuRXdCaTJGM3FIdEk5VnFOc0NwY1E?oc=5",
+      "source": "마켓인",
+      "date": "Mon, 14 Dec 2026 02:07:10 GMT"
+    },
+    {
+      "title": "\"중국 지도부, 미국 AI 투자 붕괴 위험 경계\"",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVdm1OYldZU0huYTQ2cGdZZF9remU5UVVpTGhiTUlfbmlhbnZ0X2RHV1NrTmk0akNzTlB4UjllQkFoYTdrQ2VGcnR3SzZoSzItdG9Sd0c0RnZjUk3SAWBBVV95cUxNbnlWSmhhWjRINHNSYWFZVTg3Sm9qbGFhYWZZZm5pRHhBZExfU2VxVXZ2TWNDQklFMDBFc2l3ZGxIdmhibWZ2MHlNTFlJcDlHRndta0cwdTgzblN4cmZqelo?oc=5",
+      "source": "연합뉴스",
+      "date": "Mon, 14 Dec 2026 01:10:28 GMT"
+    },
     {
       "title": "[AI MY 뉴스] 14일 중국증시 '미중 정상 회동·中 경제지표 촉각…AI 반도체주 시험대'",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9nbzF5LUJhN0tFTUNPQ0R2R1hVMUhZcGN5azFKZzdtY0tBZXRjRGo2SGlhY3pWb2tWR0UxS3JJM1NmenhsVENnSnNxSVVpc3JNRmZvYk1BMF82Y1dG?oc=5",
@@ -15,19 +33,7 @@
       "title": "[한-중 경제] 신발도 반도체도 다 만드는 중국…'거위 떼' 사다리 끊긴 韓, 오를 칸이 없다",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQZHBMWkJST2xxdUU2blBsbmZoV29OcW45V05Nb3g5THV4NkpYNmdybEJVSFlraHZDLUFoYm5uYmJXRlh0WEdSZ3hFampvVXpKSnBJNVZybEJiZ2JvVVNybTZybzRPRVY5akd3eGhrcGQ?oc=5",
       "source": "위키리크스한국",
-      "date": "Sun, 13 Dec 2026 21:00:00 GMT"
-    },
-    {
-      "title": "[국제 경제 흐름 읽기] 中, 美 '중국차 2042년까지 차단' 법안 반발…GM 등 불러 경고",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nTWtEUHJfSVNBQ21kc2tyWE9LeHZ3dk53UGFqQlZYVjktVkt0dFlGUkw0cUdBTXNrMGFuUlg1bWtOWFV5WGFDUXV2VnozSUtGdTVBTDBDQS1jNGMxMnhj?oc=5",
-      "source": "포커스온경제",
-      "date": "Sun, 13 Dec 2026 20:03:36 GMT"
-    },
-    {
-      "title": "[2027 지경학] '차이나쇼크 2.0'에 맞서는 서방의 '경제안보 NATO'",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zTmdqX1ZUOEZhc1pYSDRVbHhXY1ZRbFpEREpJb0xodEE1M1NjRHdoWWU4dkgwb3k3MnFsNzhYanpvNTFXYTc5TVdfemd4Wmp4blVDTzFYeEczVGtD?oc=5",
-      "source": "뉴스핌",
-      "date": "Sun, 13 Dec 2026 02:10:00 GMT"
+      "date": "Sun, 13 Dec 2026 21:25:00 GMT"
     },
     {
       "title": "중국, 미국 자동차업체들에 경고…“미중 경제관계 훼손 말라”",
@@ -64,12 +70,6 @@
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oVV9HVE1LZ1pkeGdTa2hEQTNkVzJCWm9vTnFtMXZ2MGFMSE1wV2JlMHhJZkMzcE9pR09FWXVVelZvdDVoemRNVmpkZmNpN2hkSTRKS2RQQVVhQQ?oc=5",
       "source": "한국경제",
       "date": "Fri, 11 Dec 2026 03:37:30 GMT"
-    },
-    {
-      "title": "[최헌규의 오늘 중국] '4기 집권'과 '경제대국 생활소국'의 고민",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5peFllWHpmU0x2NjZ2aEVubHhObWJnZEVsQXR0NmNiWTlnRlRCamlXRjVfU08tN19KU1V1RlBsZ0w5RE13OTFYMzBWZjk4RDVyU2g1TVhZUFMwT240?oc=5",
-      "source": "뉴스핌",
-      "date": "Fri, 11 Dec 2026 02:40:00 GMT"
     },
     {
       "title": "중국, 내년 경제정책 최우선 과제는 고용···AI가 일자리에 미치는 영향 평가",
