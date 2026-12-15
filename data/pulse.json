@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-12-15T13:01:24.352175+09:00",
+  "updated_at_kst": "2026-12-15T15:46:44.481813+09:00",
   "source": {
     "watchlist": "data/stocks_latest.json",
     "charts": "data/charts/*.json"
@@ -10,16 +10,16 @@
     "breadth_universe": "a_stock + hk_stock + us_adr"
   },
   "china_market": {
-    "status": "LUNCH",
-    "label": "점심 휴장",
-    "color": "muted"
+    "status": "OPEN",
+    "label": "개장 (오후장)",
+    "color": "up"
   },
   "breadth": {
-    "up": 15,
-    "down": 35,
+    "up": 16,
+    "down": 34,
     "flat": 0,
     "total": 50,
-    "label": "15 / 35"
+    "label": "16 / 34"
   },
   "high_low_52w": {
     "checked": 50,
