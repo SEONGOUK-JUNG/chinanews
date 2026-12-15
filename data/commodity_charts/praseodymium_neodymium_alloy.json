@@ -2,8 +2,8 @@
   "id": "praseodymium_neodymium_alloy",
   "name": "프라세오디뮴네오디뮴합금",
   "unit": "CNY/t",
-  "updated_at_kst": "2026-12-14T20:10:43+09:00",
-  "count": 74,
+  "updated_at_kst": "2026-12-15T20:11:04+09:00",
+  "count": 75,
   "candles": [
     {
       "time": "2026-09-02",
@@ -299,6 +299,10 @@
     },
     {
       "time": "2026-12-14",
+      "value": 899384.75
+    },
+    {
+      "time": "2026-12-15",
       "value": 899384.75
     }
   ],

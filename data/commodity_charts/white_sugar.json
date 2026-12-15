@@ -2,8 +2,8 @@
   "id": "white_sugar",
   "name": "백설탕",
   "unit": "CNY/t",
-  "updated_at_kst": "2026-12-14T20:10:43+09:00",
-  "count": 172,
+  "updated_at_kst": "2026-12-15T20:11:04+09:00",
+  "count": 173,
   "candles": [
     {
       "time": "2025-01-01",
@@ -692,6 +692,10 @@
     {
       "time": "2026-12-14",
       "value": 5125.09
+    },
+    {
+      "time": "2026-12-15",
+      "value": 5131.78
     }
   ],
   "history_note": "Pre-2026-05: monthly observations (month-start/end). From late May 2026: daily.",
