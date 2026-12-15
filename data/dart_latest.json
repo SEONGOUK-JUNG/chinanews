@@ -1,11 +1,11 @@
 {
-  "run_at_kst": "2026-12-15T15:46:56.997135+09:00",
+  "run_at_kst": "2026-12-15T23:31:23.965599+09:00",
   "source": "DART OpenAPI",
   "source_url": "https://opendart.fss.or.kr/",
   "period": "20261201~20261215",
   "total_companies": 20,
   "success_companies": 20,
-  "total_disclosures": 54,
+  "total_disclosures": 57,
   "disclosures": [
     {
       "stock_code": "005930",
@@ -18,6 +18,106 @@
       "rm": ""
     },
     {
+      "stock_code": "000660",
+      "corp_name": "SK하이닉스",
+      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
+      "flr_nm": "SK하이닉스",
+      "rcept_dt": "2026-12-15",
+      "rcept_no": "20261215801205",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801205",
+      "rm": "유"
+    },
+    {
+      "stock_code": "005380",
+      "corp_name": "현대자동차",
+      "report_nm": "기타경영사항(자율공시)              (배당기준일 변경 안내)",
+      "flr_nm": "현대자동차",
+      "rcept_dt": "2026-12-15",
+      "rcept_no": "20261215801234",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801234",
+      "rm": "유"
+    },
+    {
+      "stock_code": "005380",
+      "corp_name": "현대자동차",
+      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
+      "flr_nm": "현대자동차",
+      "rcept_dt": "2026-12-15",
+      "rcept_no": "20261215801156",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801156",
+      "rm": "유"
+    },
+    {
+      "stock_code": "035420",
+      "corp_name": "NAVER",
+      "report_nm": "[기재정정]주식매수선택권부여에관한신고",
+      "flr_nm": "NAVER",
+      "rcept_dt": "2026-12-15",
+      "rcept_no": "20261215000380",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000380",
+      "rm": ""
+    },
+    {
+      "stock_code": "035420",
+      "corp_name": "NAVER",
+      "report_nm": "[기재정정]주식매수선택권부여에관한신고",
+      "flr_nm": "NAVER",
+      "rcept_dt": "2026-12-15",
+      "rcept_no": "20261215000377",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000377",
+      "rm": ""
+    },
+    {
+      "stock_code": "035420",
+      "corp_name": "NAVER",
+      "report_nm": "[기재정정]주식매수선택권부여에관한신고",
+      "flr_nm": "NAVER",
+      "rcept_dt": "2026-12-15",
+      "rcept_no": "20261215000372",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000372",
+      "rm": ""
+    },
+    {
+      "stock_code": "035420",
+      "corp_name": "NAVER",
+      "report_nm": "[기재정정]주식매수선택권부여에관한신고",
+      "flr_nm": "NAVER",
+      "rcept_dt": "2026-12-15",
+      "rcept_no": "20261215000361",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000361",
+      "rm": ""
+    },
+    {
+      "stock_code": "035420",
+      "corp_name": "NAVER",
+      "report_nm": "[기재정정]주식매수선택권부여에관한신고",
+      "flr_nm": "NAVER",
+      "rcept_dt": "2026-12-15",
+      "rcept_no": "20261215000356",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000356",
+      "rm": ""
+    },
+    {
+      "stock_code": "000270",
+      "corp_name": "케이티",
+      "report_nm": "주요사항보고서(자기주식취득결정)",
+      "flr_nm": "케이티",
+      "rcept_dt": "2026-12-15",
+      "rcept_no": "20261215000497",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000497",
+      "rm": ""
+    },
+    {
+      "stock_code": "066570",
+      "corp_name": "케이티",
+      "report_nm": "주요사항보고서(자기주식취득결정)",
+      "flr_nm": "케이티",
+      "rcept_dt": "2026-12-15",
+      "rcept_no": "20261215000497",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000497",
+      "rm": ""
+    },
+    {
       "stock_code": "005380",
       "corp_name": "현대자동차",
       "report_nm": "특수관계인으로부터기타유가증권매수",
@@ -25,16 +125,6 @@
       "rcept_dt": "2026-12-11",
       "rcept_no": "20261211000544",
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000544",
-      "rm": "공"
-    },
-    {
-      "stock_code": "035420",
-      "corp_name": "NAVER",
-      "report_nm": "특수관계인과의내부거래",
-      "flr_nm": "NAVER",
-      "rcept_dt": "2026-12-11",
-      "rcept_no": "20261211000388",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000388",
       "rm": "공"
     },
     {
@@ -88,16 +178,6 @@
       "rm": ""
     },
     {
-      "stock_code": "000270",
-      "corp_name": "케이티",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "박성식",
-      "rcept_dt": "2026-12-11",
-      "rcept_no": "20261211000089",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000089",
-      "rm": ""
-    },
-    {
       "stock_code": "066570",
       "corp_name": "케이티",
       "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
@@ -135,16 +215,6 @@
       "rcept_dt": "2026-12-11",
       "rcept_no": "20261211000092",
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000092",
-      "rm": ""
-    },
-    {
-      "stock_code": "066570",
-      "corp_name": "케이티",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "박성식",
-      "rcept_dt": "2026-12-11",
-      "rcept_no": "20261211000089",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000089",
       "rm": ""
     },
     {
@@ -216,16 +286,6 @@
       "rcept_no": "20261209000448",
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000448",
       "rm": "정"
-    },
-    {
-      "stock_code": "035420",
-      "corp_name": "NAVER",
-      "report_nm": "공정거래자율준수프로그램운영현황(안내공시)              ",
-      "flr_nm": "NAVER",
-      "rcept_dt": "2026-12-09",
-      "rcept_no": "20261209800458",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800458",
-      "rm": "유"
     },
     {
       "stock_code": "000660",
@@ -388,16 +448,6 @@
       "rm": ""
     },
     {
-      "stock_code": "000660",
-      "corp_name": "SK하이닉스",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "정인철",
-      "rcept_dt": "2026-12-03",
-      "rcept_no": "20261203000407",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000407",
-      "rm": ""
-    },
-    {
       "stock_code": "105560",
       "corp_name": "삼성물산",
       "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
@@ -405,16 +455,6 @@
       "rcept_dt": "2026-12-03",
       "rcept_no": "20261203000328",
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000328",
-      "rm": ""
-    },
-    {
-      "stock_code": "035420",
-      "corp_name": "NAVER",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "박우성",
-      "rcept_dt": "2026-12-02",
-      "rcept_no": "20261202000253",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000253",
       "rm": ""
     },
     {
@@ -466,46 +506,6 @@
       "rcept_no": "20261201800598",
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800598",
       "rm": "유"
-    },
-    {
-      "stock_code": "051910",
-      "corp_name": "LG화학",
-      "report_nm": "[기재정정]유상증자결정(종속회사의주요경영사항)              ",
-      "flr_nm": "LG화학",
-      "rcept_dt": "2026-12-01",
-      "rcept_no": "20261201800481",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800481",
-      "rm": "유"
-    },
-    {
-      "stock_code": "051910",
-      "corp_name": "LG화학",
-      "report_nm": "[기재정정]유상증자결정(종속회사의주요경영사항)              ",
-      "flr_nm": "LG화학",
-      "rcept_dt": "2026-12-01",
-      "rcept_no": "20261201800476",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800476",
-      "rm": "유"
-    },
-    {
-      "stock_code": "035420",
-      "corp_name": "NAVER",
-      "report_nm": "기업설명회(IR)개최(안내공시)              ",
-      "flr_nm": "NAVER",
-      "rcept_dt": "2026-12-01",
-      "rcept_no": "20261201800490",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800490",
-      "rm": "유"
-    },
-    {
-      "stock_code": "005490",
-      "corp_name": "POSCO홀딩스",
-      "report_nm": "주요사항보고서(자기주식취득결정)",
-      "flr_nm": "POSCO홀딩스",
-      "rcept_dt": "2026-12-01",
-      "rcept_no": "20261201000223",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000223",
-      "rm": ""
     }
   ]
 }
