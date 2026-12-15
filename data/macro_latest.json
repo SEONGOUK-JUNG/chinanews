@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-12-15T09:30:05+09:00",
+  "updated_at_kst": "2026-12-15T13:00:07+09:00",
   "as_of": "2026-12-15",
   "source": "Trading Economics",
   "source_url": "https://tradingeconomics.com/china/indicators",
@@ -81,13 +81,13 @@
       "label": "도시 실업률",
       "label_en": "Urban Unemployment",
       "value": 5.1,
-      "previous": 5.2,
+      "previous": 5.1,
       "display": "5.10%",
-      "ref": "2026-10",
+      "ref": "2026-11",
       "hint": "발표치 · 기준기간 확인",
       "hint_en": "published actual · reference period shown",
       "source_url": "https://tradingeconomics.com/china/unemployment-rate",
-      "ref_en": "2026-10"
+      "ref_en": "2026-11"
     },
     {
       "label": "기준금리 LPR (1년)",
@@ -128,14 +128,14 @@
     {
       "label": "소매판매 (MoM)",
       "label_en": "Retail Sales (MoM)",
-      "value": 0.02,
-      "previous": 0.34,
-      "display": "0.02%",
-      "ref": "2026-10",
+      "value": -0.15,
+      "previous": -0.05,
+      "display": "-0.15%",
+      "ref": "2026-11",
       "hint": "발표치 · 기준기간 확인",
       "hint_en": "published actual · reference period shown",
       "source_url": "https://tradingeconomics.com/china/retail-sales",
-      "ref_en": "2026-10"
+      "ref_en": "2026-11"
     },
     {
       "label": "USD/CNY",
@@ -152,9 +152,9 @@
     {
       "label": "상하이종합지수",
       "label_en": "SSE Composite",
-      "value": 3633.0,
-      "previous": 3629.0,
-      "display": "3,633",
+      "value": 3627.0,
+      "previous": 3633.0,
+      "display": "3,627",
       "ref": "2026-12",
       "hint": "발표치 · 기준기간 확인",
       "hint_en": "published actual · reference period shown",
