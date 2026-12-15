@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-12-15T07:20:06+09:00",
+  "run_at_kst": "2026-12-15T10:10:07+09:00",
   "schema_version": "1.0",
   "sources": [
     "mining.com",
@@ -7,6 +7,30 @@
   ],
   "count": 14,
   "items": [
+    {
+      "title": "China’s Oil Demand Has Peaked, but Its Crude Imports Haven’t",
+      "link": "https://oilprice.com/Energy/Crude-Oil/Chinas-Oil-Demand-Has-Peaked-but-Its-Crude-Imports-Havent.html",
+      "source": "OilPrice",
+      "date": "Mon, 14 Dec 2026 19:00:00 -0600"
+    },
+    {
+      "title": "Trinidad Is Feeding Its LNG Plant and Starving Its Chemical Industry",
+      "link": "https://oilprice.com/Energy/Natural-Gas/Trinidad-Is-Feeding-Its-LNG-Plant-and-Starving-Its-Chemical-Industry.html",
+      "source": "OilPrice",
+      "date": "Mon, 14 Dec 2026 18:00:00 -0600"
+    },
+    {
+      "title": "China’s Shale Oil Bet Pays Off",
+      "link": "https://oilprice.com/Energy/Crude-Oil/Chinas-Shale-Oil-Bet-Pays-Off.html",
+      "source": "OilPrice",
+      "date": "Mon, 14 Dec 2026 17:00:00 -0600"
+    },
+    {
+      "title": "Santacruz lifts Bolivian reserve tonnage by 65%",
+      "link": "https://www.mining.com/santacruz-lifts-bolivian-reserve-tonnage-by-65/",
+      "source": "mining.com",
+      "date": "Mon, 14 Dec 2026 22:05:00 +0000"
+    },
     {
       "title": "5 Energy Stocks to Watch as Holiday Trading Thins and Gulf Risks Linger",
       "link": "https://oilprice.com/Energy/Energy-General/5-Energy-Stocks-to-Watch-as-Holiday-Trading-Thins-and-Gulf-Risks-Linger.html",
@@ -24,6 +48,12 @@
       "link": "https://oilprice.com/Energy/Energy-General/Who-Owns-Serica-the-28-Billon-Buyer-of-BPs-North-Sea-Business.html",
       "source": "OilPrice",
       "date": "Mon, 14 Dec 2026 15:00:00 -0600"
+    },
+    {
+      "title": "OceanaGold targets rare earth recovery from South Carolina mine water",
+      "link": "https://www.mining.com/oceanagold-targets-rare-earth-recovery-from-south-carolina-mine-water/",
+      "source": "mining.com",
+      "date": "Mon, 14 Dec 2026 20:21:19 +0000"
     },
     {
       "title": "Iraq’s Kirkuk-Ceyhan Pipeline Faces Fresh Disruption",
@@ -44,24 +74,6 @@
       "date": "Mon, 14 Dec 2026 12:54:43 -0600"
     },
     {
-      "title": "Has the U.S. Really Stopped Iranian Oil, Or Is It Just Repeating 2018?",
-      "link": "https://oilprice.com/Energy/Energy-General/Has-the-US-Really-Stopped-Iranian-Oil-Or-Is-It-Just-Repeating-2018.html",
-      "source": "OilPrice",
-      "date": "Mon, 14 Dec 2026 12:00:00 -0600"
-    },
-    {
-      "title": "India’s Midwest Energy to Boost Domestic Rare Earth Output",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Indias-Midwest-Energy-to-Boost-Domestic-Rare-Earth-Output.html",
-      "source": "OilPrice",
-      "date": "Mon, 14 Dec 2026 11:30:00 -0600"
-    },
-    {
-      "title": "UK Fuel Retailers Under Fire Over Wartime Pump Prices",
-      "link": "https://oilprice.com/Energy/Energy-General/UK-Fuel-Retailers-Under-Fire-Over-Wartime-Pump-Prices.html",
-      "source": "OilPrice",
-      "date": "Mon, 14 Dec 2026 11:00:00 -0600"
-    },
-    {
       "title": "Vale screens 5,000 suppliers for potential links to Brazilian gangs: report",
       "link": "https://www.mining.com/vale-screens-5000-suppliers-for-potential-links-to-brazilian-gangs-report/",
       "source": "mining.com",
@@ -78,18 +90,6 @@
       "link": "https://www.mining.com/urban-mining-could-ease-critical-minerals-shortages-report/",
       "source": "mining.com",
       "date": "Mon, 14 Dec 2026 14:24:17 +0000"
-    },
-    {
-      "title": "Kore Potash sale gets lifeline from Congo government",
-      "link": "https://www.mining.com/kore-potash-sale-gets-lifeline-from-congo-government/",
-      "source": "mining.com",
-      "date": "Mon, 14 Dec 2026 13:57:00 +0000"
-    },
-    {
-      "title": "Rio Tinto bets $4 billion on copper growth in $12 billion shake-up",
-      "link": "https://www.mining.com/rio-tinto-bets-4-billion-on-copper-growth-in-12-billion-shake-up/",
-      "source": "mining.com",
-      "date": "Mon, 14 Dec 2026 12:49:00 +0000"
     }
   ]
 }
