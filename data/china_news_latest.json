@@ -1,10 +1,28 @@
 {
-  "run_at_kst": "2026-12-15T20:10:10+09:00",
+  "run_at_kst": "2026-12-16T10:10:07+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
+    {
+      "title": "중국이 다시 쓰는 글로벌 원자재 지형도",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vSVcxbVNPR3dOOE92RXhjRHAwX01CeWhTTjVDSDIzY1ExRDlfRDc4MDlrQk9WYk9EM0l5T1laNGZtODNUaTcxSGc4b2Fsb1N3SWcxc2hCUzZNUQ?oc=5",
+      "source": "네이버페이 머니스토리",
+      "date": "Tue, 15 Dec 2026 15:12:00 GMT"
+    },
+    {
+      "title": "미중 담판 앞둔 시진핑…다자 경제외교로 탈중국 견제",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ydExfWkp3YzVPYUJLY0dsT0lvcDNXMGE5VWhzbGltXzFWZ3lMOVI3VWRBQmxUU0hpUU43c0VKZzBPbDYyeTZDWW5KQjR2SkNSQVlpY2ZXLVlFWExFZXBiSElSZXZ5M28?oc=5",
+      "source": "연합뉴스TV",
+      "date": "Tue, 15 Dec 2026 12:16:00 GMT"
+    },
+    {
+      "title": "일본 경제계, 내년 3월 중국 방문 추진...200명 규모 참가자 모집",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xc1NLLW4wZzc1YkxBTHBzb0hWZWxKRVpKc19VSXRzYldVNEZxRklPRjI5MDNTTmRoZ0JRYTFFUWVUSVZ2NkJoTVBBaGtZUjlfNVNhLVBMQVBZUFhsbVNNMmxpbmw?oc=5",
+      "source": "www.ppss.kr",
+      "date": "Tue, 15 Dec 2026 09:42:06 GMT"
+    },
     {
       "title": "[중국증시-마감] 경제지표 실망감에 약세",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zcEFWdVdfVllhNlNVQW1wRFNRT0lOSzZaNGszYW81alYweC1wTWNCU3RUOXZub1c4ekZNd1AteTkySjdxdUhZVm1EUkhrLThkbWNqUk9EYkVranh1cE12dUZhVlg3Ul9LT0tfYV9WLWY?oc=5",
@@ -42,40 +60,22 @@
       "date": "Tue, 15 Dec 2026 02:46:38 GMT"
     },
     {
-      "title": "[AI 프리즘] “미국 AI 거품 꺼지면 중국 경제도 흔들린다”··· ‘AI 속도조절’에 나선 중국 지도부",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ISEstZjR6T1paOFdaWmJvWjhlOWY5WlBpRHcxZUNjalZibmxGbDBtTEh0aEdjc0VsbWdjLVMwazR5dWd0aFJIVExDMDB0cTNlTnhaREh2d2RQNnhXeEpKVGZPVUY2bGt1TU50LVp0VVo?oc=5",
-      "source": "위키리크스한국",
-      "date": "Mon, 14 Dec 2026 21:02:00 GMT"
+      "title": "중국 나아지지 않은 내수침체...11월 내수 0.5% 그쳐",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ubjB2TmxFRE1LQ3lvVktqaEJTQmtLNnBrWlpDN2JnVGU4RGNwZ2Q1eFA3QTgtUDZEQnFlTmxZYm9razQ4cy1FMHo5WG1BZU5DaTd5aE9VQXpEd9IBWEFVX3lxTE43TUptbzZhNEx6MXczaDEycmdvbUNWZFBLNVdnMXl2dWlnb2VmakxXalBvSXpfXzJtM2E4RnNJMVh5V0hqLVdZV0h5UG5IMTBBMEJUSFBBa2U?oc=5",
+      "source": "아주경제",
+      "date": "Tue, 15 Dec 2026 02:34:22 GMT"
     },
     {
-      "title": "시진핑, G20서 무역불균형 해법은 협력 확대",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9YM1lzS1kzbVVlQ3lOU3psMHdpbVFPenY2MC16N3lLR2xJNTIyME5QcXRUdGptMEtxQlJBc3lhRjBUZWh6X2pXbU9nYldfVExOVEow0gFYQVVfeXFMT1BDYTJ2RWlSTThRNVA1YWVhMlNwVzJqVDJtQWFkSm1tUXI3Y2FkNllJNmF5cV94WkFvMnZpZWd3aHItdGo3dXpoaGpqU0dNS2pvT1FENFBteQ?oc=5",
-      "source": "SBS Biz",
-      "date": "Mon, 14 Dec 2026 19:15:00 GMT"
-    },
-    {
-      "title": "중국이 다시 쓰는 글로벌 원자재 지형도",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vSVcxbVNPR3dOOE92RXhjRHAwX01CeWhTTjVDSDIzY1ExRDlfRDc4MDlrQk9WYk9EM0l5T1laNGZtODNUaTcxSGc4b2Fsb1N3SWcxc2hCUzZNUQ?oc=5",
-      "source": "네이버페이 머니스토리",
-      "date": "Mon, 14 Dec 2026 17:40:32 GMT"
-    },
-    {
-      "title": "[속보] 시진핑 \"중국 경제 모델 세계에 유익\"…中 과잉생산 비판 반박",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lQkFRaDItVEJrdnhmdUNHUFppZFl5UzlmWXY5SVVNOWZpeHNoanNJRVUtSm50NkpYRDJySXRobExad1QyU1lPX0UxMkZQNmp0bTVlcmwxY20yWHFVZHNZdNIBeEFVX3lxTE16VEk2WmVubmlCS09JUVdrYldxTFh3M2p1Q0NHcHNsVUNkbzVWQjN3OUIxdnN2a25ORlNuaVhHUWVGSHpGdTN5cG5RUnpxaVZxdTlwTUszYk92VnUxQU1ydVpaeE8xemhTcVJuU0VpTjVvNGVUcmFuRg?oc=5",
-      "source": "뉴시스",
-      "date": "Mon, 14 Dec 2026 16:46:38 GMT"
+      "title": "[AI MY 뉴스] 15일 중국증시 '美 기술주 조정 속 中 경기회복 시험대…G20도 변수'",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5YSTJiYkpsTXVzYkZ0Q3VBUVZmTDVPNU1XQjdWWjVQY2JrMDZGdko4UTBES2JNTC1tVzlmM2RkcGFja0NxRUJGQjhTVkJWSFRYOFFMMUVLSHpLUUxU?oc=5",
+      "source": "뉴스핌",
+      "date": "Tue, 15 Dec 2026 00:49:00 GMT"
     },
     {
       "title": "[이심기 칼럼] 보호주의로는 중국을 이길 수 없다",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xOUEtbDRwaThIWmk1QXJsTVlvMDFwdzNQU21ENXhieDI2U0RWUVp4dHQtVG1aSjBuSE5pRmRoY2tTWVRieG5zMjUxYWt5d1hLLUZCX1VMTzNVQQ?oc=5",
       "source": "한국경제",
       "date": "Mon, 14 Dec 2026 08:59:18 GMT"
-    },
-    {
-      "title": "[AI MY 뉴스] 14일 중국증시 '미중 정상 회동·中 경제지표 촉각…AI 반도체주 시험대'",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9nbzF5LUJhN0tFTUNPQ0R2R1hVMUhZcGN5azFKZzdtY0tBZXRjRGo2SGlhY3pWb2tWR0UxS3JJM1NmenhsVENnSnNxSVVpc3JNRmZvYk1BMF82Y1dG?oc=5",
-      "source": "뉴스핌",
-      "date": "Sun, 13 Dec 2026 22:09:00 GMT"
     }
   ]
 }
