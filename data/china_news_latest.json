@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-12-16T10:10:07+09:00",
+  "run_at_kst": "2026-12-16T14:10:06+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
@@ -13,15 +13,15 @@
     },
     {
       "title": "미중 담판 앞둔 시진핑…다자 경제외교로 탈중국 견제",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9mTDBJMXNLem1EbTN1MEJtR3c2SUZiZm9pOFozWnVZcndia1ZuOUFCQ2c0YW4zZHh6cnBpQWhvc3VITW00ZWw1MG9FcmVPUlVsX2xyelJBY0dmbEVIam1RVXRmQnZCWEdXVzZ5aWdadWZIaWpL?oc=5",
+      "source": "연합뉴스 한민족센터",
+      "date": "Tue, 15 Dec 2026 12:16:31 GMT"
+    },
+    {
+      "title": "미중 담판 앞둔 시진핑…다자 경제외교로 탈중국 견제",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ydExfWkp3YzVPYUJLY0dsT0lvcDNXMGE5VWhzbGltXzFWZ3lMOVI3VWRBQmxUU0hpUU43c0VKZzBPbDYyeTZDWW5KQjR2SkNSQVlpY2ZXLVlFWExFZXBiSElSZXZ5M28?oc=5",
       "source": "연합뉴스TV",
       "date": "Tue, 15 Dec 2026 12:16:00 GMT"
-    },
-    {
-      "title": "일본 경제계, 내년 3월 중국 방문 추진...200명 규모 참가자 모집",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xc1NLLW4wZzc1YkxBTHBzb0hWZWxKRVpKc19VSXRzYldVNEZxRklPRjI5MDNTTmRoZ0JRYTFFUWVUSVZ2NkJoTVBBaGtZUjlfNVNhLVBMQVBZUFhsbVNNMmxpbmw?oc=5",
-      "source": "www.ppss.kr",
-      "date": "Tue, 15 Dec 2026 09:42:06 GMT"
     },
     {
       "title": "[중국증시-마감] 경제지표 실망감에 약세",
@@ -36,10 +36,10 @@
       "date": "Tue, 15 Dec 2026 06:15:30 GMT"
     },
     {
-      "title": "중국의 경제성장 정책의 변화와 영향",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE01S2NVTjBuYUhBMmUtZU9rSTg1UXFkaWNWRVdDVUpHUTBqT2tUTzBLTXlSeDN1X01wTFlEeWIwWHNmWjVnaTUzWHZtWm5ET3NYeFB2d3lmSDRYQVpWWWRmQVVZRG5YZGdSZjQw?oc=5",
-      "source": "KDI 경제교육정보센터",
-      "date": "Tue, 15 Dec 2026 05:04:41 GMT"
+      "title": "[인문자의 G20 이야기 ① | 인간.문화.자연] 중국에는 레드카펫, 동맹에는 청구서",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lc25FM1ZkbmFLNWZBRG1rNWlBTFRIYTctYTB0dUR6Q0dELXhROENtS3YwNERLZGlPQS1BYk56RmFORnRyOWE2SlBLZTdCcTQ0Ql91SkE5cEVsd9IBWEFVX3lxTE5iUEZ1RFlObWpVUVc5RHBfZzFIS0pUak9MZmxzcHpGN1JJb2RZNnZNZlpnWUN4bmthZ1JHd3dRLW50VVV0SHNfOWpqdjJVc0tCZUpFSnFScWE?oc=5",
+      "source": "아주경제",
+      "date": "Tue, 15 Dec 2026 05:42:23 GMT"
     },
     {
       "title": "중국 정부 \"올해 경제성장률 4.6%\"⋯1인당 GDP 2000만원 시대 진입",
@@ -54,18 +54,6 @@
       "date": "Tue, 15 Dec 2026 03:41:00 GMT"
     },
     {
-      "title": "“수출은 좋은데” 중국 소비·투자 부진 심화…경기 부양책 언제",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQd1lSVkRtcWtydWF2bDlRSHkzZURsVTFLX0szb19lZUlfZ00wdlVzNGdGdzd5eFlYUEhxRWg2MnFCZFNiOWZOQ3NtVk5EcjFlY053dlBwbjRnLTNnbmQtTnZucDZvajVJUHpmYWlaRUVDVktEWU84blVXN2l6MjdZOQ?oc=5",
-      "source": "이데일리",
-      "date": "Tue, 15 Dec 2026 02:46:38 GMT"
-    },
-    {
-      "title": "중국 나아지지 않은 내수침체...11월 내수 0.5% 그쳐",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ubjB2TmxFRE1LQ3lvVktqaEJTQmtLNnBrWlpDN2JnVGU4RGNwZ2Q1eFA3QTgtUDZEQnFlTmxZYm9razQ4cy1FMHo5WG1BZU5DaTd5aE9VQXpEd9IBWEFVX3lxTE43TUptbzZhNEx6MXczaDEycmdvbUNWZFBLNVdnMXl2dWlnb2VmakxXalBvSXpfXzJtM2E4RnNJMVh5V0hqLVdZV0h5UG5IMTBBMEJUSFBBa2U?oc=5",
-      "source": "아주경제",
-      "date": "Tue, 15 Dec 2026 02:34:22 GMT"
-    },
-    {
       "title": "[AI MY 뉴스] 15일 중국증시 '美 기술주 조정 속 中 경기회복 시험대…G20도 변수'",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5YSTJiYkpsTXVzYkZ0Q3VBUVZmTDVPNU1XQjdWWjVQY2JrMDZGdko4UTBES2JNTC1tVzlmM2RkcGFja0NxRUJGQjhTVkJWSFRYOFFMMUVLSHpLUUxU?oc=5",
       "source": "뉴스핌",
@@ -76,6 +64,18 @@
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xOUEtbDRwaThIWmk1QXJsTVlvMDFwdzNQU21ENXhieDI2U0RWUVp4dHQtVG1aSjBuSE5pRmRoY2tTWVRieG5zMjUxYWt5d1hLLUZCX1VMTzNVQQ?oc=5",
       "source": "한국경제",
       "date": "Mon, 14 Dec 2026 08:59:18 GMT"
+    },
+    {
+      "title": "AI 수출은 뛰는데 소비는 멈춰…중국 경제에 짙어지는 ‘K자형 양극화’",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBGUjlXLWZBOGpBbWxVangxZC1LeDg5bExSVFZuUlBqdWc5dF83bWQwVWVyMnRLcjZESEJwU0hVY1pKcjMwREVjUnJqWGtlSnY4dUNJUg?oc=5",
+      "source": ":: 위즈경제 ::",
+      "date": "Fri, 11 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "고빈도 단어로 살펴보는 2026년 중국 경제의 활력",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpaFpONG5GYWZXR05MZ21UTXBvWnlDX1EtT044SmlkU2JRVEtoZjJTVU83LWFEQ08yZlpzb21TOHhXOWdYOURBV3V2RkhXTFpwaVIyVW44OFVORmV6T0didDJDTDdaTjNvS1E?oc=5",
+      "source": "인민망 한국어판",
+      "date": "Fri, 11 Dec 2026 06:54:04 GMT"
     }
   ]
 }
