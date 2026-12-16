@@ -1,10 +1,16 @@
 {
-  "run_at_kst": "2026-12-16T20:10:12+09:00",
+  "run_at_kst": "2026-12-17T07:20:06+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
+    {
+      "title": "[포토뉴스] 중국 경제사절단 대구 FC 방문",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5FVEpBRlRiaGYtQTJFbEI4QzF3Y19OQXJGLWZ5aktHTUFqVkdvaGxQWUFZWmxZdTN6NDg2Y0NmcEpVeGc5X2NkVExJdEkzSzhRNm1fZXdnNXhrRjlod180TjNGeEZKZUZR?oc=5",
+      "source": "대구일보",
+      "date": "Wed, 16 Dec 2026 09:17:12 GMT"
+    },
     {
       "title": "[글로벌★피플] 리창 중국 총리, 시진핑의 측근에서 경제 사령탑으로",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YR1RFbjl3WE8yYkFqUmdwRmo3WHZ1UTk1MGlJWWVWRl8zMVhOX3oxQU83d3pWdTB6NDZSQVZYWkp6WVhVWldmdHp0S3VUaUNta1R4bVYwdFd2cU1VbXBHcWcxQjlNckJMVmxuQ2930gFyQVVfeXFMUEpOMzQzaWtyREtRM2RpNktJMnZzb3JyV1M5N0RYNG5ETFFXQWltQVJiT0hUd0FJYjZkZUlVYUZoZXo3emFXcjNydjBpYkpzRGtiTm4wNzVLN09GSGlyRndVdm16UTA0X09VZmI0MDQ5WHh3?oc=5",
@@ -25,7 +31,7 @@
     },
     {
       "title": "[2026 中 경제 결산] 키워드는 파산, 거의 일상",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kd1ZJM1BwT3BXNXlzUEtjVmxpVDRFbjh3Y19VT244aG1wUy03dkpwV25KN09Ub29qdV9XQVNnZkJNQUN6VmNtT1p3UE4wN3hZQTVTd3pFbWU1VmNJUkN0azJRWnliazdBUlUtUg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wR3JhdEpqX2x3M3Nna2ZIa3ZCMGE5bDVDTlR3V2Q5dm9CQ1BGRmczWDhRMW5icURZTm9YTmQwenBJTkl2bWZCbllKUzl0SkZnbFBNbFZWZlpsY3QyNHBxd2ZkU2Y5UmFJbjFZa1FR?oc=5",
       "source": "아시아투데이",
       "date": "Wed, 16 Dec 2026 05:53:55 GMT"
     },
@@ -42,22 +48,10 @@
       "date": "Tue, 15 Dec 2026 15:12:00 GMT"
     },
     {
-      "title": "미중 담판 앞둔 시진핑…다자 경제외교로 탈중국 견제",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ydExfWkp3YzVPYUJLY0dsT0lvcDNXMGE5VWhzbGltXzFWZ3lMOVI3VWRBQmxUU0hpUU43c0VKZzBPbDYyeTZDWW5KQjR2SkNSQVlpY2ZXLVlFWExFZXBiSElSZXZ5M28?oc=5",
-      "source": "연합뉴스TV",
-      "date": "Tue, 15 Dec 2026 12:16:00 GMT"
-    },
-    {
-      "title": "일본 경제계, 내년 3월 중국 방문 추진...200명 규모 참가자 모집",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xc1NLLW4wZzc1YkxBTHBzb0hWZWxKRVpKc19VSXRzYldVNEZxRklPRjI5MDNTTmRoZ0JRYTFFUWVUSVZ2NkJoTVBBaGtZUjlfNVNhLVBMQVBZUFhsbVNNMmxpbmw?oc=5",
-      "source": "www.ppss.kr",
-      "date": "Tue, 15 Dec 2026 09:42:06 GMT"
-    },
-    {
-      "title": "[중국증시-마감] 경제지표 실망감에 약세",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zcEFWdVdfVllhNlNVQW1wRFNRT0lOSzZaNGszYW81alYweC1wTWNCU3RUOXZub1c4ekZNd1AteTkySjdxdUhZVm1EUkhrLThkbWNqUk9EYkVranh1cE12dUZhVlg3Ul9LT0tfYV9WLWY?oc=5",
-      "source": "연합인포맥스",
-      "date": "Tue, 15 Dec 2026 09:34:28 GMT"
+      "title": "이번엔 성사될까…日 경제계, 연초 취소됐던 중국방문 다시 추진",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wNDN5N0FRaFNSUDlDelRxSXJOUDdhN0NnU3JBb3d1dHduT2hzc1N3RVcwU1RDV2VybHR4Ri1mNkRoYk5xbWkyY0dUeHRIWk1qWFZ2dEs1ZjlYWEXSAWBBVV95cUxNVDZ0bmxESGtraG5PZk9Yay1FVlAtREV5RG5JNDhwS0pTZm9rN044T2x3aTZNUzktZ2FfNXNlRzZTYXlZUkRLV2tUMTRiZ196MkdUanBTZTJOYk56TUhDdFg?oc=5",
+      "source": "연합뉴스",
+      "date": "Tue, 15 Dec 2026 06:15:30 GMT"
     },
     {
       "title": "중국 당국 “올해 경제성장률 4.6% 전망…당대회 앞두고 성장 유지 중요”",
@@ -76,6 +70,12 @@
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xOUEtbDRwaThIWmk1QXJsTVlvMDFwdzNQU21ENXhieDI2U0RWUVp4dHQtVG1aSjBuSE5pRmRoY2tTWVRieG5zMjUxYWt5d1hLLUZCX1VMTzNVQQ?oc=5",
       "source": "한국경제",
       "date": "Mon, 14 Dec 2026 08:59:18 GMT"
+    },
+    {
+      "title": "AI 수출은 뛰는데 소비는 멈춰…중국 경제에 짙어지는 ‘K자형 양극화’",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBGUjlXLWZBOGpBbWxVangxZC1LeDg5bExSVFZuUlBqdWc5dF83bWQwVWVyMnRLcjZESEJwU0hVY1pKcjMwREVjUnJqWGtlSnY4dUNJUg?oc=5",
+      "source": ":: 위즈경제 ::",
+      "date": "Fri, 11 Dec 2026 08:00:00 GMT"
     }
   ]
 }
