@@ -1,21 +1,27 @@
 {
-  "run_at_kst": "2026-12-17T10:10:08+09:00",
+  "run_at_kst": "2026-12-17T14:10:18+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
     {
-      "title": "[국제 이슈] 미·유럽, 중국 의존 줄인다지만…세계 경제는 오히려 '리스크 재확대'",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBhQ3J3UWpVTkRmR2E3aUtiRlJxekQ5MGtPcVpqSElrSlNfc1Q0MjFpdUg4NXBRTXFiSW85S3VGUWItRW1keHU3N1Z4VjVhQ2loRFFXRjNVYzN4bU0xX1lDQnZHRFZoSmRSNXpWMlZpQQ?oc=5",
-      "source": "프리진뉴스",
-      "date": "Wed, 16 Dec 2026 22:16:16 GMT"
+      "title": "상하이·타이베이포럼, 우여곡절 끝 개최…내년도 '험로' 가능성",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aLUI0ODRWREw2bTJRQmdvSHprMTNYU1VHbzBJd1JIRWczLXBXTE1NbXNLbHQ1MG5MSHE3WWFWZHMtNHpGWU9oai1vRE1VYVdYNm9SYzVDTzg0NUHSAWBBVV95cUxPS0pBM0dYNGZLSTJ3MUgxWTBkaXZHajZfbFgtNkFQUGllcjMtMUo0Q0JHNy1HU00ybFFBMFFmcU1HbHJnOVBBemh0RG9tbUp6SGQ2WGNjVnh5c240azlMRU4?oc=5",
+      "source": "연합뉴스",
+      "date": "Thu, 17 Dec 2026 04:42:15 GMT"
     },
     {
-      "title": "중국 내수 침체의 구조적 뿌리 — 여가·문화 옥죄기가 소비 심리를 꺾었다",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1IUXBnNW01N0ZySmhoMU95c2hnaGVYTXJETC1RTFhpYWxvSjJwbzJRZUxDcUphUXBjdVdFN0Qya1ZTVDAxVl8xbGhzcUktNHJuRHhV?oc=5",
-      "source": "유스연합",
-      "date": "Wed, 16 Dec 2026 20:10:03 GMT"
+      "title": "[기획·경제] 상하이GM, 중국서 개발·생산한 뷰익 '엘렉트라 E7' 1천여 대 한국 수출",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1NSWxlbmIxeDdRMVJ4MndPSHRPbHJxYmdWdnA0Yklla2xIT2YtNWtHRWpfSTFnZ1JrY0NCaDFFZk5oRUROV201V291TGdsRnVzQzF1RmxoS1FDckVpU2ppd0ZtcXhqYnlYaUJJ?oc=5",
+      "source": "서울뉴스통신",
+      "date": "Thu, 17 Dec 2026 02:07:35 GMT"
+    },
+    {
+      "title": "[국제 이슈] 미·유럽, 중국 의존 줄인다지만…세계 경제는 오히려 '리스크 재확대'",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4VmpMQng1VlJoQ3loT2tOWF91b250Zkw0a3d6QUtBS2JkQ0szT3ZWYlFaYXFZZE5IRzBwZkJaRUhrLUZPZTI4UFc2VXRVVHJPWmJ4RFBfb0VNckpxTGRyVW4tYk1EUVJvVE1Mbw?oc=5",
+      "source": "프리진경제",
+      "date": "Wed, 16 Dec 2026 22:05:30 GMT"
     },
     {
       "title": "프리즘｜중국 따돌린 美 AI, 이제는 질주가 두렵다",
@@ -36,24 +42,6 @@
       "date": "Wed, 16 Dec 2026 09:17:12 GMT"
     },
     {
-      "title": "[글로벌★피플] 리창 중국 총리, 시진핑의 측근에서 경제 사령탑으로",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YR1RFbjl3WE8yYkFqUmdwRmo3WHZ1UTk1MGlJWWVWRl8zMVhOX3oxQU83d3pWdTB6NDZSQVZYWkp6WVhVWldmdHp0S3VUaUNta1R4bVYwdFd2cU1VbXBHcWcxQjlNckJMVmxuQ2930gFyQVVfeXFMUEpOMzQzaWtyREtRM2RpNktJMnZzb3JyV1M5N0RYNG5ETFFXQWltQVJiT0hUd0FJYjZkZUlVYUZoZXo3emFXcjNydjBpYkpzRGtiTm4wNzVLN09GSGlyRndVdm16UTA0X09VZmI0MDQ5WHh3?oc=5",
-      "source": "시선뉴스",
-      "date": "Wed, 16 Dec 2026 07:58:00 GMT"
-    },
-    {
-      "title": "'중국 경기침체' 공포 11년 만에 귀환…BofA 위험목록에",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc2lNSGFaZGxyNF9zMVl6UVpNanpvOUdwN2R2SldLRFRlaWJFajRxdFJxalZWUEZrOW1nenZOZThFSlpsQTVTWGdQa0Rxdll4X2Z5SzhZa3ZyOWJCX29aY1ZpRElVeXM5VHI0RTFaZEJJNmdWczh6UWlVNEF4cE42TQ?oc=5",
-      "source": "이데일리",
-      "date": "Wed, 16 Dec 2026 07:23:35 GMT"
-    },
-    {
-      "title": "[2026 中 경제 결산] 키워드는 파산, 거의 일상",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wR3JhdEpqX2x3M3Nna2ZIa3ZCMGE5bDVDTlR3V2Q5dm9CQ1BGRmczWDhRMW5icURZTm9YTmQwenBJTkl2bWZCbllKUzl0SkZnbFBNbFZWZlpsY3QyNHBxd2ZkU2Y5UmFJbjFZa1FR?oc=5",
-      "source": "아시아투데이",
-      "date": "Wed, 16 Dec 2026 05:53:55 GMT"
-    },
-    {
       "title": "[글로벌+] G20 미국으로 향한 중국, '무역 휴전' 연장?…내부적 경제 고민 깊은 중국",
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9CdDRqTFpaUUgyQnN5blR6RmhjMk14Q1prUFRzczlDN1l4SjE0RDlCUEJzcWwzb25Zczh0MHdqZWhKUEZRRVVOMHVRdDU?oc=5",
       "source": "대구MBC",
@@ -66,6 +54,12 @@
       "date": "Tue, 15 Dec 2026 15:12:00 GMT"
     },
     {
+      "title": "[중국증시-마감] 경제지표 실망감에 약세",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zcEFWdVdfVllhNlNVQW1wRFNRT0lOSzZaNGszYW81alYweC1wTWNCU3RUOXZub1c4ekZNd1AteTkySjdxdUhZVm1EUkhrLThkbWNqUk9EYkVranh1cE12dUZhVlg3Ul9LT0tfYV9WLWY?oc=5",
+      "source": "연합인포맥스",
+      "date": "Tue, 15 Dec 2026 09:34:28 GMT"
+    },
+    {
       "title": "중국발 디플레이션, 한국 수출 가격까지 흔든다",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92dVNoNWdBenF2YWw4YmVDcC1IeGx2ZWY5aXQwUnlDWkRUSzB4OFcwRWN6OVNBTzBmSUY5TjlsWVkyWmdGUHBDZmY1NDBZbVBXQTFMQg?oc=5",
       "source": ":: 위즈경제 ::",
@@ -76,6 +70,12 @@
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ISEstZjR6T1paOFdaWmJvWjhlOWY5WlBpRHcxZUNjalZibmxGbDBtTEh0aEdjc0VsbWdjLVMwazR5dWd0aFJIVExDMDB0cTNlTnhaREh2d2RQNnhXeEpKVGZPVUY2bGt1TU50LVp0VVo?oc=5",
       "source": "위키리크스한국",
       "date": "Mon, 14 Dec 2026 21:02:00 GMT"
+    },
+    {
+      "title": "[이슈&한반도] 김정은은 중국·경제단은 러시아…“실리 극대화” 외",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaOWViTjdIdFN0YW9oNUs5WFdFclhzSkZTRXEtOHhrVEcxZ05td0RoWVlHSHp0Z1ZmZW1kbmhzTFFhY0wxbkMzTF9fbmtsM0Z5V0NwNzdoZEZKNEk?oc=5",
+      "source": "KBS 뉴스",
+      "date": "Fri, 11 Dec 2026 22:51:00 GMT"
     }
   ]
 }
