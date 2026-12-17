@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-12-17T10:10:08+09:00",
+  "run_at_kst": "2026-12-17T20:10:09+09:00",
   "schema_version": "1.0",
   "sources": [
     "mining.com",
@@ -7,6 +7,36 @@
   ],
   "count": 14,
   "items": [
+    {
+      "title": "China’s Carbon Emissions Set for First Drop in a Decade as Oil Demand Slumps",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Chinas-Carbon-Emissions-Set-for-First-Drop-in-a-Decade-as-Oil-Demand-Slumps.html",
+      "source": "OilPrice",
+      "date": "Thu, 17 Dec 2026 05:00:00 -0600"
+    },
+    {
+      "title": "Soaring LNG Prices Push Global Coal Demand Toward Another Record High",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Soaring-LNG-Prices-Push-Global-Coal-Demand-Toward-Another-Record-High.html",
+      "source": "OilPrice",
+      "date": "Thu, 17 Dec 2026 03:45:00 -0600"
+    },
+    {
+      "title": "U.S. LNG Attracts Another Japanese Energy Giant",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/US-LNG-Attracts-Another-Japanese-Energy-Giant.html",
+      "source": "OilPrice",
+      "date": "Thu, 17 Dec 2026 02:30:00 -0600"
+    },
+    {
+      "title": "India’s Reliance Joins $7.5 Billion Oil Project in Venezuela",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Indias-Reliance-Joins-75-Billion-Oil-Project-in-Venezuela.html",
+      "source": "OilPrice",
+      "date": "Thu, 17 Dec 2026 01:30:00 -0600"
+    },
+    {
+      "title": "Oil Prices Rise as Tanker Attacks Overshadow Glut Fears",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Tanker-Attacks-Overshadow-Glut-Fears.html",
+      "source": "OilPrice",
+      "date": "Wed, 16 Dec 2026 23:40:00 -0600"
+    },
     {
       "title": "Doubling Oil Exports Could Add 837,000 Jobs and Boost Canada’s GDP by 7.3%",
       "link": "https://oilprice.com/Energy/Crude-Oil/Doubling-Oil-Exports-Could-Add-837000-Jobs-and-Boost-Canadas-GDP-by-73.html",
@@ -32,12 +62,6 @@
       "date": "Wed, 16 Dec 2026 23:48:23 +0000"
     },
     {
-      "title": "Oil Glut Forecasts Face a Major Wild Card in 2027",
-      "link": "https://oilprice.com/Energy/Crude-Oil/Oil-Glut-Forecasts-Face-a-Major-Wild-Card-in-2027.html",
-      "source": "OilPrice",
-      "date": "Wed, 16 Dec 2026 17:00:00 -0600"
-    },
-    {
       "title": "Pentagon backs US coal-to-graphite technology commercialization with $13 million",
       "link": "https://www.mining.com/pentagon-backs-us-coal-to-graphite-technology-commercialization-with-13-million/",
       "source": "mining.com",
@@ -48,24 +72,6 @@
       "link": "https://www.mining.com/millennial-potash-advances-gabon-project-with-government-backing/",
       "source": "mining.com",
       "date": "Wed, 16 Dec 2026 21:23:26 +0000"
-    },
-    {
-      "title": "Oman Pitches AI Investors Cheap Power Outside Hormuz",
-      "link": "https://oilprice.com/Energy/Natural-Gas/Oman-Pitches-AI-Investors-Cheap-Power-Outside-Hormuz.html",
-      "source": "OilPrice",
-      "date": "Wed, 16 Dec 2026 14:00:00 -0600"
-    },
-    {
-      "title": "Oil Jumps as Drones Hit Tankers Off Iraq for a Second Day",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Jumps-as-Drones-Hit-Tankers-Off-Iraq-for-a-Second-Day.html",
-      "source": "OilPrice",
-      "date": "Wed, 16 Dec 2026 14:00:00 -0600"
-    },
-    {
-      "title": "China’s $40 Billion Push Into Central Asia Reaches Outer Space",
-      "link": "https://oilprice.com/Geopolitics/Asia/Chinas-40-Billion-Push-Into-Central-Asia-Reaches-Outer-Space.html",
-      "source": "OilPrice",
-      "date": "Wed, 16 Dec 2026 13:00:00 -0600"
     },
     {
       "title": "Op-Ed: Copper miners risk overpaying in the race for growth",
@@ -84,12 +90,6 @@
       "link": "https://www.mining.com/charts-what-is-left-of-the-2026-mining-rally-in-2027/",
       "source": "mining.com",
       "date": "Wed, 16 Dec 2026 17:50:06 +0000"
-    },
-    {
-      "title": "Dallas Fed: America's Oil Patch Is No Longer Chasing Higher Prices",
-      "link": "https://oilprice.com/Energy/Crude-Oil/Americas-Oil-Patch-Is-No-Longer-Chasing-Higher-Prices.html",
-      "source": "OilPrice",
-      "date": "Wed, 16 Dec 2026 11:35:00 -0600"
     }
   ]
 }
