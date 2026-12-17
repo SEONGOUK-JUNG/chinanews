@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-12-17T07:20:06+09:00",
+  "run_at_kst": "2026-12-17T10:10:08+09:00",
   "schema_version": "1.0",
   "sources": [
     "mining.com",
@@ -8,16 +8,46 @@
   "count": 14,
   "items": [
     {
+      "title": "Doubling Oil Exports Could Add 837,000 Jobs and Boost Canada’s GDP by 7.3%",
+      "link": "https://oilprice.com/Energy/Crude-Oil/Doubling-Oil-Exports-Could-Add-837000-Jobs-and-Boost-Canadas-GDP-by-73.html",
+      "source": "OilPrice",
+      "date": "Wed, 16 Dec 2026 19:00:00 -0600"
+    },
+    {
+      "title": "Six Weeks That Will Decide Namibia's Oil Future",
+      "link": "https://oilprice.com/Energy/Crude-Oil/Six-Weeks-That-Will-Decide-Namibias-Oil-Future.html",
+      "source": "OilPrice",
+      "date": "Wed, 16 Dec 2026 18:00:00 -0600"
+    },
+    {
+      "title": "Why China’s $4bn Push Into the World’s Largest Gas Field Isn’t Paying Off",
+      "link": "https://oilprice.com/Energy/Natural-Gas/Why-Chinas-4bn-Push-Into-the-Worlds-Largest-Gas-Field-Isnt-Paying-Off.html",
+      "source": "OilPrice",
+      "date": "Wed, 16 Dec 2026 18:00:00 -0600"
+    },
+    {
+      "title": "Ivanhoe Electric hits more high-grade copper-gold-silver at Arizona project",
+      "link": "https://www.mining.com/ivanhoe-electric-hits-more-high-grade-copper-gold-silver-at-arizona-project/",
+      "source": "mining.com",
+      "date": "Wed, 16 Dec 2026 23:48:23 +0000"
+    },
+    {
+      "title": "Oil Glut Forecasts Face a Major Wild Card in 2027",
+      "link": "https://oilprice.com/Energy/Crude-Oil/Oil-Glut-Forecasts-Face-a-Major-Wild-Card-in-2027.html",
+      "source": "OilPrice",
+      "date": "Wed, 16 Dec 2026 17:00:00 -0600"
+    },
+    {
+      "title": "Pentagon backs US coal-to-graphite technology commercialization with $13 million",
+      "link": "https://www.mining.com/pentagon-backs-us-coal-to-graphite-technology-commercialization-with-13-million/",
+      "source": "mining.com",
+      "date": "Wed, 16 Dec 2026 22:41:10 +0000"
+    },
+    {
       "title": "Millennial Potash advances Gabon project with government backing",
       "link": "https://www.mining.com/millennial-potash-advances-gabon-project-with-government-backing/",
       "source": "mining.com",
       "date": "Wed, 16 Dec 2026 21:23:26 +0000"
-    },
-    {
-      "title": "New Zealand seeks extradition over 2010 coal mine blast that killed 29",
-      "link": "https://www.mining.com/new-zealand-seeks-extradition-over-2010-coal-mine-blast-that-killed-29-2/",
-      "source": "mining.com",
-      "date": "Wed, 16 Dec 2026 21:02:10 +0000"
     },
     {
       "title": "Oman Pitches AI Investors Cheap Power Outside Hormuz",
@@ -60,36 +90,6 @@
       "link": "https://oilprice.com/Energy/Crude-Oil/Americas-Oil-Patch-Is-No-Longer-Chasing-Higher-Prices.html",
       "source": "OilPrice",
       "date": "Wed, 16 Dec 2026 11:35:00 -0600"
-    },
-    {
-      "title": "Iron Ore Hits a Four-Year Low With a Bigger Surplus Coming in 2027",
-      "link": "https://oilprice.com/Metals/Commodities/Iron-Ore-Hits-a-Four-Year-Low-With-a-Bigger-Surplus-Coming-in-2027.html",
-      "source": "OilPrice",
-      "date": "Wed, 16 Dec 2026 11:30:00 -0600"
-    },
-    {
-      "title": "Argentina's Shale Boom Leaves Its Refineries Short of Heavy Crude",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Argentinas-Shale-Boom-Leaves-Its-Refineries-Short-of-Heavy-Crude.html",
-      "source": "OilPrice",
-      "date": "Wed, 16 Dec 2026 11:30:00 -0600"
-    },
-    {
-      "title": "G20 Summit Exposes Deep Divisions Between Trump and Europe Over Russia",
-      "link": "https://oilprice.com/Geopolitics/Europe/G20-Summit-Exposes-Deep-Divisions-Between-Trump-and-Europe-Over-Russia.html",
-      "source": "OilPrice",
-      "date": "Wed, 16 Dec 2026 11:00:00 -0600"
-    },
-    {
-      "title": "Canadian Oil and Gas M&A Hits Highest Level Since 2014",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Canadian-Oil-and-Gas-MA-Hits-Highest-Level-Since-2014.html",
-      "source": "OilPrice",
-      "date": "Wed, 16 Dec 2026 10:30:00 -0600"
-    },
-    {
-      "title": "Zimbabwe weighs delay to lithium export ban",
-      "link": "https://www.mining.com/zimbabwe-weighs-delay-to-lithium-export-ban/",
-      "source": "mining.com",
-      "date": "Wed, 16 Dec 2026 15:02:08 +0000"
     }
   ]
 }
