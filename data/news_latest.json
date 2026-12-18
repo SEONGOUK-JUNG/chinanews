@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-12-18T10:10:07+09:00",
+  "run_at_kst": "2026-12-18T20:10:08+09:00",
   "schema_version": "1.0",
   "sources": [
     "mining.com",
@@ -7,6 +7,30 @@
   ],
   "count": 14,
   "items": [
+    {
+      "title": "South Korea Approves Another $7.6 Billion for Massive Texas Gas Power Plant",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/South-Korea-Approves-Another-76-Billion-for-Massive-Texas-Gas-Power-Plant.html",
+      "source": "OilPrice",
+      "date": "Fri, 18 Dec 2026 04:00:00 -0600"
+    },
+    {
+      "title": "Goldman Sachs Warns of Prolonged Pain for Oil Shippers",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Warns-of-Prolonged-Pain-for-Oil-Shippers.html",
+      "source": "OilPrice",
+      "date": "Fri, 18 Dec 2026 02:30:00 -0600"
+    },
+    {
+      "title": "Why Oil Prices Could Remain Stubbornly High in 2027",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Why-Oil-Prices-Could-Remain-Stubbornly-High-in-2027.html",
+      "source": "OilPrice",
+      "date": "Fri, 18 Dec 2026 01:30:00 -0600"
+    },
+    {
+      "title": "Oil Prices Set for 5% Weekly Gain as Iran Escalates Tanker Attacks",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Set-for-5-Weekly-Gain-as-Iran-Escalates-Tanker-Attacks.html",
+      "source": "OilPrice",
+      "date": "Thu, 17 Dec 2026 23:50:00 -0600"
+    },
     {
       "title": "Oil's Wildest Trading Days of 2026",
       "link": "https://oilprice.com/Energy/Crude-Oil/Oils-Wildest-Trading-Days-of-2026.html",
@@ -44,40 +68,16 @@
       "date": "Thu, 17 Dec 2026 21:00:00 +0000"
     },
     {
-      "title": "Asia Set to Drive Coal Consumption to Record High in 2027",
-      "link": "https://oilprice.com/Energy/Coal/Asia-Set-to-Drive-Coal-Consumption-to-Record-High-in-2027.html",
-      "source": "OilPrice",
-      "date": "Thu, 17 Dec 2026 15:00:00 -0600"
-    },
-    {
       "title": "Arca lands $84 million carbon removal deal to turn Quebec mine waste into climate solution",
       "link": "https://www.mining.com/arca-lands-84-million-carbon-removal-deal-to-turn-quebec-mine-waste-into-climate-solution/",
       "source": "mining.com",
       "date": "Thu, 17 Dec 2026 20:54:33 +0000"
     },
     {
-      "title": "France’s €84 Billion Nuclear Bet Comes With a Catch",
-      "link": "https://oilprice.com/Alternative-Energy/Nuclear-Power/Frances-84-Billion-Nuclear-Bet-Comes-With-a-Catch.html",
-      "source": "OilPrice",
-      "date": "Thu, 17 Dec 2026 14:00:00 -0600"
-    },
-    {
-      "title": "Russia’s Refineries Run at Half Capacity as Fuel Shortages Deepen",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Refineries-Run-at-Half-Capacity-as-Fuel-Shortages-Deepen.html",
-      "source": "OilPrice",
-      "date": "Thu, 17 Dec 2026 14:00:00 -0600"
-    },
-    {
       "title": "Mining Americas boosts Gold Rock resource 17%",
       "link": "https://www.mining.com/mining-americas-boosts-gold-rock-resource-17-2/",
       "source": "mining.com",
       "date": "Thu, 17 Dec 2026 19:01:00 +0000"
-    },
-    {
-      "title": "U.S. Nuclear Technology Gains Ground in Central Asia",
-      "link": "https://oilprice.com/Alternative-Energy/Nuclear-Power/US-Nuclear-Technology-Gains-Ground-in-Central-Asia.html",
-      "source": "OilPrice",
-      "date": "Thu, 17 Dec 2026 13:00:00 -0600"
     },
     {
       "title": "Ivanhoe shares rebound with copper price despite Congo order to scrap Kamoa-Kakula tender",
