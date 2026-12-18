@@ -1,15 +1,39 @@
 {
-  "run_at_kst": "2026-12-18T07:20:05+09:00",
+  "run_at_kst": "2026-12-18T10:10:07+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
     {
+      "title": "中, 일본·대만 경제협력 협정에 반발...일본에 항의",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zbHgyQkQzRm9iZm1GaFVrOVBVZWZsZTJ6TXV2cHBTWllOUFFDaFlqakRNSEE0NjdGSFZKMEt3Wk1vNTJRQlVsM3B3TU1HVzZ5S2FoZ0ludjFYYTZS?oc=5",
+      "source": "뉴스핌",
+      "date": "Thu, 17 Dec 2026 23:42:00 GMT"
+    },
+    {
+      "title": "\"AI는 축복이자 저주\"…2027년 세계 경제의 위험은",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1vUnJUVFVCTlM3UzFPcTlfQUhNTmh3S2tWR0J4TjVlcUstdDc1MEZZZXlfLTVlY1FiRlR3OEFvaUVvdGs0OTc2eWN3SmhCdkl3RkZkOVByblNQamk4dl9fWWdjaFM1WUVneTBvNHRJWldSZw?oc=5",
+      "source": "KB Think",
+      "date": "Thu, 17 Dec 2026 23:17:09 GMT"
+    },
+    {
+      "title": "중국車 미국 판매 금지법 가결…트럼프 서명 여부 주목",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLUHNvSFEyT1dnYS0wRlRoZW9hdGVqdEtZTkY1NkZqT3R2NHN5Mm5UX0d1WU9OQ200TGJaTHg5RVV2a1BEcVdrdHZwLXlBRVVxS3NVVkx3?oc=5",
+      "source": "헤럴드경제",
+      "date": "Thu, 17 Dec 2026 21:44:26 GMT"
+    },
+    {
       "title": "일본-대만 경제 협정 맺자...중국 \"선 넘는 행동 중단하라\" 발끈",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xV1pJRlo4Q013NGZpaXEtS0NLR3NCZFRVcVEwUE9UejdvbGVnZDJTOVZVUUMyYWFMUDJiZ0xiNVBKcUpkbmlmdnlsVklqUEF2bXQxMFRSWFpwMl9QNkQ1RUtkNDk1eS13aThSUzZB0gFzQVVfeXFMTmVRNlpuWjFHemVYdUM3TlVtVWZjRC1WX3FTTGstWURpSGpyU3RJMmZQSU0wVnpoMktXU1lJc21LeWZ5cmpsa0xndGhxd0UzQmNfcHJ1blhXSVV1ZW1SUV9EdjFRNF9DNjNTNEFBNTYwTlNUaw?oc=5",
       "source": "한국일보",
       "date": "Thu, 17 Dec 2026 12:45:00 GMT"
+    },
+    {
+      "title": "일본·대만 단교 이후 첫 포괄적 경제협력 협정…중국 강하게 반발",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1yVGRVM3ZkcmowczViUHpjT0hhN2oxRHdONi1kNk0wVUpyaTN1dFFOSktKSHdLMk1Id1JrbEVrdXJCSnplNWVmUXUwdk0zSGJaZGI2VURwQW1vWjd6akZNTUExUllfaS1wRlNybENuOA?oc=5",
+      "source": "전남일보|진일보",
+      "date": "Thu, 17 Dec 2026 08:49:14 GMT"
     },
     {
       "title": "﻿수출입 20.8% 늘었는데 소비는 2.5%…중국 경제의 두 얼굴",
@@ -24,28 +48,10 @@
       "date": "Thu, 17 Dec 2026 08:33:00 GMT"
     },
     {
-      "title": "겨울없는 남쪽서도 스키 열풍,中 빙설경제 200조원 돌파",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5pN3pKZlFKdWRrSUg3TnoyQlZ0ODBIazl5UE0xd3JuRzlfTUFFdkdVYlg4WGlvX2wwZDVDeEd3LUxfVUUyM3B0NDVOazBNY0pkMVNmVHBHTkpDWjAw?oc=5",
-      "source": "뉴스핌",
-      "date": "Thu, 17 Dec 2026 08:08:00 GMT"
-    },
-    {
       "title": "중국이 다시 쓰는 글로벌 원자재 지형도",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vSVcxbVNPR3dOOE92RXhjRHAwX01CeWhTTjVDSDIzY1ExRDlfRDc4MDlrQk9WYk9EM0l5T1laNGZtODNUaTcxSGc4b2Fsb1N3SWcxc2hCUzZNUQ?oc=5",
       "source": "네이버페이 머니스토리",
       "date": "Thu, 17 Dec 2026 05:16:02 GMT"
-    },
-    {
-      "title": "“중국도 탐내는 두뇌” 트럼프가 젠슨 황 감싸는 이유",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE11R1BkNXMtSUJmWmUyaGdJc0ExYkVSdUFrdGRlTW1ib1I4dG5FMzR1RklsMUoxT1Y1clRsVlBSbEdSQ0U0TlJOMUx3Ui1XVlJqV21XMW9oTHNhNTZ0NHBFYVh5c0V1OFNHSU1UQkNQYVBlQdIBdkFVX3lxTFA0blN6RFBRY3NzdS1tMUlLQldCXzVCbU9WY183dkY3bXFtdGctNWM5bHhRYlJlRk0yVG9jbjJ2bzJsZFQwYW1qZHZmRU1WNDhqS1pXVU42ekh1TGw0WHA3V0djQ2hhSkJTTHg3djBjS2hGOG1Tb3c?oc=5",
-      "source": "포춘코리아",
-      "date": "Wed, 16 Dec 2026 21:54:17 GMT"
-    },
-    {
-      "title": "'중국 경기침체' 공포 11년 만에 귀환…BofA 위험목록에",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc2lNSGFaZGxyNF9zMVl6UVpNanpvOUdwN2R2SldLRFRlaWJFajRxdFJxalZWUEZrOW1nenZOZThFSlpsQTVTWGdQa0Rxdll4X2Z5SzhZa3ZyOWJCX29aY1ZpRElVeXM5VHI0RTFaZEJJNmdWczh6UWlVNEF4cE42TQ?oc=5",
-      "source": "이데일리",
-      "date": "Wed, 16 Dec 2026 07:23:35 GMT"
     },
     {
       "title": "[中 증시 마감] 경제불안에 보합세 지속...광모듈 섹터는 반등",
@@ -64,12 +70,6 @@
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wNDN5N0FRaFNSUDlDelRxSXJOUDdhN0NnU3JBb3d1dHduT2hzc1N3RVcwU1RDV2VybHR4Ri1mNkRoYk5xbWkyY0dUeHRIWk1qWFZ2dEs1ZjlYWEXSAWBBVV95cUxNVDZ0bmxESGtraG5PZk9Yay1FVlAtREV5RG5JNDhwS0pTZm9rN044T2x3aTZNUzktZ2FfNXNlRzZTYXlZUkRLV2tUMTRiZ196MkdUanBTZTJOYk56TUhDdFg?oc=5",
       "source": "연합뉴스",
       "date": "Tue, 15 Dec 2026 06:15:30 GMT"
-    },
-    {
-      "title": "중국 당국 “올해 경제성장률 4.6% 전망…당대회 앞두고 성장 유지 중요”",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnZi1GLXBnUVMzNHFaSFR6NW1ubUM5YWozWi1UTVdaeDllT3hKRWkwRTVIanUxeDhMT1FpUWhMbGZFZlA3aXVHRWZucU5qVjJLRk42NEhNbEJTeDQ?oc=5",
-      "source": "KBS 뉴스",
-      "date": "Tue, 15 Dec 2026 03:41:00 GMT"
     },
     {
       "title": "[AI 프리즘] “미국 AI 거품 꺼지면 중국 경제도 흔들린다”··· ‘AI 속도조절’에 나선 중국 지도부",

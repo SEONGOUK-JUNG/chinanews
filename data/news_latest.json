@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-12-18T07:20:05+09:00",
+  "run_at_kst": "2026-12-18T10:10:07+09:00",
   "schema_version": "1.0",
   "sources": [
     "mining.com",
@@ -7,6 +7,30 @@
   ],
   "count": 14,
   "items": [
+    {
+      "title": "Oil's Wildest Trading Days of 2026",
+      "link": "https://oilprice.com/Energy/Crude-Oil/Oils-Wildest-Trading-Days-of-2026.html",
+      "source": "OilPrice",
+      "date": "Thu, 17 Dec 2026 19:00:00 -0600"
+    },
+    {
+      "title": "U.S. Battery Storage Hits Record Highs Despite Policy Rollbacks",
+      "link": "https://oilprice.com/Energy/Energy-General/US-Battery-Storage-Hits-Record-Highs-Despite-Policy-Rollbacks.html",
+      "source": "OilPrice",
+      "date": "Thu, 17 Dec 2026 18:00:00 -0600"
+    },
+    {
+      "title": "Britain’s Five-Day Gas Buffer Leaves It Exposed to a Winter Energy Shock",
+      "link": "https://oilprice.com/Energy/Natural-Gas/Britains-Five-Day-Gas-Buffer-Leaves-It-Exposed-to-a-Winter-Energy-Shock.html",
+      "source": "OilPrice",
+      "date": "Thu, 17 Dec 2026 17:00:00 -0600"
+    },
+    {
+      "title": "Utah backs Great Salt Lake lithium project that could double US output",
+      "link": "https://www.mining.com/utah-backs-great-salt-lake-lithium-project-that-could-double-us-output/",
+      "source": "mining.com",
+      "date": "Thu, 17 Dec 2026 22:29:52 +0000"
+    },
     {
       "title": "AI Cuts Fusion Plasma Analysis From Hours to Seconds",
       "link": "https://oilprice.com/Alternative-Energy/Nuclear-Power/AI-Cuts-Fusion-Plasma-Analysis-From-Hours-to-Seconds.html",
@@ -24,6 +48,12 @@
       "link": "https://oilprice.com/Energy/Coal/Asia-Set-to-Drive-Coal-Consumption-to-Record-High-in-2027.html",
       "source": "OilPrice",
       "date": "Thu, 17 Dec 2026 15:00:00 -0600"
+    },
+    {
+      "title": "Arca lands $84 million carbon removal deal to turn Quebec mine waste into climate solution",
+      "link": "https://www.mining.com/arca-lands-84-million-carbon-removal-deal-to-turn-quebec-mine-waste-into-climate-solution/",
+      "source": "mining.com",
+      "date": "Thu, 17 Dec 2026 20:54:33 +0000"
     },
     {
       "title": "France’s €84 Billion Nuclear Bet Comes With a Catch",
@@ -56,40 +86,10 @@
       "date": "Thu, 17 Dec 2026 18:30:51 +0000"
     },
     {
-      "title": "Britain Reverses Course on Carbon Capture, Redirects $26 Billion to Housing",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Britain-Reverses-Course-on-Carbon-Capture-Redirects-26-Billion-to-Housing.html",
-      "source": "OilPrice",
-      "date": "Thu, 17 Dec 2026 12:30:00 -0600"
-    },
-    {
       "title": "Copper price surges back above $12,000 as short sellers retreat",
       "link": "https://www.mining.com/copper-price-surges-back-above-12000-as-short-sellers-retreat/",
       "source": "mining.com",
       "date": "Thu, 17 Dec 2026 18:27:51 +0000"
-    },
-    {
-      "title": "America’s AI Ambitions Depend on Winning the Nuclear Energy Race",
-      "link": "https://oilprice.com/Alternative-Energy/Nuclear-Power/Americas-AI-Ambitions-Depend-on-Winning-the-Nuclear-Energy-Race.html",
-      "source": "OilPrice",
-      "date": "Thu, 17 Dec 2026 12:00:00 -0600"
-    },
-    {
-      "title": "EU Targets 735 Shadow Fleet Vessels in New Russia Sanctions Package",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/EU-Targets-735-Shadow-Fleet-Vessels-in-New-Russia-Sanctions-Package.html",
-      "source": "OilPrice",
-      "date": "Thu, 17 Dec 2026 11:30:00 -0600"
-    },
-    {
-      "title": "Codelco rules out closing Chuquicamata copper complex",
-      "link": "https://www.mining.com/codelco-rules-out-closing-chuquicamata-copper-complex/",
-      "source": "mining.com",
-      "date": "Thu, 17 Dec 2026 13:53:00 +0000"
-    },
-    {
-      "title": "Chile charges Anglo American over Los Bronces discharges",
-      "link": "https://www.mining.com/chile-charges-anglo-american-over-los-bronces-discharges/",
-      "source": "mining.com",
-      "date": "Thu, 17 Dec 2026 13:33:00 +0000"
     }
   ]
 }
