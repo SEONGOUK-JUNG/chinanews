@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-12-18T09:31:01.892300+09:00",
+  "updated_at_kst": "2026-12-18T13:01:07.490977+09:00",
   "items": [
     {
       "id": "600519",
@@ -391,7 +391,7 @@
       "ticker": "^KS11",
       "name": "KOSPI",
       "file": "kospi.json",
-      "count": 1220
+      "count": 1221
     },
     {
       "id": "kosdaq",
