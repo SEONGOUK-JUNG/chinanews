@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-12-18T15:46:30.245858+09:00",
+  "run_at_kst": "2026-12-18T23:31:11.062393+09:00",
   "source": "DART OpenAPI",
   "source_url": "https://opendart.fss.or.kr/",
   "period": "20261204~20261218",
@@ -7,6 +7,26 @@
   "success_companies": 20,
   "total_disclosures": 49,
   "disclosures": [
+    {
+      "stock_code": "005930",
+      "corp_name": "삼성전자",
+      "report_nm": "주식등의대량보유상황보고서(일반)",
+      "flr_nm": "삼성물산",
+      "rcept_dt": "2026-12-18",
+      "rcept_no": "20261218000460",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000460",
+      "rm": ""
+    },
+    {
+      "stock_code": "035720",
+      "corp_name": "카카오",
+      "report_nm": "특수관계인에대한주식의처분",
+      "flr_nm": "카카오",
+      "rcept_dt": "2026-12-18",
+      "rcept_no": "20261218000376",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000376",
+      "rm": "공"
+    },
     {
       "stock_code": "105560",
       "corp_name": "삼성물산",
@@ -368,16 +388,6 @@
       "rm": "유"
     },
     {
-      "stock_code": "005930",
-      "corp_name": "삼성전자",
-      "report_nm": "타법인주식및출자증권취득결정(종속회사의주요경영사항)              ",
-      "flr_nm": "삼성전자",
-      "rcept_dt": "2026-12-09",
-      "rcept_no": "20261209800009",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800009",
-      "rm": "유"
-    },
-    {
       "stock_code": "006400",
       "corp_name": "삼성SDI",
       "report_nm": "최대주주등소유주식변동신고서              ",
@@ -415,16 +425,6 @@
       "rcept_dt": "2026-12-08",
       "rcept_no": "20261208000195",
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000195",
-      "rm": ""
-    },
-    {
-      "stock_code": "035720",
-      "corp_name": "카카오",
-      "report_nm": "[기재정정]주식매수선택권부여에관한신고",
-      "flr_nm": "카카오",
-      "rcept_dt": "2026-12-08",
-      "rcept_no": "20261208000194",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000194",
       "rm": ""
     },
     {
