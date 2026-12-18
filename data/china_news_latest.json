@@ -1,21 +1,21 @@
 {
-  "run_at_kst": "2026-12-18T10:10:07+09:00",
+  "run_at_kst": "2026-12-18T14:10:08+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
     {
+      "title": "경산시, 중국 장쑤성 경제대표단과 경제 협력에 나서다",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8yRGxBTUQwYzI4X0hUYlEwRWlDS2xydmp4aWQ3UUxPWWlBdVpENXRDeUtLbVNkVi02OUdBQ1F6a2FkU29LS2FkVTVCQkpyekRYYUp0cTZtMldhQ3FxcFE?oc=5",
+      "source": "한국방송뉴스",
+      "date": "Fri, 18 Dec 2026 04:23:41 GMT"
+    },
+    {
       "title": "中, 일본·대만 경제협력 협정에 반발...일본에 항의",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zbHgyQkQzRm9iZm1GaFVrOVBVZWZsZTJ6TXV2cHBTWllOUFFDaFlqakRNSEE0NjdGSFZKMEt3Wk1vNTJRQlVsM3B3TU1HVzZ5S2FoZ0ludjFYYTZS?oc=5",
       "source": "뉴스핌",
       "date": "Thu, 17 Dec 2026 23:42:00 GMT"
-    },
-    {
-      "title": "\"AI는 축복이자 저주\"…2027년 세계 경제의 위험은",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1vUnJUVFVCTlM3UzFPcTlfQUhNTmh3S2tWR0J4TjVlcUstdDc1MEZZZXlfLTVlY1FiRlR3OEFvaUVvdGs0OTc2eWN3SmhCdkl3RkZkOVByblNQamk4dl9fWWdjaFM1WUVneTBvNHRJWldSZw?oc=5",
-      "source": "KB Think",
-      "date": "Thu, 17 Dec 2026 23:17:09 GMT"
     },
     {
       "title": "중국車 미국 판매 금지법 가결…트럼프 서명 여부 주목",
@@ -30,12 +30,6 @@
       "date": "Thu, 17 Dec 2026 12:45:00 GMT"
     },
     {
-      "title": "일본·대만 단교 이후 첫 포괄적 경제협력 협정…중국 강하게 반발",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1yVGRVM3ZkcmowczViUHpjT0hhN2oxRHdONi1kNk0wVUpyaTN1dFFOSktKSHdLMk1Id1JrbEVrdXJCSnplNWVmUXUwdk0zSGJaZGI2VURwQW1vWjd6akZNTUExUllfaS1wRlNybENuOA?oc=5",
-      "source": "전남일보|진일보",
-      "date": "Thu, 17 Dec 2026 08:49:14 GMT"
-    },
-    {
       "title": "﻿수출입 20.8% 늘었는데 소비는 2.5%…중국 경제의 두 얼굴",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Nb0tzZ2NGSTVhd25vaUdERVhCTDFhdGdDVVdHeWF1UWVEV1BoYV9idk1QdDFpLU1QcnJmRkxIWmpuamhUM1Y4UzlaazA2dEJMUHRadExKazRYc3UzNGplcWNqdUY1WmhmVTZF0gFvQVVfeXFMT0g5Qjhoc21OOU1NM2ZFU3BWYmpDcW1aakVzTTBSdWFwLWdTdnpmeU9na2dFSEVVRDU2MG9rZGl5dnQ0QzktRXFzR3FZekxWQVNYbW9MRGp0Q25uMEZFMnhMUFR5WmQxTUZRZ2hIdWFV?oc=5",
       "source": "서울일보",
@@ -48,16 +42,22 @@
       "date": "Thu, 17 Dec 2026 08:33:00 GMT"
     },
     {
+      "title": "중국, 내년부터 신차에 겨울 2번·여름 1번 시험 도입…20% 출시 연기",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfckdidUtOTXFGdGZ0NVpjUmJwVkJqRlFEWmxyZkVCaUJfZGdjVXN2UmNLNkdHOW1EczhxQ2ZINlZxNnRXNVJoaU9kQlV3MmNHeExFV0VENnNOUdIBWEFVX3lxTE1qTWxLUzFJNVhWVUcycDBXRnJnaDFER0ZBRG5lcVNTblF6a3lEbTFuQUN2VXJURVVpSXFFVS1tV1pJckZPTVY5THpLV1dzZlp4S0c2NzdWV2g?oc=5",
+      "source": "아주경제",
+      "date": "Thu, 17 Dec 2026 08:22:51 GMT"
+    },
+    {
       "title": "중국이 다시 쓰는 글로벌 원자재 지형도",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vSVcxbVNPR3dOOE92RXhjRHAwX01CeWhTTjVDSDIzY1ExRDlfRDc4MDlrQk9WYk9EM0l5T1laNGZtODNUaTcxSGc4b2Fsb1N3SWcxc2hCUzZNUQ?oc=5",
       "source": "네이버페이 머니스토리",
       "date": "Thu, 17 Dec 2026 05:16:02 GMT"
     },
     {
-      "title": "[中 증시 마감] 경제불안에 보합세 지속...광모듈 섹터는 반등",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBETEFDTGdVNU5Jdl9qeDRMZUMwelgtNkk0Q3d1T0VQN1NUY1hqcVpaVHIwOERWd2ZPdDFfbjg1LTNqQlRuUUF3YllVamYwN0hhaHdUbkxKWG5FUdIBWEFVX3lxTE1NeXVJNk5wdlVYd3h5eFMzWTNYcVp2d3FxdTBjRm5oYk8wWUh1Nk5MX09Ga3lvX0NPdFpBMzdCWWZtMXNkeVN6eWV2c2trQ2t5OTFxX0lNMnI?oc=5",
-      "source": "아주경제",
-      "date": "Wed, 16 Dec 2026 07:15:18 GMT"
+      "title": "'중국 경기침체' 공포 11년 만에 귀환…BofA 위험목록에",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc2lNSGFaZGxyNF9zMVl6UVpNanpvOUdwN2R2SldLRFRlaWJFajRxdFJxalZWUEZrOW1nenZOZThFSlpsQTVTWGdQa0Rxdll4X2Z5SzhZa3ZyOWJCX29aY1ZpRElVeXM5VHI0RTFaZEJJNmdWczh6UWlVNEF4cE42TQ?oc=5",
+      "source": "이데일리",
+      "date": "Wed, 16 Dec 2026 07:23:35 GMT"
     },
     {
       "title": "[중국증시-마감] 경제지표 실망감에 약세",
