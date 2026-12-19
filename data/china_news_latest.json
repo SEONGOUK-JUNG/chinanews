@@ -1,10 +1,16 @@
 {
-  "run_at_kst": "2026-12-19T07:20:07+09:00",
+  "run_at_kst": "2026-12-19T10:10:07+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
+    {
+      "title": "트럼프, 중앙아시아 경제 협력 확대 추진…중국 영향력 견제 나서",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Ga3VDYjdJLUtBUl93c2o4S3JhRUNtamJwejkzcXlTeHh1b3VYMktzNzNxU2FEWnlMemp0VV96VDR1czk1VUFaUEN4RnJnM1l4ZmxiRDk1NXlJMkRIQ1FRSVZ2RDA3MlFmWW1kTw?oc=5",
+      "source": "파이낸스투데이",
+      "date": "Fri, 18 Dec 2026 23:44:14 GMT"
+    },
     {
       "title": "중국경제 중장기 성장 전망과 성장구조 변화에 대한 연구 | 중장기통상전략연구 | 보고서 | 발간물",
       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOLWdTRlRPUGNBR1FacjdycExuLWVCVXg4WXV1cUlXYTJYSDczRjRzM1NiZUxkTmJuQ1pNOUNBNTVTYlZQWWJiYmRrMXpja2hqUDMzNFhXd1NRZXZIemUzQ3JfRGFJUWJNNVlNUDBSdVFiTl9ZVHBXZUljek5qQ3JVdVl2dVlYV1VmVk56dzBibThHQjloNjhYQlFrekIxUkVWRnVXN0E3SWVJQ2FUZEZrVFVFZEZBYUFNNWo4VlBGM0IzZXl3dHZBQUNENHczdHFSMUFKQmgzc2FYSUdwNzNPcy1oVGs?oc=5",
@@ -22,6 +28,12 @@
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43RGU4ZTBqMGJadmFlSFRtNHB6SUhYVlRGeWt4Y3dVX3daQWJsRUNyR1NVX3hfMF91LWFxWXpsMGxjVTJrQ3BnQXFKYkJkeEFVbVpvcjRiNW9GNUp5Vjhaa3pncjJfNGFlSlhnb2N3aERjUG93?oc=5",
       "source": "아시아뉴스통신",
       "date": "Fri, 18 Dec 2026 10:22:31 GMT"
+    },
+    {
+      "title": "경산시, 중국 장쑤성과 경제협력 확대..지역기업 진출 모색",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9JdTYtTnp0YmNCNWhrS3I0cm9ZM1hTZllGSmZNcm8xQkg4V2JuWm5UWGkyVmhnMnlubU5qSndfbGFUR1FpN25hU1RBM05hT1lXOUR5R0luMGdkRWluNW14Z2hkZGhIdDZoUEJNbXZTUEVNNlHSAXdBVV95cUxNTDJBaWpkaGM2Vng2UWtqdU9wS0pUWXFOOGJSSF9QblpNczVzU0xTZndwS1ZMVWl5cnR2R21qUFFzVTRTTU5KeWwtMEV4cF9Gck4yZG5weTdCTW5COS1GWERQbXYzRkFISzBjNVJPWVEtekE5a0E4RQ?oc=5",
+      "source": "뉴스프리존",
+      "date": "Fri, 18 Dec 2026 08:30:08 GMT"
     },
     {
       "title": "경산시, 중국 장쑤성과 경제교류 확대 모색",
@@ -42,28 +54,16 @@
       "date": "Fri, 18 Dec 2026 05:10:12 GMT"
     },
     {
-      "title": "中, 일본·대만 경제협력 협정에 반발...일본에 항의",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zbHgyQkQzRm9iZm1GaFVrOVBVZWZsZTJ6TXV2cHBTWllOUFFDaFlqakRNSEE0NjdGSFZKMEt3Wk1vNTJRQlVsM3B3TU1HVzZ5S2FoZ0ludjFYYTZS?oc=5",
-      "source": "뉴스핌",
-      "date": "Thu, 17 Dec 2026 23:42:00 GMT"
-    },
-    {
-      "title": "중국車 미국 판매 금지법 가결…트럼프 서명 여부 주목",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLUHNvSFEyT1dnYS0wRlRoZW9hdGVqdEtZTkY1NkZqT3R2NHN5Mm5UX0d1WU9OQ200TGJaTHg5RVV2a1BEcVdrdHZwLXlBRVVxS3NVVkx3?oc=5",
-      "source": "헤럴드경제",
-      "date": "Thu, 17 Dec 2026 21:44:26 GMT"
-    },
-    {
-      "title": "일본-대만 경제 협정 맺자...중국 \"선 넘는 행동 중단하라\" 발끈",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xV1pJRlo4Q013NGZpaXEtS0NLR3NCZFRVcVEwUE9UejdvbGVnZDJTOVZVUUMyYWFMUDJiZ0xiNVBKcUpkbmlmdnlsVklqUEF2bXQxMFRSWFpwMl9QNkQ1RUtkNDk1eS13aThSUzZB0gFzQVVfeXFMTmVRNlpuWjFHemVYdUM3TlVtVWZjRC1WX3FTTGstWURpSGpyU3RJMmZQSU0wVnpoMktXU1lJc21LeWZ5cmpsa0xndGhxd0UzQmNfcHJ1blhXSVV1ZW1SUV9EdjFRNF9DNjNTNEFBNTYwTlNUaw?oc=5",
-      "source": "한국일보",
-      "date": "Thu, 17 Dec 2026 12:45:00 GMT"
-    },
-    {
       "title": "“12시간 일했는데 겨우 8000원 벌었어요” 배달원 체험하는 중국 당 간부·공무원들···“보여주기식 아니냐” 반응도",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GdURZdlc3UldSbk1tOVkzZVpTc0ktbkRjZ05qNHM2aHhITE94UUl6Ym5sVnJzQVExa2dLUlVHdjlGaUJlWjlNYi16a3ZMcnQzZko3bVFsVHZZUdIBX0FVX3lxTE9FSGc5cGFJd0RpTEZTV0w4WDNmLUg2UUFKRWJNTzZET1Y3cThDd3RucWN4cHNZdlpCenBZT2UtZ1pVTUVuT3JWU3V0cTRfdGgwM09jVjRZSXFhMUI5Zk9Z?oc=5",
       "source": "경향신문",
       "date": "Thu, 17 Dec 2026 08:33:00 GMT"
+    },
+    {
+      "title": "美, 중국차 판매금지법 상원서 만장일치 가결…中 \"권익 수호할 것\"",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QRUJmY285TU5sd1NlQjBRd214bHJ6MmJ1RWZvendrb1gwS2RNVGNIRkVHX05yN0pJbGMwbUtyb09YZjVhQllseFpzWDhPa2VNckgybGp1ekdZdw?oc=5",
+      "source": "한국경제",
+      "date": "Thu, 17 Dec 2026 08:19:16 GMT"
     },
     {
       "title": "'중국 경기침체' 공포 11년 만에 귀환…BofA 위험목록에",

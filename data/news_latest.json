@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-12-19T07:20:07+09:00",
+  "run_at_kst": "2026-12-19T10:10:07+09:00",
   "schema_version": "1.0",
   "sources": [
     "mining.com",
@@ -8,10 +8,34 @@
   "count": 14,
   "items": [
     {
+      "title": "Can Elon Musk Really Launch Millions of Data Centers into Space?",
+      "link": "https://oilprice.com/Energy/Energy-General/Can-Elon-Musk-Really-Launch-Millions-of-Data-Centers-into-Space.html",
+      "source": "OilPrice",
+      "date": "Fri, 18 Dec 2026 17:00:00 -0600"
+    },
+    {
+      "title": "Op-Ed: Software vs Bootware",
+      "link": "https://www.mining.com/op-ed-software-vs-bootware/",
+      "source": "mining.com",
+      "date": "Fri, 18 Dec 2026 22:48:30 +0000"
+    },
+    {
+      "title": "US Department of Energy awards UTEP $2.5 million grant to fund master’s in mining",
+      "link": "https://www.mining.com/us-department-of-energy-awards-utep-2-5-million-grant-to-fund-masters-in-mining/",
+      "source": "mining.com",
+      "date": "Fri, 18 Dec 2026 22:18:35 +0000"
+    },
+    {
       "title": "Houthis Claim Attacks on Two Saudi Oil Refineries",
       "link": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html",
       "source": "OilPrice",
       "date": "Fri, 18 Dec 2026 15:30:00 -0600"
+    },
+    {
+      "title": "Paramount wins Oregon gold permits in state first",
+      "link": "https://www.mining.com/paramount-wins-oregon-gold-permits-in-state-first/",
+      "source": "mining.com",
+      "date": "Fri, 18 Dec 2026 20:22:00 +0000"
     },
     {
       "title": "The Question Man’s Uncomfortable Truths About the Future of Energy",
@@ -66,30 +90,6 @@
       "link": "https://www.mining.com/wheatons-gold-x2-deal-opens-door-to-500-million-stream/",
       "source": "mining.com",
       "date": "Fri, 18 Dec 2026 17:10:00 +0000"
-    },
-    {
-      "title": "The Kremlin’s €7 Billion Disinformation Empire Is Growing",
-      "link": "https://oilprice.com/Energy/Energy-General/The-Kremlins-7-Billion-Disinformation-Empire-Is-Growing.html",
-      "source": "OilPrice",
-      "date": "Fri, 18 Dec 2026 11:00:00 -0600"
-    },
-    {
-      "title": "Russia’s Subsidies for Fuel Producers Double to Record High",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Subsidies-for-Fuel-Producers-Double-to-Record-High.html",
-      "source": "OilPrice",
-      "date": "Fri, 18 Dec 2026 10:30:00 -0600"
-    },
-    {
-      "title": "Iran’s Escalation Threatens to Send Oil Prices Even Higher",
-      "link": "https://oilprice.com/Energy/Crude-Oil/Irans-Escalation-Threatens-to-Send-Oil-Prices-Even-Higher.html",
-      "source": "OilPrice",
-      "date": "Fri, 18 Dec 2026 10:00:00 -0600"
-    },
-    {
-      "title": "Radiation near Congo cobalt mines exceeds legal limits",
-      "link": "https://www.mining.com/radiation-near-congo-cobalt-mines-exceeds-legal-limits/",
-      "source": "mining.com",
-      "date": "Fri, 18 Dec 2026 13:41:00 +0000"
     }
   ]
 }
