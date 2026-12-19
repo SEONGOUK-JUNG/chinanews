@@ -1,10 +1,22 @@
 {
-  "run_at_kst": "2026-12-19T10:10:07+09:00",
+  "run_at_kst": "2026-12-19T20:10:08+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
+    {
+      "title": "중국, 韓·美·EU 합성고무 반덤핑 관세 5년 연장",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4waUFpU2YxZ0p0MTJnS2VDYUl2aHhmcmdkeHF5T0psanNpTlNyS0s3ak1fY0cyVWdBci14aVRFa0tXMGVoZmdyOC1wdkZoZ1Q4MkYzYXJZZzdxVWV1UWdhZDNVTVZyVElISWc?oc=5",
+      "source": "OBC 뉴스",
+      "date": "Sat, 19 Dec 2026 10:10:46 GMT"
+    },
+    {
+      "title": "[심층] 충남도, 중국 지방외교 보폭 넓힌다…친선 교류 넘어 경제·산업 협력으로",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VQmlfMGxJck9IVFBVeGxfMzFkMkFsX1hVdmtEQ3c2anlQWWxkVjRXOGkySmRrZGgxN3V1T1RBNG81NWpBc2hLa3YxT2tRMDdUcWFPTDZHeHJNQTNXU0tWQUdkSGtVZTROSkxhaS13?oc=5",
+      "source": "뉴스홈(newshome)",
+      "date": "Sat, 19 Dec 2026 08:40:01 GMT"
+    },
     {
       "title": "트럼프, 중앙아시아 경제 협력 확대 추진…중국 영향력 견제 나서",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Ga3VDYjdJLUtBUl93c2o4S3JhRUNtamJwejkzcXlTeHh1b3VYMktzNzNxU2FEWnlMemp0VV96VDR1czk1VUFaUEN4RnJnM1l4ZmxiRDk1NXlJMkRIQ1FRSVZ2RDA3MlFmWW1kTw?oc=5",
@@ -24,28 +36,10 @@
       "date": "Fri, 18 Dec 2026 13:46:16 GMT"
     },
     {
-      "title": "경산시, 중국 장쑤성 경제대표단과 경제 협력에 나서다",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43RGU4ZTBqMGJadmFlSFRtNHB6SUhYVlRGeWt4Y3dVX3daQWJsRUNyR1NVX3hfMF91LWFxWXpsMGxjVTJrQ3BnQXFKYkJkeEFVbVpvcjRiNW9GNUp5Vjhaa3pncjJfNGFlSlhnb2N3aERjUG93?oc=5",
-      "source": "아시아뉴스통신",
-      "date": "Fri, 18 Dec 2026 10:22:31 GMT"
-    },
-    {
-      "title": "경산시, 중국 장쑤성과 경제협력 확대..지역기업 진출 모색",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9JdTYtTnp0YmNCNWhrS3I0cm9ZM1hTZllGSmZNcm8xQkg4V2JuWm5UWGkyVmhnMnlubU5qSndfbGFUR1FpN25hU1RBM05hT1lXOUR5R0luMGdkRWluNW14Z2hkZGhIdDZoUEJNbXZTUEVNNlHSAXdBVV95cUxNTDJBaWpkaGM2Vng2UWtqdU9wS0pUWXFOOGJSSF9QblpNczVzU0xTZndwS1ZMVWl5cnR2R21qUFFzVTRTTU5KeWwtMEV4cF9Gck4yZG5weTdCTW5COS1GWERQbXYzRkFISzBjNVJPWVEtekE5a0E4RQ?oc=5",
-      "source": "뉴스프리존",
-      "date": "Fri, 18 Dec 2026 08:30:08 GMT"
-    },
-    {
-      "title": "경산시, 중국 장쑤성과 경제교류 확대 모색",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kbV9LangxUTd3cjM5elQ2TGpEM2ZxdDhlbThZUkRvcXpqWUFKZG1pTFpuc2NHNXJPWTdXRXR5NjZFTnJ0VHZkTUJKU0FhLTZXLW5wRmo2Tl93VDBDd0E1WWF1Rm4?oc=5",
-      "source": "중도일보",
-      "date": "Fri, 18 Dec 2026 06:55:34 GMT"
-    },
-    {
-      "title": "경산시, 중국 장쑤성과 경제협력 확대···K-뷰티·광학시장 공략",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LaUlyNFh3MlR4NFpmQTlucXplUDNRSWY1Nl9UMlo2dWRmMzh4cUtUWnJZNUl5NkFtbzNpdUFVcTY3LVJ2STl6ZHNNWFRiTU1kZDdmaDd4N0ZCQy1rZFhVd3BjdjRUTE5Tdng4?oc=5",
-      "source": "디트NEWS24",
-      "date": "Fri, 18 Dec 2026 06:14:44 GMT"
+      "title": "중국 경제 규모 2위 '장쑤성', 'AI·뷰티' 교류 움직임",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9RbDVKMzNJSHNPRlM3dTJCT0pwVHpXVmtrM2hGekE5NW1sUmZvMjFvZXpPWVpKMUlhcnBGdWhUWHQzaVhPV1Q4SjNvUVM?oc=5",
+      "source": "대구MBC",
+      "date": "Fri, 18 Dec 2026 07:24:40 GMT"
     },
     {
       "title": "경산시, 중국 장쑤성과 경제협력 모색",
@@ -54,28 +48,34 @@
       "date": "Fri, 18 Dec 2026 05:10:12 GMT"
     },
     {
-      "title": "“12시간 일했는데 겨우 8000원 벌었어요” 배달원 체험하는 중국 당 간부·공무원들···“보여주기식 아니냐” 반응도",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GdURZdlc3UldSbk1tOVkzZVpTc0ktbkRjZ05qNHM2aHhITE94UUl6Ym5sVnJzQVExa2dLUlVHdjlGaUJlWjlNYi16a3ZMcnQzZko3bVFsVHZZUdIBX0FVX3lxTE9FSGc5cGFJd0RpTEZTV0w4WDNmLUg2UUFKRWJNTzZET1Y3cThDd3RucWN4cHNZdlpCenBZT2UtZ1pVTUVuT3JWU3V0cTRfdGgwM09jVjRZSXFhMUI5Zk9Z?oc=5",
-      "source": "경향신문",
-      "date": "Thu, 17 Dec 2026 08:33:00 GMT"
+      "title": "﻿수출입 20.8% 늘었는데 소비는 2.5%…중국 경제의 두 얼굴",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Nb0tzZ2NGSTVhd25vaUdERVhCTDFhdGdDVVdHeWF1UWVEV1BoYV9idk1QdDFpLU1QcnJmRkxIWmpuamhUM1Y4UzlaazA2dEJMUHRadExKazRYc3UzNGplcWNqdUY1WmhmVTZF0gFvQVVfeXFMT0g5Qjhoc21OOU1NM2ZFU3BWYmpDcW1aakVzTTBSdWFwLWdTdnpmeU9na2dFSEVVRDU2MG9rZGl5dnQ0QzktRXFzR3FZekxWQVNYbW9MRGp0Q25uMEZFMnhMUFR5WmQxTUZRZ2hIdWFV?oc=5",
+      "source": "서울일보",
+      "date": "Thu, 17 Dec 2026 08:41:36 GMT"
     },
     {
-      "title": "美, 중국차 판매금지법 상원서 만장일치 가결…中 \"권익 수호할 것\"",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QRUJmY285TU5sd1NlQjBRd214bHJ6MmJ1RWZvendrb1gwS2RNVGNIRkVHX05yN0pJbGMwbUtyb09YZjVhQllseFpzWDhPa2VNckgybGp1ekdZdw?oc=5",
-      "source": "한국경제",
-      "date": "Thu, 17 Dec 2026 08:19:16 GMT"
+      "title": "중국발 디플레이션, 한국 수출 가격까지 흔든다",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92dVNoNWdBenF2YWw4YmVDcC1IeGx2ZWY5aXQwUnlDWkRUSzB4OFcwRWN6OVNBTzBmSUY5TjlsWVkyWmdGUHBDZmY1NDBZbVBXQTFMQg?oc=5",
+      "source": ":: 위즈경제 ::",
+      "date": "Thu, 17 Dec 2026 08:00:00 GMT"
     },
     {
-      "title": "'중국 경기침체' 공포 11년 만에 귀환…BofA 위험목록에",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc2lNSGFaZGxyNF9zMVl6UVpNanpvOUdwN2R2SldLRFRlaWJFajRxdFJxalZWUEZrOW1nenZOZThFSlpsQTVTWGdQa0Rxdll4X2Z5SzhZa3ZyOWJCX29aY1ZpRElVeXM5VHI0RTFaZEJJNmdWczh6UWlVNEF4cE42TQ?oc=5",
-      "source": "이데일리",
-      "date": "Wed, 16 Dec 2026 07:23:35 GMT"
+      "title": "2027년 중국 경제 정책",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9ldnROR1hhWjdldVdPREJMN2FMN09zU1U2c0VGaDVINS1uWDllWFRPOUdoTjlRNkQ3QzZ4YVFkTXlmc1hsdUZocw?oc=5",
+      "source": "브런치",
+      "date": "Wed, 16 Dec 2026 16:29:47 GMT"
     },
     {
-      "title": "[中 증시 마감] 경제불안에 보합세 지속...광모듈 섹터는 반등",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBETEFDTGdVNU5Jdl9qeDRMZUMwelgtNkk0Q3d1T0VQN1NUY1hqcVpaVHIwOERWd2ZPdDFfbjg1LTNqQlRuUUF3YllVamYwN0hhaHdUbkxKWG5FUdIBWEFVX3lxTE1NeXVJNk5wdlVYd3h5eFMzWTNYcVp2d3FxdTBjRm5oYk8wWUh1Nk5MX09Ga3lvX0NPdFpBMzdCWWZtMXNkeVN6eWV2c2trQ2t5OTFxX0lNMnI?oc=5",
-      "source": "아주경제",
-      "date": "Wed, 16 Dec 2026 07:15:18 GMT"
+      "title": "[포토뉴스] 중국 경제사절단 대구 FC 방문",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5FVEpBRlRiaGYtQTJFbEI4QzF3Y19OQXJGLWZ5aktHTUFqVkdvaGxQWUFZWmxZdTN6NDg2Y0NmcEpVeGc5X2NkVExJdEkzSzhRNm1fZXdnNXhrRjlod180TjNGeEZKZUZR?oc=5",
+      "source": "대구일보",
+      "date": "Wed, 16 Dec 2026 09:17:12 GMT"
+    },
+    {
+      "title": "[AI 프리즘] “미국 AI 거품 꺼지면 중국 경제도 흔들린다”··· ‘AI 속도조절’에 나선 중국 지도부",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ISEstZjR6T1paOFdaWmJvWjhlOWY5WlBpRHcxZUNjalZibmxGbDBtTEh0aEdjc0VsbWdjLVMwazR5dWd0aFJIVExDMDB0cTNlTnhaREh2d2RQNnhXeEpKVGZPVUY2bGt1TU50LVp0VVo?oc=5",
+      "source": "위키리크스한국",
+      "date": "Mon, 14 Dec 2026 21:02:00 GMT"
     }
   ]
 }
