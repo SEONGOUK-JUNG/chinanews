@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-12-19T10:10:07+09:00",
+  "run_at_kst": "2026-12-20T07:20:06+09:00",
   "schema_version": "1.0",
   "sources": [
     "mining.com",
@@ -7,6 +7,30 @@
   ],
   "count": 14,
   "items": [
+    {
+      "title": "The AI Boom Is Fueling a New Copper Rush in Latin America",
+      "link": "https://oilprice.com/Energy/Energy-General/The-AI-Boom-Is-Fueling-a-New-Copper-Rush-in-Latin-America.html",
+      "source": "OilPrice",
+      "date": "Sat, 19 Dec 2026 16:00:00 -0600"
+    },
+    {
+      "title": "MIT Is Testing Additives That Could Stretch U.S. Uranium Fuel Further",
+      "link": "https://oilprice.com/Alternative-Energy/Nuclear-Power/MIT-Is-Testing-Additives-That-Could-Stretch-US-Uranium-Fuel-Further.html",
+      "source": "OilPrice",
+      "date": "Sat, 19 Dec 2026 14:00:00 -0600"
+    },
+    {
+      "title": "Sunlight Recycling Trick Could Dent China's Metals Grip",
+      "link": "https://oilprice.com/Energy/Energy-General/Sunlight-Recycling-Trick-Could-Dent-Chinas-Metals-Grip.html",
+      "source": "OilPrice",
+      "date": "Sat, 19 Dec 2026 12:00:00 -0600"
+    },
+    {
+      "title": "Australia’s Largest Untapped Gas Resource Faces a Funding Crunch",
+      "link": "https://oilprice.com/Energy/Energy-General/Australias-Largest-Untapped-Gas-Resource-Faces-a-Funding-Crunch.html",
+      "source": "OilPrice",
+      "date": "Sat, 19 Dec 2026 10:00:00 -0600"
+    },
     {
       "title": "Can Elon Musk Really Launch Millions of Data Centers into Space?",
       "link": "https://oilprice.com/Energy/Energy-General/Can-Elon-Musk-Really-Launch-Millions-of-Data-Centers-into-Space.html",
@@ -50,12 +74,6 @@
       "date": "Fri, 18 Dec 2026 13:00:00 -0600"
     },
     {
-      "title": "China Is Breaking Russia’s Grip on Central Asia’s Arms Market",
-      "link": "https://oilprice.com/Geopolitics/Asia/China-Is-Breaking-Russias-Grip-on-Central-Asias-Arms-Market.html",
-      "source": "OilPrice",
-      "date": "Fri, 18 Dec 2026 13:00:00 -0600"
-    },
-    {
       "title": "Magrathea advances US magnesium plant toward construction in Utah",
       "link": "https://www.mining.com/magrathea-advances-us-magnesium-plant-toward-construction-in-utah/",
       "source": "mining.com",
@@ -72,24 +90,6 @@
       "link": "https://www.mining.com/sprott-yellow-cake-eye-10-billion-uranium-fund/",
       "source": "mining.com",
       "date": "Fri, 18 Dec 2026 17:44:05 +0000"
-    },
-    {
-      "title": "Alberta proposes two-year lithium royalty holiday",
-      "link": "https://www.mining.com/alberta-proposes-two-year-lithium-royalty-holiday/",
-      "source": "mining.com",
-      "date": "Fri, 18 Dec 2026 17:33:14 +0000"
-    },
-    {
-      "title": "Iran's Factories Lose Power as Gas Shortages Worsen",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Irans-Factories-Lose-Power-as-Gas-Shortages-Worsen.html",
-      "source": "OilPrice",
-      "date": "Fri, 18 Dec 2026 11:30:00 -0600"
-    },
-    {
-      "title": "Wheaton’s Gold X2 deal opens door to $500 million stream",
-      "link": "https://www.mining.com/wheatons-gold-x2-deal-opens-door-to-500-million-stream/",
-      "source": "mining.com",
-      "date": "Fri, 18 Dec 2026 17:10:00 +0000"
     }
   ]
 }
