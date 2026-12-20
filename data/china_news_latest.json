@@ -1,10 +1,16 @@
 {
-  "run_at_kst": "2026-12-20T10:10:07+09:00",
+  "run_at_kst": "2026-12-20T14:10:06+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
+    {
+      "title": "[D-BIZ 글로벌 뉴스] “AI가 일자리 뺏을까” 사상 첫 공식 언급한 중국… 2027년 경제 전략의 속내",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xYlhzYy03cFJQQTNGSnVYUGVTZGd5NlhFbFRtOEozUVNoMjAzSUVrVS1hWGgzOXUxVVkzQ25uSHhLSHRIbEJ0T0dqSV9ZNkZBTTZYYkdTQ0FRa25uLVVFS3k1M1dsSlJhT1RnLQ?oc=5",
+      "source": "데일리비즈온",
+      "date": "Sun, 20 Dec 2026 04:55:38 GMT"
+    },
     {
       "title": "경산시, 중국 장쑤성 경제대표단 맞아 경제 협력 논의",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TU0dmVDZyLXhJeVRWTVBoU3dKRld1TEhUeGF5VU52WkVkZHgtZkoxaVFNaUtXSzRWRGxlNFZ1STRMcW82RWJwWE5ib2U1RDZqNkpXanJ4MmpWeG5ZbFRwbw?oc=5",
@@ -14,7 +20,7 @@
     {
       "title": "경산시, 중국 장쑤성과 산업·경제협력 확대 모색",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9oMUNWRjdxaVRBTzh5amZmWnNNUjRqWUhick9ISkNnM0xqMnN0WVdKN3NCRGN6MVFUVHhmNVQxNXdwOTRmNU5XY1RjOTJmWDNuZnZob3N1YXI3QTdKdlUzUldES0E4T0NvZlE?oc=5",
-      "source": "www.hidomin.com",
+      "source": "경북도민일보",
       "date": "Sat, 19 Dec 2026 23:50:36 GMT"
     },
     {
@@ -28,12 +34,6 @@
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrT2dEYUdwV1RPVlBLZ3VBMEdtR1QwaFRQMGJXcnloOUl6OFFuT2M2RlhpZVN2OUpzd3JyTG90MWR6QUoxOWdnVG9jVkpNMVljN0VCdkxxLW9za2dORjRYQzMyWVFxWjhvaG1xZnpJekM?oc=5",
       "source": "위키리크스한국",
       "date": "Sat, 19 Dec 2026 20:55:30 GMT"
-    },
-    {
-      "title": "정치 갈등 속 일본 경제사절단 80여 명 중국 방문",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EQ2lNdFI5U3VxY3pKYWdjYmxOeDFac09Lc0h1dmxLVWgwOFNhWld6VnZuYlJUeEVoRW5id3ZyRk12OEhMYVp0c0JmTUYyem83U2d0eTRB?oc=5",
-      "source": "인터내셔널포커스",
-      "date": "Sat, 19 Dec 2026 11:32:07 GMT"
     },
     {
       "title": "중국, 韓·美·EU 합성고무 반덤핑 관세 5년 연장",
