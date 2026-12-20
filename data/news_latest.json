@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-12-20T07:20:06+09:00",
+  "run_at_kst": "2026-12-20T10:10:07+09:00",
   "schema_version": "1.0",
   "sources": [
     "mining.com",
@@ -7,6 +7,12 @@
   ],
   "count": 14,
   "items": [
+    {
+      "title": "Germany May Need 50 New Power Plants to Keep the Lights On",
+      "link": "https://oilprice.com/Energy/Energy-General/Germany-May-Need-50-New-Power-Plants-to-Keep-the-Lights-On.html",
+      "source": "OilPrice",
+      "date": "Sat, 19 Dec 2026 18:00:00 -0600"
+    },
     {
       "title": "The AI Boom Is Fueling a New Copper Rush in Latin America",
       "link": "https://oilprice.com/Energy/Energy-General/The-AI-Boom-Is-Fueling-a-New-Copper-Rush-in-Latin-America.html",
@@ -66,12 +72,6 @@
       "link": "https://oilprice.com/Energy/Energy-General/The-Question-Mans-Uncomfortable-Truths-About-the-Future-of-Energy.html",
       "source": "OilPrice",
       "date": "Fri, 18 Dec 2026 14:00:00 -0600"
-    },
-    {
-      "title": "U.S. Oil Drilling Continues to Increase",
-      "link": "https://oilprice.com/Energy/Crude-Oil/US-Oil-Drilling-Continues-to-Increase.html",
-      "source": "OilPrice",
-      "date": "Fri, 18 Dec 2026 13:00:00 -0600"
     },
     {
       "title": "Magrathea advances US magnesium plant toward construction in Utah",

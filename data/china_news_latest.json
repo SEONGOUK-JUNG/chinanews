@@ -1,10 +1,22 @@
 {
-  "run_at_kst": "2026-12-20T07:20:06+09:00",
+  "run_at_kst": "2026-12-20T10:10:07+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
+    {
+      "title": "경산시, 중국 장쑤성 경제대표단 맞아 경제 협력 논의",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TU0dmVDZyLXhJeVRWTVBoU3dKRld1TEhUeGF5VU52WkVkZHgtZkoxaVFNaUtXSzRWRGxlNFZ1STRMcW82RWJwWE5ib2U1RDZqNkpXanJ4MmpWeG5ZbFRwbw?oc=5",
+      "source": "메트로신문",
+      "date": "Sun, 20 Dec 2026 00:31:18 GMT"
+    },
+    {
+      "title": "경산시, 중국 장쑤성과 산업·경제협력 확대 모색",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9oMUNWRjdxaVRBTzh5amZmWnNNUjRqWUhick9ISkNnM0xqMnN0WVdKN3NCRGN6MVFUVHhmNVQxNXdwOTRmNU5XY1RjOTJmWDNuZnZob3N1YXI3QTdKdlUzUldES0E4T0NvZlE?oc=5",
+      "source": "www.hidomin.com",
+      "date": "Sat, 19 Dec 2026 23:50:36 GMT"
+    },
     {
       "title": "현대차 2조 중국 공장, 1559억 원에 7번째 매각 공고",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSFpCWXJocV9DY3h6Q2lVYkxWMVlMNGVucXZDV2FabDBYWHFtVTJ5V2psSU9YVUlnZF92MWlER3FJVTNFd1Foc2tfbjFNTzZlSmhNYzRnN3hodzFXVm5fM280Y1VjekZyaXdMcW9xbUdOTHg0NTNiNlBwTnJGMGFfRFJ3?oc=5",
@@ -28,12 +40,6 @@
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4waUFpU2YxZ0p0MTJnS2VDYUl2aHhmcmdkeHF5T0psanNpTlNyS0s3ak1fY0cyVWdBci14aVRFa0tXMGVoZmdyOC1wdkZoZ1Q4MkYzYXJZZzdxVWV1UWdhZDNVTVZyVElISWc?oc=5",
       "source": "OBC 뉴스",
       "date": "Sat, 19 Dec 2026 10:10:46 GMT"
-    },
-    {
-      "title": "경산시, 중국 장쑤성 경제대표단과 협력 논의",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9TZldETmdDXzZlQ1lmQ0xNVnRKSmJXS0p6RmMxNWhtOWFhVXNZTmNFbW5ucnA4WkVnUzhNaFJQUXV6WFpERy1z?oc=5",
-      "source": "코리아투데이뉴스",
-      "date": "Sat, 19 Dec 2026 04:06:00 GMT"
     },
     {
       "title": "중국경제 중장기 성장 전망과 성장구조 변화에 대한 연구 | 중장기통상전략연구 | 보고서 | 발간물",
@@ -64,12 +70,6 @@
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92dVNoNWdBenF2YWw4YmVDcC1IeGx2ZWY5aXQwUnlDWkRUSzB4OFcwRWN6OVNBTzBmSUY5TjlsWVkyWmdGUHBDZmY1NDBZbVBXQTFMQg?oc=5",
       "source": ":: 위즈경제 ::",
       "date": "Thu, 17 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "title": "2027년 중국 경제 정책",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9ldnROR1hhWjdldVdPREJMN2FMN09zU1U2c0VGaDVINS1uWDllWFRPOUdoTjlRNkQ3QzZ4YVFkTXlmc1hsdUZocw?oc=5",
-      "source": "브런치",
-      "date": "Wed, 16 Dec 2026 16:29:47 GMT"
     },
     {
       "title": "[포토뉴스] 중국 경제사절단 대구 FC 방문",
