@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-12-21T09:30:04+09:00",
+  "updated_at_kst": "2026-12-21T10:10:50+09:00",
   "as_of": "2026-12-21",
   "source": "Trading Economics",
   "source_url": "https://tradingeconomics.com/china/indicators",
@@ -11,11 +11,11 @@
       "value": 3.5,
       "previous": 3.5,
       "display": "3.50%",
-      "ref": "2026-11",
+      "ref": "2026-12",
       "hint": "발표치 · 기준기간 확인",
       "hint_en": "published actual · reference period shown",
       "source_url": "https://tradingeconomics.com/china/loan-prime-rate-5y",
-      "ref_en": "2026-11"
+      "ref_en": "2026-12"
     },
     {
       "label": "10년 국채금리",

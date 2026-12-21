@@ -1,15 +1,21 @@
 {
-  "run_at_kst": "2026-12-21T07:20:06+09:00",
+  "run_at_kst": "2026-12-21T10:10:53+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
     {
-      "title": "中사회과학원 부원장 \"내년 경제성장률 4.5∼4.6% 전망\"",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tNGU0LUpsakhSeHVPUWdJTGVfbVJpcE9nVVpUYUd0LUlGaGNBY0RSUGVOYkV5ampWZk9nZTktZ2c2UG1GbFZ1c3ZzLXhfb1poUlJOQTk5V2RRdw?oc=5",
-      "source": "파이낸셜뉴스",
-      "date": "Sun, 20 Dec 2026 21:08:59 GMT"
+      "title": "[만평] 중국 경제 규모 2위 '장쑤성', 지역 AI, 의료, 뷰티 산업에 협력 요청",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5NX21KdG1zMkItOGxRVzkxcnhIWmNNeWpZYlg3Ty0xTnJxNWZUSFcwaVhQcExJdE9QV0J6aDBsRk1tWTBNUGExbjlkRTU?oc=5",
+      "source": "대구MBC",
+      "date": "Sun, 20 Dec 2026 23:30:00 GMT"
+    },
+    {
+      "title": "[2027 중국전망] 양띠해 중국 예상 성장률 4%대 중반, 내수·부동산 회복이 관건",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5PX0pvSDViM2FTZXh3N0ZLd090bTZEV1JJeXZMRzBhM29XM2lnSXhxaWxOUjVIZnJwcVlsNlZmS3pBVkVXWGRXaGNlRDZzblFfSlg3U2tzdV93NFNY?oc=5",
+      "source": "뉴스핌",
+      "date": "Sun, 20 Dec 2026 22:22:00 GMT"
     },
     {
       "title": "中사회과학원 “내년 경제성장률 4.5∼4.6% 전망”… 경기 회복 땐 4.8%",
@@ -64,12 +70,6 @@
       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOLWdTRlRPUGNBR1FacjdycExuLWVCVXg4WXV1cUlXYTJYSDczRjRzM1NiZUxkTmJuQ1pNOUNBNTVTYlZQWWJiYmRrMXpja2hqUDMzNFhXd1NRZXZIemUzQ3JfRGFJUWJNNVlNUDBSdVFiTl9ZVHBXZUljek5qQ3JVdVl2dVlYV1VmVk56dzBibThHQjloNjhYQlFrekIxUkVWRnVXN0E3SWVJQ2FUZEZrVFVFZEZBYUFNNWo4VlBGM0IzZXl3dHZBQUNENHczdHFSMUFKQmgzc2FYSUdwNzNPcy1oVGs?oc=5",
       "source": "대외경제정책연구원",
       "date": "Fri, 18 Dec 2026 17:22:08 GMT"
-    },
-    {
-      "title": "중국 경제 규모 2위 '장쑤성', 'AI·뷰티' 교류 움직임",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9RbDVKMzNJSHNPRlM3dTJCT0pwVHpXVmtrM2hGekE5NW1sUmZvMjFvZXpPWVpKMUlhcnBGdWhUWHQzaVhPV1Q4SjNvUVM?oc=5",
-      "source": "대구MBC",
-      "date": "Fri, 18 Dec 2026 07:24:40 GMT"
     },
     {
       "title": "\"유럽처럼 당할 수 없다\"…美 의회 '중국車' 금지 초강수",
