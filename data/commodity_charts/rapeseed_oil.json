@@ -2,8 +2,8 @@
   "id": "rapeseed_oil",
   "name": "채종유",
   "unit": "CNY/t",
-  "updated_at_kst": "2026-12-18T20:10:48+09:00",
-  "count": 176,
+  "updated_at_kst": "2026-12-21T21:30:26+09:00",
+  "count": 177,
   "candles": [
     {
       "time": "2025-01-01",
@@ -708,6 +708,10 @@
     {
       "time": "2026-12-18",
       "value": 10187.38
+    },
+    {
+      "time": "2026-12-21",
+      "value": 10161.32
     }
   ],
   "history_note": "Pre-2026-05: monthly observations (month-start/end). From late May 2026: daily.",

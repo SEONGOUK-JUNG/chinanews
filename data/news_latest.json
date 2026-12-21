@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-12-21T10:10:53+09:00",
+  "run_at_kst": "2026-12-21T21:30:08+09:00",
   "schema_version": "1.0",
   "sources": [
     "mining.com",
@@ -7,6 +7,48 @@
   ],
   "count": 14,
   "items": [
+    {
+      "title": "Houthis Hit Saudi Red Sea Port as Attacks Intensify",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Hit-Saudi-Red-Sea-Port-as-Attacks-Intensify.html",
+      "source": "OilPrice",
+      "date": "Mon, 21 Dec 2026 06:06:26 -0600"
+    },
+    {
+      "title": "Power squeeze threatens metals supply growth in 2027",
+      "link": "https://www.mining.com/power-squeeze-threatens-metals-supply-growth-in-2027/",
+      "source": "mining.com",
+      "date": "Mon, 21 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "Goldman Sachs Sees Upside Risk for Oil After $30 Price Crash",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Sees-Upside-Risk-for-Oil-After-30-Price-Crash.html",
+      "source": "OilPrice",
+      "date": "Mon, 21 Dec 2026 04:45:00 -0600"
+    },
+    {
+      "title": "Canada Says New Oil Pipeline Is Critical to National Security",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Canada-Says-New-Oil-Pipeline-Is-Critical-to-National-Security.html",
+      "source": "OilPrice",
+      "date": "Mon, 21 Dec 2026 03:30:00 -0600"
+    },
+    {
+      "title": "Iran War Deepens China’s Dependence on U.S. Ethane",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Iran-War-Deepens-Chinas-Dependence-on-US-Ethane.html",
+      "source": "OilPrice",
+      "date": "Mon, 21 Dec 2026 02:30:00 -0600"
+    },
+    {
+      "title": "Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html",
+      "source": "OilPrice",
+      "date": "Mon, 21 Dec 2026 01:30:00 -0600"
+    },
+    {
+      "title": "Oil Prices Rise as Houthis Target Saudi Refineries Again",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Houthis-Target-Saudi-Refineries-Again.html",
+      "source": "OilPrice",
+      "date": "Sun, 20 Dec 2026 23:45:00 -0600"
+    },
     {
       "title": "Oil Exports through Hormuz Have Rebounded, At A Cost",
       "link": "https://oilprice.com/Energy/Crude-Oil/Oil-Exports-through-Hormuz-Have-Rebounded-At-A-Cost.html",
@@ -18,42 +60,6 @@
       "link": "https://oilprice.com/Energy/Energy-General/How-the-Hormuz-Crisis-Is-Redrawing-Indias-Energy-Map.html",
       "source": "OilPrice",
       "date": "Sun, 20 Dec 2026 16:00:00 -0600"
-    },
-    {
-      "title": "Geothermal Can't Match Wind or Solar on Cost, So Why Is Everyone Piling In?",
-      "link": "https://oilprice.com/Energy/Energy-General/Geothermal-Cant-Match-Wind-or-Solar-on-Cost-So-Why-Is-Everyone-Piling-In.html",
-      "source": "OilPrice",
-      "date": "Sun, 20 Dec 2026 12:00:00 -0600"
-    },
-    {
-      "title": "Pakistan’s Solar Boom Is Shielding It From the Hormuz Crisis",
-      "link": "https://oilprice.com/Alternative-Energy/Solar-Energy/Pakistans-Solar-Boom-Is-Shielding-It-From-the-Hormuz-Crisis.html",
-      "source": "OilPrice",
-      "date": "Sun, 20 Dec 2026 10:00:00 -0600"
-    },
-    {
-      "title": "Germany May Need 50 New Power Plants to Keep the Lights On",
-      "link": "https://oilprice.com/Energy/Energy-General/Germany-May-Need-50-New-Power-Plants-to-Keep-the-Lights-On.html",
-      "source": "OilPrice",
-      "date": "Sat, 19 Dec 2026 18:00:00 -0600"
-    },
-    {
-      "title": "The AI Boom Is Fueling a New Copper Rush in Latin America",
-      "link": "https://oilprice.com/Energy/Energy-General/The-AI-Boom-Is-Fueling-a-New-Copper-Rush-in-Latin-America.html",
-      "source": "OilPrice",
-      "date": "Sat, 19 Dec 2026 16:00:00 -0600"
-    },
-    {
-      "title": "MIT Is Testing Additives That Could Stretch U.S. Uranium Fuel Further",
-      "link": "https://oilprice.com/Alternative-Energy/Nuclear-Power/MIT-Is-Testing-Additives-That-Could-Stretch-US-Uranium-Fuel-Further.html",
-      "source": "OilPrice",
-      "date": "Sat, 19 Dec 2026 14:00:00 -0600"
-    },
-    {
-      "title": "Sunlight Recycling Trick Could Dent China's Metals Grip",
-      "link": "https://oilprice.com/Energy/Energy-General/Sunlight-Recycling-Trick-Could-Dent-Chinas-Metals-Grip.html",
-      "source": "OilPrice",
-      "date": "Sat, 19 Dec 2026 12:00:00 -0600"
     },
     {
       "title": "Op-Ed: Software vs Bootware",
@@ -84,12 +90,6 @@
       "link": "https://www.mining.com/i-80-golds-cove-capital-cost-more-than-doubles/",
       "source": "mining.com",
       "date": "Fri, 18 Dec 2026 17:47:00 +0000"
-    },
-    {
-      "title": "Sprott, Yellow Cake eye $10 billion uranium fund",
-      "link": "https://www.mining.com/sprott-yellow-cake-eye-10-billion-uranium-fund/",
-      "source": "mining.com",
-      "date": "Fri, 18 Dec 2026 17:44:05 +0000"
     }
   ]
 }
