@@ -1,11 +1,11 @@
 {
-  "run_at_kst": "2026-12-21T23:31:00.194031+09:00",
+  "run_at_kst": "2026-12-22T06:40:55.812825+09:00",
   "source": "DART OpenAPI",
   "source_url": "https://opendart.fss.or.kr/",
-  "period": "20261207~20261221",
+  "period": "20261208~20261222",
   "total_companies": 20,
   "success_companies": 20,
-  "total_disclosures": 45,
+  "total_disclosures": 43,
   "disclosures": [
     {
       "stock_code": "000660",
@@ -436,26 +436,6 @@
       "rcept_no": "20261208800200",
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800200",
       "rm": "유"
-    },
-    {
-      "stock_code": "373220",
-      "corp_name": "LG에너지솔루션",
-      "report_nm": "생산중단              ",
-      "flr_nm": "LG에너지솔루션",
-      "rcept_dt": "2026-12-07",
-      "rcept_no": "20261207800244",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800244",
-      "rm": "유정"
-    },
-    {
-      "stock_code": "017670",
-      "corp_name": "DB손해보험",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "정병록",
-      "rcept_dt": "2026-12-07",
-      "rcept_no": "20261207000301",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000301",
-      "rm": ""
     }
   ]
 }
