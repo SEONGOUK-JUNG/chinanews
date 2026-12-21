@@ -1,10 +1,28 @@
 {
-  "run_at_kst": "2026-12-21T10:10:53+09:00",
+  "run_at_kst": "2026-12-21T14:10:07+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
+    {
+      "title": "세계은행 중국 올해 4.5% 성장...내년 4.3%로 둔화",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tbW1uMWs1Z1ZEeG9Cakh2ZzR4aURqLU9waVpDcHM4S0NpbmtWbkFMbUVxdVV6a2E4MFFfTXkxby1wUThfVTBmWTE5amJuVTdSTFFIX1FDSXBad9IBWEFVX3lxTE83T2s2S2xhVlZtME9NUGhwb2lkZnR1V0lpa3QwVUpWUXlQUHhFdHBMTVM1SlBZc2dVdlU4WjludzRYdklZYnZIc3l4cXoxcGtBNm1YeHhaZ3U?oc=5",
+      "source": "아주경제",
+      "date": "Mon, 21 Dec 2026 03:42:43 GMT"
+    },
+    {
+      "title": "트럼프 “녹색 사기에 나라 망한다”라더니…중국은 오히려 돈방석 [이슈+]",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZQ2JWR051UXhsU3ZGU2E3RnU5Rng4ZHVsNUdPVFhkT1RuSmVFQjdGSC1nQW9PNFcxN21zbHJLRC1vY1pVYllxdkhHNDU1N2l5anFVenhrMS1QUDhKXzhwcTl3?oc=5",
+      "source": "에너지경제신문",
+      "date": "Mon, 21 Dec 2026 02:41:10 GMT"
+    },
+    {
+      "title": "내수 부진에도 금리 인하 주저, 중국 사실상 기준금리 19개월째 동결",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUmwydUExZFNwV1Zxemc2R0RWQmM0Mld5a1k2eTI0b0lSUUdnMGRlTlA3ZEtPWGRJSFQtWnFDQVpmcFVzeXBJTWJNOWdTWkpxWnRPaVB2dFE1T3N6Y0M0YXhybnZFLUt5ck0wNHpHV1VOUHpQRkttWXBjcjd5dVVDWA?oc=5",
+      "source": "이데일리",
+      "date": "Mon, 21 Dec 2026 02:39:55 GMT"
+    },
     {
       "title": "[만평] 중국 경제 규모 2위 '장쑤성', 지역 AI, 의료, 뷰티 산업에 협력 요청",
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5NX21KdG1zMkItOGxRVzkxcnhIWmNNeWpZYlg3Ty0xTnJxNWZUSFcwaVhQcExJdE9QV0J6aDBsRk1tWTBNUGExbjlkRTU?oc=5",
@@ -16,18 +34,6 @@
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5PX0pvSDViM2FTZXh3N0ZLd090bTZEV1JJeXZMRzBhM29XM2lnSXhxaWxOUjVIZnJwcVlsNlZmS3pBVkVXWGRXaGNlRDZzblFfSlg3U2tzdV93NFNY?oc=5",
       "source": "뉴스핌",
       "date": "Sun, 20 Dec 2026 22:22:00 GMT"
-    },
-    {
-      "title": "中사회과학원 “내년 경제성장률 4.5∼4.6% 전망”… 경기 회복 땐 4.8%",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGMkUxbnpmdVZka2h5NWxXb3Rjb05GbjVramxkLVBjZjRhZ2FSZlZiaklwOW10ZWE2OXE4STk4Q2VsbTRpaG5zU3RESWVFYWhlbFJJZVd6OW80VWxITjZsNzBzXzlzSUNTQVE?oc=5",
-      "source": "천지일보",
-      "date": "Sun, 20 Dec 2026 14:55:20 GMT"
-    },
-    {
-      "title": "내년 中 경제성장률 4.5∼4.6% 전망",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZR3Z4VWI2b19KaGxtaE9OMGlaSDY3enNyTURmb0dwdERRNGoyZWdBUFJhdXZhRTR2c2RoM3ZsU0x3V0p0NzhsTklvMER1NEtMNUpQMWNKUlRlOWlRU3Rld3F3UWFHLVI0eEJPSkFB?oc=5",
-      "source": "아시아투데이",
-      "date": "Sun, 20 Dec 2026 14:35:11 GMT"
     },
     {
       "title": "中사회과학원 부원장 \"내년 경제성장률 4.5∼4.6% 전망\"",
@@ -64,12 +70,6 @@
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrT2dEYUdwV1RPVlBLZ3VBMEdtR1QwaFRQMGJXcnloOUl6OFFuT2M2RlhpZVN2OUpzd3JyTG90MWR6QUoxOWdnVG9jVkpNMVljN0VCdkxxLW9za2dORjRYQzMyWVFxWjhvaG1xZnpJekM?oc=5",
       "source": "위키리크스한국",
       "date": "Sat, 19 Dec 2026 20:55:00 GMT"
-    },
-    {
-      "title": "중국경제 중장기 성장 전망과 성장구조 변화에 대한 연구 | 중장기통상전략연구 | 보고서 | 발간물",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOLWdTRlRPUGNBR1FacjdycExuLWVCVXg4WXV1cUlXYTJYSDczRjRzM1NiZUxkTmJuQ1pNOUNBNTVTYlZQWWJiYmRrMXpja2hqUDMzNFhXd1NRZXZIemUzQ3JfRGFJUWJNNVlNUDBSdVFiTl9ZVHBXZUljek5qQ3JVdVl2dVlYV1VmVk56dzBibThHQjloNjhYQlFrekIxUkVWRnVXN0E3SWVJQ2FUZEZrVFVFZEZBYUFNNWo4VlBGM0IzZXl3dHZBQUNENHczdHFSMUFKQmgzc2FYSUdwNzNPcy1oVGs?oc=5",
-      "source": "대외경제정책연구원",
-      "date": "Fri, 18 Dec 2026 17:22:08 GMT"
     },
     {
       "title": "\"유럽처럼 당할 수 없다\"…美 의회 '중국車' 금지 초강수",
