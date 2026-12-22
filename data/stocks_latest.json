@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-12-22T06:40:12.449879+09:00",
+  "run_at_kst": "2026-12-22T09:30:13.838609+09:00",
   "sources": {
     "a_stocks": "AkShare (Eastmoney via 中国证监会)",
     "hk_us_kr": "Yahoo Finance (yfinance)"
@@ -381,7 +381,7 @@
       "ex": "Hong Kong",
       "sector": "Financials",
       "type": "hk_stock",
-      "price": 7.71,
+      "price": 7.7,
       "prev_close": 7.64,
       "change_pct": 0.85,
       "currency": "HKD",
@@ -702,18 +702,18 @@
       "id": "kospi",
       "name": "KOSPI",
       "type": "index",
-      "price": 5290.34,
-      "prev_close": 5122.09,
-      "change_pct": 3.28,
+      "price": 5253.28,
+      "prev_close": 5281.99,
+      "change_pct": -0.54,
       "found": true
     },
     {
       "id": "kosdaq",
       "name": "KOSDAQ",
       "type": "index",
-      "price": 759.19,
-      "prev_close": 745.12,
-      "change_pct": 1.89,
+      "price": 753.46,
+      "prev_close": 757.13,
+      "change_pct": -0.48,
       "found": true
     },
     {
