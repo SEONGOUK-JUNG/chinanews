@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-12-22T07:20:07+09:00",
+  "run_at_kst": "2026-12-22T10:10:08+09:00",
   "schema_version": "1.0",
   "sources": [
     "mining.com",
@@ -7,6 +7,18 @@
   ],
   "count": 14,
   "items": [
+    {
+      "title": "China Ships 505 Kilograms of Gallium to a U.S. Market That Needs 20 Tons",
+      "link": "https://oilprice.com/Metals/Commodities/China-Ships-505-Kilograms-of-Gallium-to-a-US-Market-That-Needs-20-Tons.html",
+      "source": "OilPrice",
+      "date": "Mon, 21 Dec 2026 18:00:00 -0600"
+    },
+    {
+      "title": "Saudi Arabia Overtakes Russia as China’s Top Oil Supplier in November",
+      "link": "https://oilprice.com/Energy/Crude-Oil/Saudi-Arabia-Overtakes-Russia-as-Chinas-Top-Oil-Supplier-in-November.html",
+      "source": "OilPrice",
+      "date": "Mon, 21 Dec 2026 17:00:00 -0600"
+    },
     {
       "title": "BAAJA Cuts Federal Red Tape, but Solar's Real Bottleneck Is Local",
       "link": "https://oilprice.com/Alternative-Energy/Solar-Energy/BAAJA-Cuts-Federal-Red-Tape-but-Solars-Real-Bottleneck-Is-Local.html",
@@ -66,18 +78,6 @@
       "link": "https://oilprice.com/Latest-Energy-News/World-News/ExxonMobil-Wins-Brazils-First-Bacalhau-Cargo-Since-Shutdown.html",
       "source": "OilPrice",
       "date": "Mon, 21 Dec 2026 12:30:00 -0600"
-    },
-    {
-      "title": "Why Colombia Cannot Bomb Its Way Out of the Cocaine Crisis",
-      "link": "https://oilprice.com/Geopolitics/South-America/Why-Colombia-Cannot-Bomb-Its-Way-Out-of-the-Cocaine-Crisis.html",
-      "source": "OilPrice",
-      "date": "Mon, 21 Dec 2026 12:00:00 -0600"
-    },
-    {
-      "title": "Washington Moves Against Cuba's Solar Supply",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Washington-Moves-Against-Cubas-Solar-Supply.html",
-      "source": "OilPrice",
-      "date": "Mon, 21 Dec 2026 11:30:00 -0600"
     },
     {
       "title": "Vista Energy wins Argentina’s tax breaks for $5.8 billion Vaca Muerta project",
