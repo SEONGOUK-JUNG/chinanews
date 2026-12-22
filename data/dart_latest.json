@@ -1,20 +1,90 @@
 {
-  "run_at_kst": "2026-12-22T13:03:01.576258+09:00",
+  "run_at_kst": "2026-12-22T15:46:38.913557+09:00",
   "source": "DART OpenAPI",
   "source_url": "https://opendart.fss.or.kr/",
   "period": "20261208~20261222",
   "total_companies": 20,
   "success_companies": 20,
-  "total_disclosures": 43,
+  "total_disclosures": 46,
   "disclosures": [
     {
       "stock_code": "000660",
       "corp_name": "SK하이닉스",
-      "report_nm": "자기주식취득결과보고서",
+      "report_nm": "동일인등출자계열회사와의상품ㆍ용역거래",
       "flr_nm": "SK하이닉스",
-      "rcept_dt": "2026-12-21",
-      "rcept_no": "20261221000336",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000336",
+      "rcept_dt": "2026-12-22",
+      "rcept_no": "20261222000456",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000456",
+      "rm": "공"
+    },
+    {
+      "stock_code": "000660",
+      "corp_name": "SK하이닉스",
+      "report_nm": "동일인등출자계열회사와의상품ㆍ용역거래",
+      "flr_nm": "SK하이닉스",
+      "rcept_dt": "2026-12-22",
+      "rcept_no": "20261222000452",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000452",
+      "rm": "공"
+    },
+    {
+      "stock_code": "000660",
+      "corp_name": "SK하이닉스",
+      "report_nm": "동일인등출자계열회사와의상품ㆍ용역거래",
+      "flr_nm": "SK하이닉스",
+      "rcept_dt": "2026-12-22",
+      "rcept_no": "20261222000445",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000445",
+      "rm": "공"
+    },
+    {
+      "stock_code": "000660",
+      "corp_name": "SK하이닉스",
+      "report_nm": "동일인등출자계열회사와의상품ㆍ용역거래",
+      "flr_nm": "SK하이닉스",
+      "rcept_dt": "2026-12-22",
+      "rcept_no": "20261222000434",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000434",
+      "rm": "공"
+    },
+    {
+      "stock_code": "000660",
+      "corp_name": "SK하이닉스",
+      "report_nm": "동일인등출자계열회사와의상품ㆍ용역거래",
+      "flr_nm": "SK하이닉스",
+      "rcept_dt": "2026-12-22",
+      "rcept_no": "20261222000415",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000415",
+      "rm": "공"
+    },
+    {
+      "stock_code": "005490",
+      "corp_name": "POSCO홀딩스",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "flr_nm": "천현진",
+      "rcept_dt": "2026-12-22",
+      "rcept_no": "20261222000291",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000291",
+      "rm": ""
+    },
+    {
+      "stock_code": "005490",
+      "corp_name": "POSCO홀딩스",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "flr_nm": "김성태",
+      "rcept_dt": "2026-12-22",
+      "rcept_no": "20261222000275",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000275",
+      "rm": ""
+    },
+    {
+      "stock_code": "005490",
+      "corp_name": "POSCO홀딩스",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "flr_nm": "변상칠",
+      "rcept_dt": "2026-12-22",
+      "rcept_no": "20261222000228",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000228",
       "rm": ""
     },
     {
@@ -45,46 +115,6 @@
       "rcept_dt": "2026-12-18",
       "rcept_no": "20261218800130",
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800130",
-      "rm": "유"
-    },
-    {
-      "stock_code": "000660",
-      "corp_name": "SK하이닉스",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "김경훈",
-      "rcept_dt": "2026-12-17",
-      "rcept_no": "20261217000584",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000584",
-      "rm": ""
-    },
-    {
-      "stock_code": "000660",
-      "corp_name": "SK하이닉스",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "이강욱",
-      "rcept_dt": "2026-12-17",
-      "rcept_no": "20261217000579",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000579",
-      "rm": ""
-    },
-    {
-      "stock_code": "000660",
-      "corp_name": "SK하이닉스",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "안현",
-      "rcept_dt": "2026-12-17",
-      "rcept_no": "20261217000575",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000575",
-      "rm": ""
-    },
-    {
-      "stock_code": "000660",
-      "corp_name": "SK하이닉스",
-      "report_nm": "조회공시요구(풍문또는보도)에대한답변(미확정)              ",
-      "flr_nm": "SK하이닉스",
-      "rcept_dt": "2026-12-17",
-      "rcept_no": "20261217800724",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800724",
       "rm": "유"
     },
     {
