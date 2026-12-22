@@ -1,21 +1,45 @@
 {
-  "run_at_kst": "2026-12-22T14:10:07+09:00",
+  "run_at_kst": "2026-12-22T21:42:37+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
     {
+      "title": "그린테크 중국 경제 기여도는?...성장과 무역흑자 견인",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UUmgxam91TVFVTDVQX0ZjNDdkOUJsUEd3TGN3MGFqR3U0dnF1NGVNUVpXd2NxdFhMeVFoaWFrTWxWTjNEakpHbGhjbHJnVzRGUzZaN2h4SE1jbEd0RnJZbnpCMWd5YjBYZHdsUw?oc=5",
+      "source": "ESG경제",
+      "date": "Tue, 22 Dec 2026 09:33:44 GMT"
+    },
+    {
+      "title": "[2027 중국전망] 수출 둔화에 내수 회복도... 예상 성장률 4% 초중반",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fNzZQLWRoNnNycW0zNjZLN2NWTXVpOHdSZ2FVMmYxcXo3MlJ5WHlNM2pGRE1aNGs3RTJlVGszVkktcFBnY1A2ZHRlYlVubkNsXzFQeUVsSFVGdFZo?oc=5",
+      "source": "뉴스핌",
+      "date": "Tue, 22 Dec 2026 08:14:00 GMT"
+    },
+    {
+      "title": "中, 2년 만에 日 재계 인사 초청…얼어붙은 중·일 관계 풀리나",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iWGpYZW1Wd3VnNS1GSlFPTlVXMjdJREZVc2JMcDQ2TGlJRUg0SUVUOUpyNFFKU3Zmc1RBVGttY1l5SnROU0x5T0N2b0JQblEtZEdublRWUUs2UQ?oc=5",
+      "source": "아주경제",
+      "date": "Tue, 22 Dec 2026 07:13:55 GMT"
+    },
+    {
+      "title": "내년 중국 경제 더 꺾이나, 한은 “경제성장률 4% 초중반 예상”",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN1IzSkJOQzZGSlZqRjV4V0hhZUFsc3R3d1ZvZlc1bkdwYW5KWkdLMXhEX0RoWURwNGtvLUdXMExqdkdzM3Fwd2gyNWNHNU5ybW1BSFBraUFJNVp5V0k3VUJ5OUlJbzk0Z0wtTUFETXQ2SU93ejduSFRJaDN3ZmJKLQ?oc=5",
+      "source": "이데일리",
+      "date": "Tue, 22 Dec 2026 06:07:49 GMT"
+    },
+    {
+      "title": "중국이 다시 쓰는 글로벌 원자재 지형도",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vSVcxbVNPR3dOOE92RXhjRHAwX01CeWhTTjVDSDIzY1ExRDlfRDc4MDlrQk9WYk9EM0l5T1laNGZtODNUaTcxSGc4b2Fsb1N3SWcxc2hCUzZNUQ?oc=5",
+      "source": "네이버페이 머니스토리",
+      "date": "Tue, 22 Dec 2026 04:31:21 GMT"
+    },
+    {
       "title": "[2026 중국결산] (하) 10대 키워드로 돌아본 중국, 성장 모델 선진국형으로 대수술",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16Y2ZpZUtjR1lUZ3BNd3YyUTVDbXR3X2VjbW5TZy1pLVZwMWxvVVRPZGx0dkd2SWVCbVBlWks3SmxkQnJBUXJHU0EtZHd6ZlFiellUMWt4V0pFSjV1?oc=5",
       "source": "뉴스핌",
       "date": "Tue, 22 Dec 2026 03:04:00 GMT"
-    },
-    {
-      "title": "[2026 중국결산] (상) 10대 키워드로 돌아본 중국, 성장 모델 선진국형으로 대수술",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CX1RCNGg0SDNFZzJWMGZsSXNIdHlsOXZBaDdNejFMWkF1UDV0UEwxVDhYeFo1Um9kckk0Yzkxd2hTLVhhZmw5Q2tIdGRXQkNia1haN0RBMzBQdDNi?oc=5",
-      "source": "뉴스핌",
-      "date": "Tue, 22 Dec 2026 03:00:00 GMT"
     },
     {
       "title": "중국에 목줄 잡힌 北 경제…팔 곳도 살 곳도 사실상 한 곳뿐",
@@ -42,34 +66,10 @@
       "date": "Mon, 21 Dec 2026 11:34:00 GMT"
     },
     {
-      "title": "중국이 다시 쓰는 글로벌 원자재 지형도",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vSVcxbVNPR3dOOE92RXhjRHAwX01CeWhTTjVDSDIzY1ExRDlfRDc4MDlrQk9WYk9EM0l5T1laNGZtODNUaTcxSGc4b2Fsb1N3SWcxc2hCUzZNUQ?oc=5",
-      "source": "네이버페이 머니스토리",
-      "date": "Mon, 21 Dec 2026 08:30:42 GMT"
-    },
-    {
-      "title": "중 사회과학원 “내년 성장률 4.5~4.8%…첨단 제조업·AI 산업이 견인”",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtNzlqSkxzUjB4RXNuNTlOb3RNVHQ3NUFGSkYzd0V1MllSbmdRLS1yVjByeWhoY2prc255MS1MeFVfNmEzQWhLRE9NS1BlR0Y5M2JWU0VVbEkwUDN3T1BDSHg2SkMyU1FVSEFFVA?oc=5",
-      "source": "한겨레",
-      "date": "Mon, 21 Dec 2026 06:15:00 GMT"
-    },
-    {
-      "title": "R] 중국 경제 규모 2위 '장쑤성', 'AI·뷰티' 교류 움직임",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0RS1aVE5tbjFSVGNlMkFLX0hyc3FUWG1wQXJoRVhTdnBabF8xUndUM3VsN3FxZmxXVk5PWXMzRWVUcXZCY0szbDhwN2pvMUVYTmdXeU0xWkRiUlRsdmVxWlJKVHBjOVYt?oc=5",
-      "source": "안동MBC",
-      "date": "Mon, 21 Dec 2026 05:50:10 GMT"
-    },
-    {
-      "title": "세계은행 중국 올해 4.5% 성장...내년 4.3%로 둔화",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tbW1uMWs1Z1ZEeG9Cakh2ZzR4aURqLU9waVpDcHM4S0NpbmtWbkFMbUVxdVV6a2E4MFFfTXkxby1wUThfVTBmWTE5amJuVTdSTFFIX1FDSXBad9IBWEFVX3lxTE83T2s2S2xhVlZtME9NUGhwb2lkZnR1V0lpa3QwVUpWUXlQUHhFdHBMTVM1SlBZc2dVdlU4WjludzRYdklZYnZIc3l4cXoxcGtBNm1YeHhaZ3U?oc=5",
+      "title": "세계은행 \"중국 올해 4.5% 성장...내년 4.3%로 둔화\"",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tbW1uMWs1Z1ZEeG9Cakh2ZzR4aURqLU9waVpDcHM4S0NpbmtWbkFMbUVxdVV6a2E4MFFfTXkxby1wUThfVTBmWTE5amJuVTdSTFFIX1FDSXBadw?oc=5",
       "source": "아주경제",
       "date": "Mon, 21 Dec 2026 03:42:43 GMT"
-    },
-    {
-      "title": "[2027 중국전망] 양띠해 중국 예상 성장률 4%대 중반, 내수·부동산 회복이 관건",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5PX0pvSDViM2FTZXh3N0ZLd090bTZEV1JJeXZMRzBhM29XM2lnSXhxaWxOUjVIZnJwcVlsNlZmS3pBVkVXWGRXaGNlRDZzblFfSlg3U2tzdV93NFNY?oc=5",
-      "source": "뉴스핌",
-      "date": "Sun, 20 Dec 2026 22:22:00 GMT"
     },
     {
       "title": "[AI 프리즘] 과잉 투자·수익성 악화 덫에 걸린 중국 AI…경제 논리 삼킨 미중 기술 경쟁의 위험",
