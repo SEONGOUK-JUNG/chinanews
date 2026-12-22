@@ -1,20 +1,40 @@
 {
-  "run_at_kst": "2026-12-22T15:46:38.913557+09:00",
+  "run_at_kst": "2026-12-22T23:31:03.825185+09:00",
   "source": "DART OpenAPI",
   "source_url": "https://opendart.fss.or.kr/",
   "period": "20261208~20261222",
   "total_companies": 20,
   "success_companies": 20,
-  "total_disclosures": 46,
+  "total_disclosures": 51,
   "disclosures": [
     {
       "stock_code": "000660",
       "corp_name": "SK하이닉스",
-      "report_nm": "동일인등출자계열회사와의상품ㆍ용역거래",
+      "report_nm": "특수관계인에대한증여",
       "flr_nm": "SK하이닉스",
       "rcept_dt": "2026-12-22",
-      "rcept_no": "20261222000456",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000456",
+      "rcept_no": "20261222000515",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000515",
+      "rm": "공"
+    },
+    {
+      "stock_code": "000660",
+      "corp_name": "SK하이닉스",
+      "report_nm": "특수관계인에대한부동산임대",
+      "flr_nm": "SK하이닉스",
+      "rcept_dt": "2026-12-22",
+      "rcept_no": "20261222000511",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000511",
+      "rm": "공"
+    },
+    {
+      "stock_code": "000660",
+      "corp_name": "SK하이닉스",
+      "report_nm": "특수관계인에대한부동산임대",
+      "flr_nm": "SK하이닉스",
+      "rcept_dt": "2026-12-22",
+      "rcept_no": "20261222000509",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000509",
       "rm": "공"
     },
     {
@@ -23,8 +43,8 @@
       "report_nm": "동일인등출자계열회사와의상품ㆍ용역거래",
       "flr_nm": "SK하이닉스",
       "rcept_dt": "2026-12-22",
-      "rcept_no": "20261222000452",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000452",
+      "rcept_no": "20261222000498",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000498",
       "rm": "공"
     },
     {
@@ -33,28 +53,8 @@
       "report_nm": "동일인등출자계열회사와의상품ㆍ용역거래",
       "flr_nm": "SK하이닉스",
       "rcept_dt": "2026-12-22",
-      "rcept_no": "20261222000445",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000445",
-      "rm": "공"
-    },
-    {
-      "stock_code": "000660",
-      "corp_name": "SK하이닉스",
-      "report_nm": "동일인등출자계열회사와의상품ㆍ용역거래",
-      "flr_nm": "SK하이닉스",
-      "rcept_dt": "2026-12-22",
-      "rcept_no": "20261222000434",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000434",
-      "rm": "공"
-    },
-    {
-      "stock_code": "000660",
-      "corp_name": "SK하이닉스",
-      "report_nm": "동일인등출자계열회사와의상품ㆍ용역거래",
-      "flr_nm": "SK하이닉스",
-      "rcept_dt": "2026-12-22",
-      "rcept_no": "20261222000415",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000415",
+      "rcept_no": "20261222000481",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000481",
       "rm": "공"
     },
     {
@@ -88,6 +88,76 @@
       "rm": ""
     },
     {
+      "stock_code": "105560",
+      "corp_name": "삼성물산",
+      "report_nm": "특수관계인과의보험거래",
+      "flr_nm": "삼성물산",
+      "rcept_dt": "2026-12-22",
+      "rcept_no": "20261222000617",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000617",
+      "rm": "공"
+    },
+    {
+      "stock_code": "105560",
+      "corp_name": "삼성물산",
+      "report_nm": "특수관계인과의보험거래",
+      "flr_nm": "삼성물산",
+      "rcept_dt": "2026-12-22",
+      "rcept_no": "20261222000614",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000614",
+      "rm": "공"
+    },
+    {
+      "stock_code": "105560",
+      "corp_name": "삼성물산",
+      "report_nm": "특수관계인과의보험거래",
+      "flr_nm": "삼성물산",
+      "rcept_dt": "2026-12-22",
+      "rcept_no": "20261222000604",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000604",
+      "rm": "공"
+    },
+    {
+      "stock_code": "105560",
+      "corp_name": "삼성물산",
+      "report_nm": "특수관계인과의보험거래",
+      "flr_nm": "삼성물산",
+      "rcept_dt": "2026-12-22",
+      "rcept_no": "20261222000596",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000596",
+      "rm": "공"
+    },
+    {
+      "stock_code": "105560",
+      "corp_name": "삼성물산",
+      "report_nm": "[기재정정]특수관계인과의보험거래",
+      "flr_nm": "삼성물산",
+      "rcept_dt": "2026-12-22",
+      "rcept_no": "20261222000590",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000590",
+      "rm": "공"
+    },
+    {
+      "stock_code": "017670",
+      "corp_name": "DB손해보험",
+      "report_nm": "기타경영사항(자율공시)              ",
+      "flr_nm": "DB손해보험",
+      "rcept_dt": "2026-12-22",
+      "rcept_no": "20261222800807",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800807",
+      "rm": "유"
+    },
+    {
+      "stock_code": "017670",
+      "corp_name": "DB손해보험",
+      "report_nm": "주식소각결정              ",
+      "flr_nm": "DB손해보험",
+      "rcept_dt": "2026-12-22",
+      "rcept_no": "20261222800732",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800732",
+      "rm": "유"
+    },
+    {
       "stock_code": "005930",
       "corp_name": "삼성전자",
       "report_nm": "주식등의대량보유상황보고서(일반)",
@@ -106,16 +176,6 @@
       "rcept_no": "20261218000376",
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000376",
       "rm": "공"
-    },
-    {
-      "stock_code": "105560",
-      "corp_name": "삼성물산",
-      "report_nm": "단일판매ㆍ공급계약체결              ",
-      "flr_nm": "삼성물산",
-      "rcept_dt": "2026-12-18",
-      "rcept_no": "20261218800130",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800130",
-      "rm": "유"
     },
     {
       "stock_code": "035420",
@@ -195,16 +255,6 @@
       "rcept_dt": "2026-12-16",
       "rcept_no": "20261216800180",
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800180",
-      "rm": "유"
-    },
-    {
-      "stock_code": "105560",
-      "corp_name": "삼성물산",
-      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
-      "flr_nm": "삼성물산",
-      "rcept_dt": "2026-12-16",
-      "rcept_no": "20261216801863",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801863",
       "rm": "유"
     },
     {
@@ -456,16 +506,6 @@
       "rcept_no": "20261208000195",
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000195",
       "rm": ""
-    },
-    {
-      "stock_code": "373220",
-      "corp_name": "LG에너지솔루션",
-      "report_nm": "[기재정정]생산중단              ",
-      "flr_nm": "LG에너지솔루션",
-      "rcept_dt": "2026-12-08",
-      "rcept_no": "20261208800200",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800200",
-      "rm": "유"
     }
   ]
 }
