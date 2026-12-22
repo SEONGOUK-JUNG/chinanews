@@ -1,11 +1,11 @@
 {
-  "run_at_kst": "2026-12-22T23:31:03.825185+09:00",
+  "run_at_kst": "2026-12-23T06:40:58.911534+09:00",
   "source": "DART OpenAPI",
   "source_url": "https://opendart.fss.or.kr/",
-  "period": "20261208~20261222",
+  "period": "20261209~20261223",
   "total_companies": 20,
   "success_companies": 20,
-  "total_disclosures": 51,
+  "total_disclosures": 46,
   "disclosures": [
     {
       "stock_code": "000660",
@@ -466,46 +466,6 @@
       "rcept_no": "20261209800011",
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800011",
       "rm": "유"
-    },
-    {
-      "stock_code": "006400",
-      "corp_name": "삼성SDI",
-      "report_nm": "최대주주등소유주식변동신고서              ",
-      "flr_nm": "삼성SDI",
-      "rcept_dt": "2026-12-08",
-      "rcept_no": "20261208800170",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800170",
-      "rm": "유"
-    },
-    {
-      "stock_code": "035720",
-      "corp_name": "카카오",
-      "report_nm": "[기재정정]주식매수선택권부여에관한신고",
-      "flr_nm": "카카오",
-      "rcept_dt": "2026-12-08",
-      "rcept_no": "20261208000199",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000199",
-      "rm": ""
-    },
-    {
-      "stock_code": "035720",
-      "corp_name": "카카오",
-      "report_nm": "[기재정정]주식매수선택권부여에관한신고",
-      "flr_nm": "카카오",
-      "rcept_dt": "2026-12-08",
-      "rcept_no": "20261208000197",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000197",
-      "rm": ""
-    },
-    {
-      "stock_code": "035720",
-      "corp_name": "카카오",
-      "report_nm": "[기재정정]주식매수선택권부여에관한신고",
-      "flr_nm": "카카오",
-      "rcept_dt": "2026-12-08",
-      "rcept_no": "20261208000195",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000195",
-      "rm": ""
     }
   ]
 }
