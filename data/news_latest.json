@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-12-23T10:10:07+09:00",
+  "run_at_kst": "2026-12-23T21:30:09+09:00",
   "schema_version": "1.0",
   "sources": [
     "mining.com",
@@ -7,6 +7,42 @@
   ],
   "count": 14,
   "items": [
+    {
+      "title": "Climate risks could cut Chile copper projects value by 58%",
+      "link": "https://www.mining.com/climate-risks-could-cut-chile-copper-project-value-by-58/",
+      "source": "mining.com",
+      "date": "Wed, 23 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "European Gas Prices Jump as Two LNG Tankers Are Hit Near Hormuz",
+      "link": "https://oilprice.com/Energy/Energy-General/European-Gas-Prices-Jump-as-Two-LNG-Tankers-Are-Hit-Near-Hormuz.html",
+      "source": "OilPrice",
+      "date": "Wed, 23 Dec 2026 06:00:00 -0600"
+    },
+    {
+      "title": "Iran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Reports-Another-Oil-Tanker-Ablaze-Near-the-Strait-of-Hormuz.html",
+      "source": "OilPrice",
+      "date": "Wed, 23 Dec 2026 04:00:00 -0600"
+    },
+    {
+      "title": "IEA Chief Warns Iran War Will Reshape Global Energy for 25 Years",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/IEA-Chief-Warns-Iran-War-Will-Reshape-Global-Energy-for-25-Years.html",
+      "source": "OilPrice",
+      "date": "Wed, 23 Dec 2026 02:40:00 -0600"
+    },
+    {
+      "title": "Woodside Ships First LNG From $12.5 Billion Scarborough Project",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Woodside-Ships-First-LNG-From-125-Billion-Scarborough-Project.html",
+      "source": "OilPrice",
+      "date": "Wed, 23 Dec 2026 01:35:00 -0600"
+    },
+    {
+      "title": "Oil Prices Fall as Trump Signals No Immediate Strikes on Iran",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Fall-as-Trump-Signals-No-Immediate-Strikes-on-Iran.html",
+      "source": "OilPrice",
+      "date": "Tue, 22 Dec 2026 23:38:00 -0600"
+    },
     {
       "title": "Industry Surveys Point To Higher Oil for Longer",
       "link": "https://oilprice.com/Energy/Crude-Oil/Industry-Surveys-Point-To-Higher-Oil-for-Longer.html",
@@ -26,40 +62,10 @@
       "date": "Tue, 22 Dec 2026 16:00:00 -0600"
     },
     {
-      "title": "US Petroleum Inventories See Big Gains",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/US-Petroleum-Inventories-See-Big-Gains.html",
-      "source": "OilPrice",
-      "date": "Tue, 22 Dec 2026 16:00:00 -0600"
-    },
-    {
-      "title": "OPEC Loses Its Grip on Oil Markets After Iran War",
-      "link": "https://oilprice.com/Energy/Crude-Oil/OPEC-Loses-Its-Grip-on-Oil-Markets-After-Iran-War.html",
-      "source": "OilPrice",
-      "date": "Tue, 22 Dec 2026 15:00:00 -0600"
-    },
-    {
-      "title": "Iraq’s Oil Smuggling Crackdown Could Make or Break Its Prime Minister",
-      "link": "https://oilprice.com/Geopolitics/Middle-East/Iraqs-Oil-Smuggling-Crackdown-Could-Make-or-Break-Its-Prime-Minister.html",
-      "source": "OilPrice",
-      "date": "Tue, 22 Dec 2026 14:00:00 -0600"
-    },
-    {
       "title": "Australia slashes its own 2027 spodumene price forecast by almost a third on rising supply, EV doubts",
       "link": "https://www.mining.com/australia-slashes-its-own-2027-spodumene-price-forecast-by-almost-a-third-on-rising-supply-ev-doubts/",
       "source": "mining.com",
       "date": "Tue, 22 Dec 2026 19:34:37 +0000"
-    },
-    {
-      "title": "American Nuclear Giant Eyes 680 MW Power Plant in Uzbekistan",
-      "link": "https://oilprice.com/Alternative-Energy/Nuclear-Power/American-Nuclear-Giant-Eyes-680-MW-Power-Plant-in-Uzbekistan.html",
-      "source": "OilPrice",
-      "date": "Tue, 22 Dec 2026 13:00:00 -0600"
-    },
-    {
-      "title": "Nigeria Bets $2.5 Billion on Turning Wasted Gas Into Exports",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Nigeria-Bets-25-Billion-on-Turning-Wasted-Gas-Into-Exports.html",
-      "source": "OilPrice",
-      "date": "Tue, 22 Dec 2026 12:30:00 -0600"
     },
     {
       "title": "Lloyds Metals signs term sheet to revive Panguna copper-gold mine",
@@ -84,12 +90,6 @@
       "link": "https://www.mining.com/los-bronces-spill-from-power-failure-to-mine-shutdown/",
       "source": "mining.com",
       "date": "Tue, 22 Dec 2026 15:48:36 +0000"
-    },
-    {
-      "title": "Congo clears eight miners to resume copper shipments",
-      "link": "https://www.mining.com/congo-clears-eight-miners-to-resume-copper-shipments/",
-      "source": "mining.com",
-      "date": "Tue, 22 Dec 2026 15:23:00 +0000"
     }
   ]
 }
