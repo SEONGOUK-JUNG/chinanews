@@ -1,12 +1,22 @@
 {
-  "run_at_kst": "2026-12-23T09:31:15.294323+09:00",
+  "run_at_kst": "2026-12-23T13:01:09.658763+09:00",
   "source": "DART OpenAPI",
   "source_url": "https://opendart.fss.or.kr/",
   "period": "20261209~20261223",
   "total_companies": 20,
   "success_companies": 20,
-  "total_disclosures": 46,
+  "total_disclosures": 47,
   "disclosures": [
+    {
+      "stock_code": "035720",
+      "corp_name": "카카오",
+      "report_nm": "회사분할결정(종속회사의주요경영사항)              ",
+      "flr_nm": "카카오",
+      "rcept_dt": "2026-12-23",
+      "rcept_no": "20261223800117",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800117",
+      "rm": "유"
+    },
     {
       "stock_code": "000660",
       "corp_name": "SK하이닉스",
