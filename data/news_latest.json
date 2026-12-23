@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-12-23T07:20:07+09:00",
+  "run_at_kst": "2026-12-23T10:10:07+09:00",
   "schema_version": "1.0",
   "sources": [
     "mining.com",
@@ -8,8 +8,26 @@
   "count": 14,
   "items": [
     {
+      "title": "Industry Surveys Point To Higher Oil for Longer",
+      "link": "https://oilprice.com/Energy/Crude-Oil/Industry-Surveys-Point-To-Higher-Oil-for-Longer.html",
+      "source": "OilPrice",
+      "date": "Tue, 22 Dec 2026 19:00:00 -0600"
+    },
+    {
+      "title": "Iranian Oil Still Moved Through Iraq in November Despite U.S. Blockade, FGE Says",
+      "link": "https://oilprice.com/Energy/Crude-Oil/Iranian-Oil-Still-Moved-Through-Iraq-in-November-Despite-US-Blockade-FGE-Says.html",
+      "source": "OilPrice",
+      "date": "Tue, 22 Dec 2026 18:00:00 -0600"
+    },
+    {
       "title": "BAAJA Puts Utilities’ Profit Machine Under Pressure",
       "link": "https://oilprice.com/Energy/Energy-General/BAAJA-Puts-Utilities-Profit-Machine-Under-Pressure.html",
+      "source": "OilPrice",
+      "date": "Tue, 22 Dec 2026 16:00:00 -0600"
+    },
+    {
+      "title": "US Petroleum Inventories See Big Gains",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/US-Petroleum-Inventories-See-Big-Gains.html",
       "source": "OilPrice",
       "date": "Tue, 22 Dec 2026 16:00:00 -0600"
     },
@@ -44,18 +62,6 @@
       "date": "Tue, 22 Dec 2026 12:30:00 -0600"
     },
     {
-      "title": "Rubio Suggests the Iran War Is Becoming the New Normal for Global Oil Markets",
-      "link": "https://oilprice.com/Energy/Energy-General/Rubio-Suggests-the-Iran-War-Is-Becoming-the-New-Normal-for-Global-Oil-Markets.html",
-      "source": "OilPrice",
-      "date": "Tue, 22 Dec 2026 12:00:00 -0600"
-    },
-    {
-      "title": "Shell Ditches More Renewable Energy Assets",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Shell-Ditches-More-Renewable-Energy-Assets.html",
-      "source": "OilPrice",
-      "date": "Tue, 22 Dec 2026 11:30:00 -0600"
-    },
-    {
       "title": "Lloyds Metals signs term sheet to revive Panguna copper-gold mine",
       "link": "https://www.mining.com/lloyds-metals-signs-term-sheet-to-revive-panguna-copper-gold-mine/",
       "source": "mining.com",
@@ -72,12 +78,6 @@
       "link": "https://www.mining.com/abrasilver-study-boosts-diablillos-production-potential/",
       "source": "mining.com",
       "date": "Tue, 22 Dec 2026 16:40:00 +0000"
-    },
-    {
-      "title": "Brent Surges to $94 in Pre-Christmas Rally",
-      "link": "https://oilprice.com/Energy/Crude-Oil/Brent-Surges-to-94-in-Pre-Christmas-Rally.html",
-      "source": "OilPrice",
-      "date": "Tue, 22 Dec 2026 10:39:00 -0600"
     },
     {
       "title": "TIMELINE: Los Bronces spill — from power failure to mine shutdown",
