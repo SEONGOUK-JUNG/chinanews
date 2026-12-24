@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-12-24T23:32:09.322181+09:00",
+  "updated_at_kst": "2026-12-25T06:41:15.226372+09:00",
   "items": [
     {
       "id": "600519",
@@ -349,7 +349,7 @@
       "ticker": "YUMC",
       "name": "Yum China",
       "file": "YUMC.json",
-      "count": 1254
+      "count": 1255
     },
     {
       "id": "csi300",
@@ -398,7 +398,7 @@
       "ticker": "^KQ11",
       "name": "KOSDAQ",
       "file": "kosdaq.json",
-      "count": 1221
+      "count": 1220
     }
   ]
 }
