@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-12-24T13:01:08.590605+09:00",
+  "updated_at_kst": "2026-12-24T15:46:26.148063+09:00",
   "source": {
     "watchlist": "data/stocks_latest.json",
     "charts": "data/charts/*.json"
@@ -10,30 +10,38 @@
     "breadth_universe": "a_stock + hk_stock + us_adr"
   },
   "china_market": {
-    "status": "LUNCH",
-    "label": "점심 휴장",
-    "color": "muted"
+    "status": "OPEN",
+    "label": "개장 (오후장)",
+    "color": "up"
   },
   "breadth": {
-    "up": 18,
-    "down": 31,
-    "flat": 1,
+    "up": 21,
+    "down": 27,
+    "flat": 2,
     "total": 50,
-    "label": "18 / 31"
+    "label": "21 / 27"
   },
   "high_low_52w": {
     "checked": 50,
     "no_chart": 0,
-    "new_high_count": 0,
+    "new_high_count": 1,
     "new_low_count": 1,
-    "new_highs": [],
+    "new_highs": [
+      {
+        "id": "1288.HK",
+        "name": "Agricultural Bank (H)",
+        "close": 7.02,
+        "yr_high": 7.075,
+        "gap_pct": 0.78
+      }
+    ],
     "new_lows": [
       {
         "id": "601012",
         "name": "LONGi Green Energy",
-        "close": 10.21,
-        "yr_low": 10.18,
-        "gap_pct": 0.29
+        "close": 10.16,
+        "yr_low": 10.11,
+        "gap_pct": 0.49
       }
     ]
   }
