@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-12-24T21:30:10+09:00",
+  "run_at_kst": "2026-12-25T07:20:17+09:00",
   "schema_version": "1.0",
   "sources": [
     "mining.com",
@@ -8,22 +8,64 @@
   "count": 14,
   "items": [
     {
+      "title": "Japan’s Nuclear Comeback Is Running Out of Time",
+      "link": "https://oilprice.com/Alternative-Energy/Nuclear-Power/Japans-Nuclear-Comeback-Is-Running-Out-of-Time.html",
+      "source": "OilPrice",
+      "date": "Thu, 24 Dec 2026 14:00:00 -0600"
+    },
+    {
+      "title": "These Zombie Energy Projects Are Rising From the Dead",
+      "link": "https://oilprice.com/Energy/Energy-General/These-Zombie-Energy-Projects-Are-Rising-From-the-Dead.html",
+      "source": "OilPrice",
+      "date": "Thu, 24 Dec 2026 12:00:00 -0600"
+    },
+    {
+      "title": "The record, the plunge and the heists: Most popular stories of gold’s worst year since 2013",
+      "link": "https://www.mining.com/gold-price-most-popular-stories-2026/",
+      "source": "mining.com",
+      "date": "Thu, 24 Dec 2026 16:01:24 +0000"
+    },
+    {
+      "title": "Syria’s Energy Comeback Threatens Russia’s Middle Eastern Ambitions",
+      "link": "https://oilprice.com/Geopolitics/Middle-East/Syrias-Energy-Comeback-Threatens-Russias-Middle-Eastern-Ambitions.html",
+      "source": "OilPrice",
+      "date": "Thu, 24 Dec 2026 10:00:00 -0600"
+    },
+    {
+      "title": "Oil Gives Back War Premium After Tanker Attacks Spark Rally",
+      "link": "https://oilprice.com/Energy/Oil-Prices/Oil-Gives-Back-War-Premium-After-Tanker-Attacks-Spark-Rally.html",
+      "source": "OilPrice",
+      "date": "Thu, 24 Dec 2026 09:08:00 -0600"
+    },
+    {
       "title": "Glencore CEO keeps door open to a deal with Rio Tinto in 2027",
       "link": "https://www.mining.com/glencore-ceo-keeps-door-open-to-a-deal-with-rio-tinto-in-2027/",
       "source": "mining.com",
       "date": "Thu, 24 Dec 2026 12:00:00 +0000"
     },
     {
-      "title": "Chile orders open-ended halt of Anglo’s Los Bronces mine",
-      "link": "https://www.mining.com/chile-orders-open-ended-halt-of-anglos-los-bronces-mine/",
-      "source": "mining.com",
-      "date": "Thu, 24 Dec 2026 00:44:04 +0000"
-    },
-    {
       "title": "TIMELINE: Los Bronces spill — from power failure to mine shutdown",
       "link": "https://www.mining.com/los-bronces-spill-from-power-failure-to-mine-shutdown/",
       "source": "mining.com",
-      "date": "Wed, 23 Dec 2026 23:48:00 +0000"
+      "date": "Thu, 24 Dec 2026 11:00:00 +0000"
+    },
+    {
+      "title": "Anglo American extends Los Bronces halt for 15 business days",
+      "link": "https://www.mining.com/anglo-american-extends-los-bronces-halt-for-15-business-days/",
+      "source": "mining.com",
+      "date": "Thu, 24 Dec 2026 08:37:00 +0000"
+    },
+    {
+      "title": "Gas Demand After 2027 Depends on Whether Will AI Pay for Itself",
+      "link": "https://oilprice.com/Energy/Natural-Gas/Gas-Demand-After-2027-Depends-on-Whether-Will-AI-Pay-for-Itself.html",
+      "source": "OilPrice",
+      "date": "Wed, 23 Dec 2026 19:00:00 -0600"
+    },
+    {
+      "title": "Chile orders open-ended halt of Anglo’s Los Bronces mine",
+      "link": "https://www.mining.com/chile-orders-open-ended-halt-of-anglos-los-bronces-mine/",
+      "source": "mining.com",
+      "date": "Thu, 24 Dec 2026 00:22:00 +0000"
     },
     {
       "title": "$320 Billion LNG Investment Boom Revives Oversupply Fears",
@@ -44,52 +86,10 @@
       "date": "Wed, 23 Dec 2026 14:00:00 -0600"
     },
     {
-      "title": "China Makes New Inroads Into Central Asia’s Energy and Mining Sectors",
-      "link": "https://oilprice.com/Energy/Energy-General/China-Makes-New-Inroads-Into-Central-Asias-Energy-and-Mining-Sectors.html",
-      "source": "OilPrice",
-      "date": "Wed, 23 Dec 2026 13:00:00 -0600"
-    },
-    {
-      "title": "Russia’s Oil Revenue Heads for Six-Year Low Despite Price Surge",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Oil-Revenue-Heads-for-Six-Year-Low-Despite-Price-Surge.html",
-      "source": "OilPrice",
-      "date": "Wed, 23 Dec 2026 13:00:00 -0600"
-    },
-    {
-      "title": "U.S. Oil Rig Count Continues to Creep Up",
-      "link": "https://oilprice.com/Energy/Energy-General/US-Oil-Rig-Count-Continues-to-Creep-Up.html",
-      "source": "OilPrice",
-      "date": "Wed, 23 Dec 2026 12:53:10 -0600"
-    },
-    {
       "title": "Seabridge regains KSM approval, faces new legal challenge",
       "link": "https://www.mining.com/seabridge-regains-ksm-approval-faces-new-legal-challenge/",
       "source": "mining.com",
       "date": "Wed, 23 Dec 2026 17:30:00 +0000"
-    },
-    {
-      "title": "Germany's Chemical Industry Braces for a Tougher 2027",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Germanys-Chemical-Industry-Braces-for-a-Tougher-2027.html",
-      "source": "OilPrice",
-      "date": "Wed, 23 Dec 2026 11:30:00 -0600"
-    },
-    {
-      "title": "EIA Shows US Petroleum Inventories Resume Their Climb",
-      "link": "https://oilprice.com/Energy/Crude-Oil/EIA-Shows-US-Petroleum-Inventories-Resume-Their-Climb.html",
-      "source": "OilPrice",
-      "date": "Wed, 23 Dec 2026 11:05:00 -0600"
-    },
-    {
-      "title": "Nevada King extends gold mineralization at Atlanta",
-      "link": "https://www.mining.com/nevada-king-extends-gold-mineralization-at-atlanta/",
-      "source": "mining.com",
-      "date": "Wed, 23 Dec 2026 15:30:00 +0000"
-    },
-    {
-      "title": "McEwen opens Stock Mine, targets tripling gold production",
-      "link": "https://www.mining.com/mcewen-opens-stock-mine-targets-tripling-gold-production/",
-      "source": "mining.com",
-      "date": "Wed, 23 Dec 2026 15:20:00 +0000"
     }
   ]
 }

@@ -1,10 +1,22 @@
 {
-  "run_at_kst": "2026-12-24T21:30:10+09:00",
+  "run_at_kst": "2026-12-25T07:20:17+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
+    {
+      "title": "중국이 다시 쓰는 글로벌 원자재 지형도",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vSVcxbVNPR3dOOE92RXhjRHAwX01CeWhTTjVDSDIzY1ExRDlfRDc4MDlrQk9WYk9EM0l5T1laNGZtODNUaTcxSGc4b2Fsb1N3SWcxc2hCUzZNUQ?oc=5",
+      "source": "네이버페이 머니스토리",
+      "date": "Thu, 24 Dec 2026 09:13:33 GMT"
+    },
+    {
+      "title": "미중, 무역휴전 6개월 연장…'반도체-희토류' 전면전시 붕괴 가능성도",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IOS1OZEJCbU44SmpEQzZaSDR1YkF4SF9uNlQ1M1FoZmpRVGpEZGwxYnMyc3pzYXZMQ0hVOHNKQ2N2c0pGLV9hNUo4Z0U2ZS1yeXhnb1pfVmJwQmU2bjAtVtIBeEFVX3lxTE1odFVHUUpJcUloSmo1R1FaX1RQOVBWZnR4TjJwb2R3em5hdE5IMGk2Wlc5NU1wVUZqZlZ3VzN2V05WLUdDaXlkNHdCZnFYX2R1U2Nud2UwN3IwWDBDaFNLeEJiVnZZNEg0TklfN3FMcnZJM1JxNUVwSA?oc=5",
+      "source": "뉴시스",
+      "date": "Thu, 24 Dec 2026 09:01:59 GMT"
+    },
     {
       "title": "미·중 긴장 속 중국도 무역휴전 연장 발표 “공감대 잘 유지하길”",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4tYjBzeGVyekxJMmlKMm1OQ1pneWlxWURka1BpcVlOcXNzUmduNlFCdnBPNlRnOUxTVXZuTEJVbmJEOGtJakl3bTVnb0x1eTRhS2VMYkV3YU5vbWpDSWhJNk5GYlpYWk4tQjNoWHo5NkFvVk0?oc=5",
@@ -16,6 +28,12 @@
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GQl9DNzdSMHdGakdWek5xWGphUHFHdWdiY3pnSlR6SGNhNklDR1QwR3VFNmZOemxuTzIzZlQyVlF0QnFRaGw5LU1wWm9nLTRfSzVNTHZ0OHlxY3pXVHc?oc=5",
       "source": "YTN",
       "date": "Thu, 24 Dec 2026 05:08:00 GMT"
+    },
+    {
+      "title": "하동군, 중국 장자제시와 경제무역 교류협약 체결",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qRzJKRGlnMVI4bjdXMXlPbklCckcyTDRRTkRaaEVRSVZwQTFsRm9UT0FqYUFXcW5SWW1lTjRTN01mOEJXbUw1TC1pa3doSExrMDJBNEN3YzBTNTV0UlFYZQ?oc=5",
+      "source": "메트로신문",
+      "date": "Thu, 24 Dec 2026 02:35:19 GMT"
     },
     {
       "title": "[차이나 리포트] 내년 중국경제, 4%대 초중반 성장…수출·첨단산업이 버티고 내수는 숙제",
@@ -36,46 +54,28 @@
       "date": "Wed, 23 Dec 2026 22:33:00 GMT"
     },
     {
-      "title": "[속보] 美재무 \"중국과 무역휴전 내년 7월10일까지 6개월 연장합의\"",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9LUjNSTnlHT0JNSFJBci1ma2o1djloZHAtblVWc0VjM3ZQOGlleVNZWk5WMFBQSVRFcXEyRW1KTDFvNmhVQm1aSS1obWNBWm83ZGVOaQ?oc=5",
-      "source": "이투데이",
-      "date": "Wed, 23 Dec 2026 21:01:00 GMT"
-    },
-    {
-      "title": "중국이 다시 쓰는 글로벌 원자재 지형도",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vSVcxbVNPR3dOOE92RXhjRHAwX01CeWhTTjVDSDIzY1ExRDlfRDc4MDlrQk9WYk9EM0l5T1laNGZtODNUaTcxSGc4b2Fsb1N3SWcxc2hCUzZNUQ?oc=5",
-      "source": "네이버페이 머니스토리",
-      "date": "Wed, 23 Dec 2026 03:41:09 GMT"
-    },
-    {
       "title": "중국, 일본엔 이트륨 98% 줄이고 한국엔 디스프로슘 40t 보냈다",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNkpVbkUxNGFUbWd4ZU92MFRBcW1RdmVmZXZUeUhOOHV5NnB5NjA0bGRNRU12YXJFd2llcGZrODFWcjZzVG5OZ0JJU0kyUTRaMWpBS29fQW9BU0stX09VQnhjazN6VjNSWkRLUzJhTjVqcWN1N2stRzJsMnhKY29nMDVR?oc=5",
       "source": "글로벌이코노믹",
       "date": "Tue, 22 Dec 2026 18:55:00 GMT"
     },
     {
-      "title": "그린테크 중국 경제 기여도는?...성장과 무역흑자 견인",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UUmgxam91TVFVTDVQX0ZjNDdkOUJsUEd3TGN3MGFqR3U0dnF1NGVNUVpXd2NxdFhMeVFoaWFrTWxWTjNEakpHbGhjbHJnVzRGUzZaN2h4SE1jbEd0RnJZbnpCMWd5YjBYZHdsUw?oc=5",
-      "source": "ESG경제",
-      "date": "Tue, 22 Dec 2026 09:33:44 GMT"
+      "title": "[2027 중국전망] 수출 둔화에 내수 회복도... 예상 성장률 4% 초중반",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fNzZQLWRoNnNycW0zNjZLN2NWTXVpOHdSZ2FVMmYxcXo3MlJ5WHlNM2pGRE1aNGs3RTJlVGszVkktcFBnY1A2ZHRlYlVubkNsXzFQeUVsSFVGdFZo?oc=5",
+      "source": "뉴스핌",
+      "date": "Tue, 22 Dec 2026 08:14:00 GMT"
     },
     {
-      "title": "경제협력 원하는 일본에…중국 부총리 “경제·정치는 무관하지 않다”",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yS2gtMVowR3VxQVhMTVJLNUpvWFVySkJ3N2JXT3BCOGtVNi1yWFlOZWZQMmlvV3hiTURHc0o5clZTRVZmN011OHAwV3lMejJxQmlKRmN2a0ZaRmFQOU1HdHFRbTZKdGl5NWd6aQ?oc=5",
-      "source": "한겨레",
-      "date": "Tue, 22 Dec 2026 07:54:00 GMT"
+      "title": "中, 2년 만에 日 재계 인사 초청…얼어붙은 중·일 관계 풀리나",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iWGpYZW1Wd3VnNS1GSlFPTlVXMjdJREZVc2JMcDQ2TGlJRUg0SUVUOUpyNFFKU3Zmc1RBVGttY1l5SnROU0x5T0N2b0JQblEtZEdublRWUUs2UQ?oc=5",
+      "source": "아주경제",
+      "date": "Tue, 22 Dec 2026 07:13:55 GMT"
     },
     {
       "title": "중국에 목줄 잡힌 北 경제…팔 곳도 살 곳도 사실상 한 곳뿐",
       "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQZmxPREhCdFN5R3o2WVppVFlyalFCbkxzRldYclNoSHE3YkJGMlVINmVUNFAya1NjU3dWbkpqZ2VOUldlUnNHWGt0aHpiZDYydlJ4ZzZLRUM1TWlzZ3BYQXFYUlppUkZiSlhsUnRlYTlRemlMR3Z0bTBPV3IxenJjX3V2X0pZdnBPMGh3ZGRjZUJZYWh6d3hTLU43N1k0REpaRVk1VFpvc1htSGQ0cXhpMkVWaE5mS2ZlRG1XcnJIaDNZNzBUbjFDdGNZNmoyWklGeWZNUHhXS1pHVlA5a2RmY2dZQnlIeGF3WnlNZTNzWFBnTEVHYmdUOUJ1M1VqU3JaUlE?oc=5",
       "source": "데일리안",
       "date": "Tue, 22 Dec 2026 03:00:00 GMT"
-    },
-    {
-      "title": "[이창진의 우주로 읽는 과학]우주굴기 중국과 일본의 차별화 사이…누리호, 경제 논리를 벗어나라",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwbzBoSW13NGwwT2xtdFllY1ZsMHVrbkxHcVpTeXlfU3VTME5ManFHX1JSVnNDNXJ3SUNjYWNwZjBZbVhlTGZRMDUzS0M2UUVJMTd4YlZBSkR2Z9IBX0FVX3lxTE5PWXpqRnlVVWhNNEZvZ0xIUVJUQWV5ZEdqNzJ4WW5NYUtfbnN0cXVNVUpNcENrQkVla1Rla3ZId3JHOEFLLW1nWXpWdmdWMk14eXhJSGtyT2lmeTBVeUlv?oc=5",
-      "source": "경향신문",
-      "date": "Mon, 21 Dec 2026 11:34:00 GMT"
     }
   ]
 }
