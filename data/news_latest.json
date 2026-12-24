@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-12-24T07:20:09+09:00",
+  "run_at_kst": "2026-12-24T10:10:08+09:00",
   "schema_version": "1.0",
   "sources": [
     "mining.com",
@@ -7,6 +7,24 @@
   ],
   "count": 14,
   "items": [
+    {
+      "title": "Chile orders open-ended halt of Anglo’s Los Bronces mine",
+      "link": "https://www.mining.com/chile-orders-open-ended-halt-of-anglos-los-bronces-mine/",
+      "source": "mining.com",
+      "date": "Thu, 24 Dec 2026 00:44:04 +0000"
+    },
+    {
+      "title": "TIMELINE: Los Bronces spill — from power failure to mine shutdown",
+      "link": "https://www.mining.com/los-bronces-spill-from-power-failure-to-mine-shutdown/",
+      "source": "mining.com",
+      "date": "Wed, 23 Dec 2026 23:48:00 +0000"
+    },
+    {
+      "title": "$320 Billion LNG Investment Boom Revives Oversupply Fears",
+      "link": "https://oilprice.com/Energy/Natural-Gas/320-Billion-LNG-Investment-Boom-Revives-Oversupply-Fears.html",
+      "source": "OilPrice",
+      "date": "Wed, 23 Dec 2026 17:00:00 -0600"
+    },
     {
       "title": "LNG Glut Pushed Back as Qatar’s Export Disruptions Drag Into 2027",
       "link": "https://oilprice.com/Energy/Natural-Gas/LNG-Glut-Pushed-Back-as-Qatars-Export-Disruptions-Drag-Into-2027.html",
@@ -56,12 +74,6 @@
       "date": "Wed, 23 Dec 2026 11:05:00 -0600"
     },
     {
-      "title": "PJM Watchdog Wants Data Center Hookups Stopped Immediately",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/PJM-Watchdog-Wants-Data-Center-Hookups-Stopped-Immediately.html",
-      "source": "OilPrice",
-      "date": "Wed, 23 Dec 2026 10:30:00 -0600"
-    },
-    {
       "title": "Nevada King extends gold mineralization at Atlanta",
       "link": "https://www.mining.com/nevada-king-extends-gold-mineralization-at-atlanta/",
       "source": "mining.com",
@@ -78,18 +90,6 @@
       "link": "https://www.mining.com/brightstar-clears-way-for-january-gold-mining-start/",
       "source": "mining.com",
       "date": "Wed, 23 Dec 2026 12:34:55 +0000"
-    },
-    {
-      "title": "Gunnison Copper sets 2027 Arizona development targets",
-      "link": "https://www.mining.com/gunnison-copper-sets-2027-arizona-development-targets/",
-      "source": "mining.com",
-      "date": "Wed, 23 Dec 2026 12:30:47 +0000"
-    },
-    {
-      "title": "Climate risks could cut Chile copper projects value by 58%",
-      "link": "https://www.mining.com/climate-risks-could-cut-chile-copper-project-value-by-58/",
-      "source": "mining.com",
-      "date": "Wed, 23 Dec 2026 12:00:00 +0000"
     }
   ]
 }

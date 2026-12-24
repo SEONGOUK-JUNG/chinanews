@@ -1,10 +1,22 @@
 {
-  "run_at_kst": "2026-12-24T07:20:09+09:00",
+  "run_at_kst": "2026-12-24T10:10:08+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
+    {
+      "title": "[김상철 칼럼] 내년 한국 경제 최대 복병, '보호무역'과 '중국 공세'",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wY1YwWEs3ZGxnbHMwNGN4cDQwRU81NHhONGNwTDc0UjNjcV91RkJJVE1wdmh3QTBMeEM2TjhyanNXU3lhem03NW80ek0tcEZJM0J0QU5id1AtZw?oc=5",
+      "source": "아주경제",
+      "date": "Thu, 24 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "역대급 호황에도 \"돈이 사라졌다\"…중국서 비명 쏟아진 까닭",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPOUZnanY1ck56M0xuLWJaTU1yZlRuMElZUE01SlBkZ3JMWEVqbXM4Q3Z3Z0pYUFlTb1BLcmVJckV0cU9SS3NJQTIzZGVkMVIyRWZzcW9fOWFpUQ?oc=5",
+      "source": "한국경제",
+      "date": "Wed, 23 Dec 2026 22:51:58 GMT"
+    },
     {
       "title": "수출 신기록도 못 살린 중국 경제⋯부동산ㆍ투자 침체에 내수 한파",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ZbktNeUNCeWw0SF9ld291OGFyNFFxT2V2OGJsLVhmLXFWc3U2NExOc1RGaWVIakpvTERpZ29iRDJvS2dHdFRac2p6TWVZMFNlWXh0SQ?oc=5",
@@ -22,12 +34,6 @@
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vSVcxbVNPR3dOOE92RXhjRHAwX01CeWhTTjVDSDIzY1ExRDlfRDc4MDlrQk9WYk9EM0l5T1laNGZtODNUaTcxSGc4b2Fsb1N3SWcxc2hCUzZNUQ?oc=5",
       "source": "네이버페이 머니스토리",
       "date": "Wed, 23 Dec 2026 03:41:09 GMT"
-    },
-    {
-      "title": "‘세계 대변화 속에서 본 중국 경제’ 시리즈",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fRHNnWkdQLV9MVjF3a1V6R3p6elhSTF8xQkh2OGdRc19MSlNvQV80eGg0dWZCOFFLSlBQandUbkJVcXl4dWotY3FfUjduZFlzOUpzWWFocmdET2oyaUFBd0hQNFpCZ0o3Smc?oc=5",
-      "source": "www.cn-insight.kr",
-      "date": "Wed, 23 Dec 2026 01:46:04 GMT"
     },
     {
       "title": "중국, 일본엔 이트륨 98% 줄이고 한국엔 디스프로슘 40t 보냈다",
@@ -70,12 +76,6 @@
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fZzJkQ001dVBNbXVYZkxuU3RVX0hBbUhYNVNPcGpJMWhNS0JuRGVVdGlKMzlCelFwMVRfRW9nRTE1andaRmd6bXFPeW5aVUNqRGVtN3NzQnpfRkU?oc=5",
       "source": "에너지경제신문",
       "date": "Mon, 21 Dec 2026 02:41:10 GMT"
-    },
-    {
-      "title": "[2027 중국전망] 양띠해 중국 예상 성장률 4%대 중반, 내수·부동산 회복이 관건",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5PX0pvSDViM2FTZXh3N0ZLd090bTZEV1JJeXZMRzBhM29XM2lnSXhxaWxOUjVIZnJwcVlsNlZmS3pBVkVXWGRXaGNlRDZzblFfSlg3U2tzdV93NFNY?oc=5",
-      "source": "뉴스핌",
-      "date": "Sun, 20 Dec 2026 22:22:00 GMT"
     }
   ]
 }
