@@ -2,8 +2,8 @@
   "id": "dysprosium_oxide",
   "name": "산화디스프로슘",
   "unit": "CNY/t",
-  "updated_at_kst": "2026-12-23T21:30:26+09:00",
-  "count": 81,
+  "updated_at_kst": "2026-12-24T21:30:35+09:00",
+  "count": 82,
   "candles": [
     {
       "time": "2026-09-02",
@@ -328,6 +328,10 @@
     {
       "time": "2026-12-23",
       "value": 1402940.0
+    },
+    {
+      "time": "2026-12-24",
+      "value": 1392919.0
     }
   ],
   "adjustment_applied": true

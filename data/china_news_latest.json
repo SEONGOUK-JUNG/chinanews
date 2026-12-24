@@ -1,10 +1,28 @@
 {
-  "run_at_kst": "2026-12-24T10:10:08+09:00",
+  "run_at_kst": "2026-12-24T21:30:10+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
+    {
+      "title": "미·중 긴장 속 중국도 무역휴전 연장 발표 “공감대 잘 유지하길”",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4tYjBzeGVyekxJMmlKMm1OQ1pneWlxWURka1BpcVlOcXNzUmduNlFCdnBPNlRnOUxTVXZuTEJVbmJEOGtJakl3bTVnb0x1eTRhS2VMYkV3YU5vbWpDSWhJNk5GYlpYWk4tQjNoWHo5NkFvVk0?oc=5",
+      "source": "마켓인",
+      "date": "Thu, 24 Dec 2026 06:19:12 GMT"
+    },
+    {
+      "title": "중국도 미와 무역휴전 6개월 연장 공식 확인...내년 7월 10일까지",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GQl9DNzdSMHdGakdWek5xWGphUHFHdWdiY3pnSlR6SGNhNklDR1QwR3VFNmZOemxuTzIzZlQyVlF0QnFRaGw5LU1wWm9nLTRfSzVNTHZ0OHlxY3pXVHc?oc=5",
+      "source": "YTN",
+      "date": "Thu, 24 Dec 2026 05:08:00 GMT"
+    },
+    {
+      "title": "[차이나 리포트] 내년 중국경제, 4%대 초중반 성장…수출·첨단산업이 버티고 내수는 숙제",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXdThJQjlpR0dwb09sLUF2VEZkSHY1UTI1eFloVU55bkxCcy13SE9xUFFudjkzT0twaTFTY08yVEVIaE14RHhfVHdYenhYMTRucmVLWFBabVlkOWU5Qnd0cGhaRU1QSXNrNldTNDA2bG0?oc=5",
+      "source": "오피니언뉴스",
+      "date": "Thu, 24 Dec 2026 02:03:54 GMT"
+    },
     {
       "title": "[김상철 칼럼] 내년 한국 경제 최대 복병, '보호무역'과 '중국 공세'",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wY1YwWEs3ZGxnbHMwNGN4cDQwRU81NHhONGNwTDc0UjNjcV91RkJJVE1wdmh3QTBMeEM2TjhyanNXU3lhem03NW80ek0tcEZJM0J0QU5id1AtZw?oc=5",
@@ -12,22 +30,16 @@
       "date": "Thu, 24 Dec 2026 00:00:00 GMT"
     },
     {
-      "title": "역대급 호황에도 \"돈이 사라졌다\"…중국서 비명 쏟아진 까닭",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPOUZnanY1ck56M0xuLWJaTU1yZlRuMElZUE01SlBkZ3JMWEVqbXM4Q3Z3Z0pYUFlTb1BLcmVJckV0cU9SS3NJQTIzZGVkMVIyRWZzcW9fOWFpUQ?oc=5",
-      "source": "한국경제",
-      "date": "Wed, 23 Dec 2026 22:51:58 GMT"
+      "title": "'경제로 정치 해빙' 日재계 방중 러시, 중일관계 변화 주목",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pSkJ4ejJZc0dqQURWcFQ3X3hFRHBHYTVKd2JhZXNSdURlTjB2UTdUS1RYYl9tdUs0dmZ6bzJmR2pkVHVkUURPSG8xY1I1eHp1Q3lGejNIdGFtS0k5?oc=5",
+      "source": "뉴스핌",
+      "date": "Wed, 23 Dec 2026 22:33:00 GMT"
     },
     {
-      "title": "수출 신기록도 못 살린 중국 경제⋯부동산ㆍ투자 침체에 내수 한파",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ZbktNeUNCeWw0SF9ld291OGFyNFFxT2V2OGJsLVhmLXFWc3U2NExOc1RGaWVIakpvTERpZ29iRDJvS2dHdFRac2p6TWVZMFNlWXh0SQ?oc=5",
+      "title": "[속보] 美재무 \"중국과 무역휴전 내년 7월10일까지 6개월 연장합의\"",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9LUjNSTnlHT0JNSFJBci1ma2o1djloZHAtblVWc0VjM3ZQOGlleVNZWk5WMFBQSVRFcXEyRW1KTDFvNmhVQm1aSS1obWNBWm83ZGVOaQ?oc=5",
       "source": "이투데이",
-      "date": "Wed, 23 Dec 2026 07:32:00 GMT"
-    },
-    {
-      "title": "1조 달러 무역흑자에도 지갑 닫았다…中 경제의 딜레마",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hcFJCZDJMOHdkdWNRNDlzU2M1aDgwSWNSYnBpUjNYeG16MThzU0RqdFpNUnFwOVJfb1ZUUkp2ZHk4aktycVgzRUxwS2lfSjEzVXVUZTI2NWlhemZ3M2Vn?oc=5",
-      "source": "헬로티",
-      "date": "Wed, 23 Dec 2026 05:30:22 GMT"
+      "date": "Wed, 23 Dec 2026 21:01:00 GMT"
     },
     {
       "title": "중국이 다시 쓰는 글로벌 원자재 지형도",
@@ -48,34 +60,22 @@
       "date": "Tue, 22 Dec 2026 09:33:44 GMT"
     },
     {
-      "title": "[2027 중국전망] 수출 둔화에 내수 회복도... 예상 성장률 4% 초중반",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fNzZQLWRoNnNycW0zNjZLN2NWTXVpOHdSZ2FVMmYxcXo3MlJ5WHlNM2pGRE1aNGs3RTJlVGszVkktcFBnY1A2ZHRlYlVubkNsXzFQeUVsSFVGdFZo?oc=5",
-      "source": "뉴스핌",
-      "date": "Tue, 22 Dec 2026 08:14:00 GMT"
+      "title": "경제협력 원하는 일본에…중국 부총리 “경제·정치는 무관하지 않다”",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yS2gtMVowR3VxQVhMTVJLNUpvWFVySkJ3N2JXT3BCOGtVNi1yWFlOZWZQMmlvV3hiTURHc0o5clZTRVZmN011OHAwV3lMejJxQmlKRmN2a0ZaRmFQOU1HdHFRbTZKdGl5NWd6aQ?oc=5",
+      "source": "한겨레",
+      "date": "Tue, 22 Dec 2026 07:54:00 GMT"
     },
     {
-      "title": "中, 2년 만에 日 재계 인사 초청…얼어붙은 중·일 관계 풀리나",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iWGpYZW1Wd3VnNS1GSlFPTlVXMjdJREZVc2JMcDQ2TGlJRUg0SUVUOUpyNFFKU3Zmc1RBVGttY1l5SnROU0x5T0N2b0JQblEtZEdublRWUUs2UQ?oc=5",
-      "source": "아주경제",
-      "date": "Tue, 22 Dec 2026 07:13:55 GMT"
+      "title": "중국에 목줄 잡힌 北 경제…팔 곳도 살 곳도 사실상 한 곳뿐",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQZmxPREhCdFN5R3o2WVppVFlyalFCbkxzRldYclNoSHE3YkJGMlVINmVUNFAya1NjU3dWbkpqZ2VOUldlUnNHWGt0aHpiZDYydlJ4ZzZLRUM1TWlzZ3BYQXFYUlppUkZiSlhsUnRlYTlRemlMR3Z0bTBPV3IxenJjX3V2X0pZdnBPMGh3ZGRjZUJZYWh6d3hTLU43N1k0REpaRVk1VFpvc1htSGQ0cXhpMkVWaE5mS2ZlRG1XcnJIaDNZNzBUbjFDdGNZNmoyWklGeWZNUHhXS1pHVlA5a2RmY2dZQnlIeGF3WnlNZTNzWFBnTEVHYmdUOUJ1M1VqU3JaUlE?oc=5",
+      "source": "데일리안",
+      "date": "Tue, 22 Dec 2026 03:00:00 GMT"
     },
     {
       "title": "[이창진의 우주로 읽는 과학]우주굴기 중국과 일본의 차별화 사이…누리호, 경제 논리를 벗어나라",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwbzBoSW13NGwwT2xtdFllY1ZsMHVrbkxHcVpTeXlfU3VTME5ManFHX1JSVnNDNXJ3SUNjYWNwZjBZbVhlTGZRMDUzS0M2UUVJMTd4YlZBSkR2Z9IBX0FVX3lxTE5PWXpqRnlVVWhNNEZvZ0xIUVJUQWV5ZEdqNzJ4WW5NYUtfbnN0cXVNVUpNcENrQkVla1Rla3ZId3JHOEFLLW1nWXpWdmdWMk14eXhJSGtyT2lmeTBVeUlv?oc=5",
       "source": "경향신문",
       "date": "Mon, 21 Dec 2026 11:34:00 GMT"
-    },
-    {
-      "title": "세계은행 \"중국 올해 4.5% 성장...내년 4.3%로 둔화\"",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tbW1uMWs1Z1ZEeG9Cakh2ZzR4aURqLU9waVpDcHM4S0NpbmtWbkFMbUVxdVV6a2E4MFFfTXkxby1wUThfVTBmWTE5amJuVTdSTFFIX1FDSXBadw?oc=5",
-      "source": "아주경제",
-      "date": "Mon, 21 Dec 2026 03:42:43 GMT"
-    },
-    {
-      "title": "“나라 망한다”는 트럼프…중국 경제 살린 청정에너지 [이슈+]",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fZzJkQ001dVBNbXVYZkxuU3RVX0hBbUhYNVNPcGpJMWhNS0JuRGVVdGlKMzlCelFwMVRfRW9nRTE1andaRmd6bXFPeW5aVUNqRGVtN3NzQnpfRkU?oc=5",
-      "source": "에너지경제신문",
-      "date": "Mon, 21 Dec 2026 02:41:10 GMT"
     }
   ]
 }
