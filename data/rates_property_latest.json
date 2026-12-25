@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-12-25T13:00:05+09:00",
+  "updated_at_kst": "2026-12-25T15:45:04+09:00",
   "as_of": "2026-12-25",
   "source": "Trading Economics",
   "source_url": "https://tradingeconomics.com/china/indicators",
@@ -20,9 +20,9 @@
     {
       "label": "10년 국채금리",
       "label_en": "10Y Govt Bond",
-      "value": 1.55,
+      "value": 1.56,
       "previous": null,
-      "display": "1.55%",
+      "display": "1.56%",
       "ref": "2026-12-25",
       "ref_en": "2026-12-25",
       "hint": "발표치 · 기준기간 확인",
