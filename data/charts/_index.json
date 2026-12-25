@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-12-25T09:31:17.982164+09:00",
+  "updated_at_kst": "2026-12-25T13:01:07.654340+09:00",
   "items": [
     {
       "id": "600519",
@@ -398,7 +398,7 @@
       "ticker": "^KQ11",
       "name": "KOSDAQ",
       "file": "kosdaq.json",
-      "count": 1220
+      "count": 1221
     }
   ]
 }
