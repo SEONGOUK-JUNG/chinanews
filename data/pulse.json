@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-12-25T23:30:58.563693+09:00",
+  "updated_at_kst": "2026-12-26T06:40:56.590722+09:00",
   "source": {
     "watchlist": "data/stocks_latest.json",
     "charts": "data/charts/*.json"
@@ -10,8 +10,8 @@
     "breadth_universe": "a_stock + hk_stock + us_adr"
   },
   "china_market": {
-    "status": "CLOSED",
-    "label": "장 마감",
+    "status": "WEEKEND",
+    "label": "휴장 (주말)",
     "color": "muted"
   },
   "breadth": {
@@ -24,32 +24,9 @@
   "high_low_52w": {
     "checked": 50,
     "no_chart": 0,
-    "new_high_count": 2,
-    "new_low_count": 1,
-    "new_highs": [
-      {
-        "id": "600036",
-        "name": "China Merchants Bank",
-        "close": 44.09,
-        "yr_high": 44.25,
-        "gap_pct": 0.36
-      },
-      {
-        "id": "000333",
-        "name": "Midea Group",
-        "close": 95.7,
-        "yr_high": 96.6,
-        "gap_pct": 0.93
-      }
-    ],
-    "new_lows": [
-      {
-        "id": "601012",
-        "name": "LONGi Green Energy",
-        "close": 9.93,
-        "yr_low": 9.93,
-        "gap_pct": 0.0
-      }
-    ]
+    "new_high_count": 0,
+    "new_low_count": 0,
+    "new_highs": [],
+    "new_lows": []
   }
 }

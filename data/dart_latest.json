@@ -1,11 +1,11 @@
 {
-  "run_at_kst": "2026-12-25T23:30:59.717946+09:00",
+  "run_at_kst": "2026-12-26T06:40:57.678388+09:00",
   "source": "DART OpenAPI",
   "source_url": "https://opendart.fss.or.kr/",
-  "period": "20261211~20261225",
+  "period": "20261212~20261226",
   "total_companies": 20,
   "success_companies": 20,
-  "total_disclosures": 46,
+  "total_disclosures": 40,
   "disclosures": [
     {
       "stock_code": "000660",
@@ -405,66 +405,6 @@
       "rcept_dt": "2026-12-15",
       "rcept_no": "20261215000497",
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000497",
-      "rm": ""
-    },
-    {
-      "stock_code": "005380",
-      "corp_name": "현대자동차",
-      "report_nm": "특수관계인으로부터기타유가증권매수",
-      "flr_nm": "현대자동차",
-      "rcept_dt": "2026-12-11",
-      "rcept_no": "20261211000544",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000544",
-      "rm": "공"
-    },
-    {
-      "stock_code": "005490",
-      "corp_name": "POSCO홀딩스",
-      "report_nm": "[기재정정]타법인주식및출자증권취득결정(자율공시)              ",
-      "flr_nm": "POSCO홀딩스",
-      "rcept_dt": "2026-12-11",
-      "rcept_no": "20261211800322",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800322",
-      "rm": "유"
-    },
-    {
-      "stock_code": "000270",
-      "corp_name": "케이티",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "박정석",
-      "rcept_dt": "2026-12-11",
-      "rcept_no": "20261211000364",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000364",
-      "rm": ""
-    },
-    {
-      "stock_code": "000270",
-      "corp_name": "케이티",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "강호성",
-      "rcept_dt": "2026-12-11",
-      "rcept_no": "20261211000350",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000350",
-      "rm": ""
-    },
-    {
-      "stock_code": "066570",
-      "corp_name": "케이티",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "박정석",
-      "rcept_dt": "2026-12-11",
-      "rcept_no": "20261211000364",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000364",
-      "rm": ""
-    },
-    {
-      "stock_code": "066570",
-      "corp_name": "케이티",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "강호성",
-      "rcept_dt": "2026-12-11",
-      "rcept_no": "20261211000350",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000350",
       "rm": ""
     }
   ]
