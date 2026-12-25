@@ -2,8 +2,8 @@
   "id": "praseodymium_oxide",
   "name": "산화프라세오디뮴",
   "unit": "CNY/t",
-  "updated_at_kst": "2026-12-24T21:30:35+09:00",
-  "count": 82,
+  "updated_at_kst": "2026-12-25T21:30:50+09:00",
+  "count": 83,
   "candles": [
     {
       "time": "2026-09-02",
@@ -332,6 +332,10 @@
     {
       "time": "2026-12-24",
       "value": 744059.25
+    },
+    {
+      "time": "2026-12-25",
+      "value": 741554.0
     }
   ],
   "adjustment_applied": true

@@ -1,10 +1,22 @@
 {
-  "run_at_kst": "2026-12-25T10:10:08+09:00",
+  "run_at_kst": "2026-12-25T21:30:09+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
+    {
+      "title": "인민일보, 中 성장세 양호, '경제 한겨울론은 독감 바이러스' 반박",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1rVWJUNTRibDZlMmdDNi1uT1oxX3VoQnRiMkRxMXZzR1NySHpPdGpMaHBpT2R5M3FHdnp1c1EwX19TWUh1anQ2XzJNNTJ0VDZUajAzU0g3NmJzYVVY?oc=5",
+      "source": "뉴스핌",
+      "date": "Fri, 25 Dec 2026 11:20:00 GMT"
+    },
+    {
+      "title": "중국이 다시 쓰는 글로벌 원자재 지형도",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vSVcxbVNPR3dOOE92RXhjRHAwX01CeWhTTjVDSDIzY1ExRDlfRDc4MDlrQk9WYk9EM0l5T1laNGZtODNUaTcxSGc4b2Fsb1N3SWcxc2hCUzZNUQ?oc=5",
+      "source": "네이버페이 머니스토리",
+      "date": "Fri, 25 Dec 2026 01:14:10 GMT"
+    },
     {
       "title": "중국 경제 걸림돌 부동산 시장 침체, 내년엔 재고 해소 중점",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBZTWZ6N1NBaUxuRVRCekFHWU1nVEh6QXJ1bjcwT3hLNXVoLXZrWDVTdmRJcWVyaHAtVzFRWmNnSFQ0UTFObjRWUE5pNHJXVjZqZllIOU52UHUyRXZONlpQUk5SOVYyNWh1UzJaUkFfXy1CeVk?oc=5",
@@ -12,16 +24,16 @@
       "date": "Fri, 25 Dec 2026 00:43:22 GMT"
     },
     {
+      "title": "중국 경제 걸림돌 부동산 시장 침체, 내년엔 재고 해소 중점",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNGs2dk44Z1hZNDd1cFBhSjg5dGIzc3lqOXpRb3pwQVl4WFNlV214M2xqV2dHTEptSGxlcWtsbGQyRnhJQ2dCX3E1bXhQR1VweEF6eE1OeGd3UnQ3QnR3NHphVEpHOTdETVRMYjZPZ2hhLTRlenJqYmZTRkpZdUhNbA?oc=5",
+      "source": "이데일리",
+      "date": "Fri, 25 Dec 2026 00:43:22 GMT"
+    },
+    {
       "title": "R] 중국 경제 규모 2위 '장쑤성', 'AI·뷰티' 교류 움직임",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0RS1aVE5tbjFSVGNlMkFLX0hyc3FUWG1wQXJoRVhTdnBabF8xUndUM3VsN3FxZmxXVk5PWXMzRWVUcXZCY0szbDhwN2pvMUVYTmdXeU0xWkRiUlRsdmVxWlJKVHBjOVYt?oc=5",
       "source": "안동MBC",
       "date": "Thu, 24 Dec 2026 23:30:22 GMT"
-    },
-    {
-      "title": "중국이 다시 쓰는 글로벌 원자재 지형도",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vSVcxbVNPR3dOOE92RXhjRHAwX01CeWhTTjVDSDIzY1ExRDlfRDc4MDlrQk9WYk9EM0l5T1laNGZtODNUaTcxSGc4b2Fsb1N3SWcxc2hCUzZNUQ?oc=5",
-      "source": "네이버페이 머니스토리",
-      "date": "Thu, 24 Dec 2026 09:13:33 GMT"
     },
     {
       "title": "미·중 긴장 속 중국도 무역휴전 연장 발표 “공감대 잘 유지하길”",
@@ -42,34 +54,22 @@
       "date": "Thu, 24 Dec 2026 02:35:19 GMT"
     },
     {
+      "title": "[차이나 리포트] 내년 중국경제, 4%대 초중반 성장…수출·첨단산업이 버티고 내수는 숙제",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4wUmZveTdpWVBzOXJ2WkpGWmw3WTJfWFZubF9JeVRzb2ZOdE40NFc5ZlFSRjdRbk1sejZUNmctTXRocnpFWkQxYkJicmU3QS1GWDlsY0FLS3IySGE4Y1ZsaDhSTUNoNlZDY29HWkcxb2NIQQ?oc=5",
+      "source": "오피니언뉴스",
+      "date": "Thu, 24 Dec 2026 02:03:54 GMT"
+    },
+    {
       "title": "[김상철 칼럼] 내년 한국 경제 최대 복병, '보호무역'과 '중국 공세'",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wY1YwWEs3ZGxnbHMwNGN4cDQwRU81NHhONGNwTDc0UjNjcV91RkJJVE1wdmh3QTBMeEM2TjhyanNXU3lhem03NW80ek0tcEZJM0J0QU5id1AtZw?oc=5",
       "source": "아주경제",
       "date": "Thu, 24 Dec 2026 00:00:00 GMT"
     },
     {
-      "title": "'경제로 정치 해빙' 日재계 방중 러시, 중일관계 변화 주목",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pSkJ4ejJZc0dqQURWcFQ3X3hFRHBHYTVKd2JhZXNSdURlTjB2UTdUS1RYYl9tdUs0dmZ6bzJmR2pkVHVkUURPSG8xY1I1eHp1Q3lGejNIdGFtS0k5?oc=5",
-      "source": "뉴스핌",
-      "date": "Wed, 23 Dec 2026 22:33:00 GMT"
-    },
-    {
       "title": "중국, 일본엔 이트륨 98% 줄이고 한국엔 디스프로슘 40t 보냈다",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNkpVbkUxNGFUbWd4ZU92MFRBcW1RdmVmZXZUeUhOOHV5NnB5NjA0bGRNRU12YXJFd2llcGZrODFWcjZzVG5OZ0JJU0kyUTRaMWpBS29fQW9BU0stX09VQnhjazN6VjNSWkRLUzJhTjVqcWN1N2stRzJsMnhKY29nMDVR?oc=5",
       "source": "글로벌이코노믹",
       "date": "Tue, 22 Dec 2026 18:55:00 GMT"
-    },
-    {
-      "title": "[2027 중국전망] 수출 둔화에 내수 회복도... 예상 성장률 4% 초중반",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fNzZQLWRoNnNycW0zNjZLN2NWTXVpOHdSZ2FVMmYxcXo3MlJ5WHlNM2pGRE1aNGs3RTJlVGszVkktcFBnY1A2ZHRlYlVubkNsXzFQeUVsSFVGdFZo?oc=5",
-      "source": "뉴스핌",
-      "date": "Tue, 22 Dec 2026 08:14:00 GMT"
-    },
-    {
-      "title": "中, 2년 만에 日 재계 인사 초청…얼어붙은 중·일 관계 풀리나",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iWGpYZW1Wd3VnNS1GSlFPTlVXMjdJREZVc2JMcDQ2TGlJRUg0SUVUOUpyNFFKU3Zmc1RBVGttY1l5SnROU0x5T0N2b0JQblEtZEdublRWUUs2UQ?oc=5",
-      "source": "아주경제",
-      "date": "Tue, 22 Dec 2026 07:13:55 GMT"
     },
     {
       "title": "중국에 목줄 잡힌 北 경제…팔 곳도 살 곳도 사실상 한 곳뿐",
