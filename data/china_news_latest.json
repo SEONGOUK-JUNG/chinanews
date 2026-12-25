@@ -1,21 +1,27 @@
 {
-  "run_at_kst": "2026-12-25T07:20:17+09:00",
+  "run_at_kst": "2026-12-25T10:10:08+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
     {
+      "title": "중국 경제 걸림돌 부동산 시장 침체, 내년엔 재고 해소 중점",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBZTWZ6N1NBaUxuRVRCekFHWU1nVEh6QXJ1bjcwT3hLNXVoLXZrWDVTdmRJcWVyaHAtVzFRWmNnSFQ0UTFObjRWUE5pNHJXVjZqZllIOU52UHUyRXZONlpQUk5SOVYyNWh1UzJaUkFfXy1CeVk?oc=5",
+      "source": "마켓인",
+      "date": "Fri, 25 Dec 2026 00:43:22 GMT"
+    },
+    {
+      "title": "R] 중국 경제 규모 2위 '장쑤성', 'AI·뷰티' 교류 움직임",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0RS1aVE5tbjFSVGNlMkFLX0hyc3FUWG1wQXJoRVhTdnBabF8xUndUM3VsN3FxZmxXVk5PWXMzRWVUcXZCY0szbDhwN2pvMUVYTmdXeU0xWkRiUlRsdmVxWlJKVHBjOVYt?oc=5",
+      "source": "안동MBC",
+      "date": "Thu, 24 Dec 2026 23:30:22 GMT"
+    },
+    {
       "title": "중국이 다시 쓰는 글로벌 원자재 지형도",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vSVcxbVNPR3dOOE92RXhjRHAwX01CeWhTTjVDSDIzY1ExRDlfRDc4MDlrQk9WYk9EM0l5T1laNGZtODNUaTcxSGc4b2Fsb1N3SWcxc2hCUzZNUQ?oc=5",
       "source": "네이버페이 머니스토리",
       "date": "Thu, 24 Dec 2026 09:13:33 GMT"
-    },
-    {
-      "title": "미중, 무역휴전 6개월 연장…'반도체-희토류' 전면전시 붕괴 가능성도",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IOS1OZEJCbU44SmpEQzZaSDR1YkF4SF9uNlQ1M1FoZmpRVGpEZGwxYnMyc3pzYXZMQ0hVOHNKQ2N2c0pGLV9hNUo4Z0U2ZS1yeXhnb1pfVmJwQmU2bjAtVtIBeEFVX3lxTE1odFVHUUpJcUloSmo1R1FaX1RQOVBWZnR4TjJwb2R3em5hdE5IMGk2Wlc5NU1wVUZqZlZ3VzN2V05WLUdDaXlkNHdCZnFYX2R1U2Nud2UwN3IwWDBDaFNLeEJiVnZZNEg0TklfN3FMcnZJM1JxNUVwSA?oc=5",
-      "source": "뉴시스",
-      "date": "Thu, 24 Dec 2026 09:01:59 GMT"
     },
     {
       "title": "미·중 긴장 속 중국도 무역휴전 연장 발표 “공감대 잘 유지하길”",
@@ -34,12 +40,6 @@
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qRzJKRGlnMVI4bjdXMXlPbklCckcyTDRRTkRaaEVRSVZwQTFsRm9UT0FqYUFXcW5SWW1lTjRTN01mOEJXbUw1TC1pa3doSExrMDJBNEN3YzBTNTV0UlFYZQ?oc=5",
       "source": "메트로신문",
       "date": "Thu, 24 Dec 2026 02:35:19 GMT"
-    },
-    {
-      "title": "[차이나 리포트] 내년 중국경제, 4%대 초중반 성장…수출·첨단산업이 버티고 내수는 숙제",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXdThJQjlpR0dwb09sLUF2VEZkSHY1UTI1eFloVU55bkxCcy13SE9xUFFudjkzT0twaTFTY08yVEVIaE14RHhfVHdYenhYMTRucmVLWFBabVlkOWU5Qnd0cGhaRU1QSXNrNldTNDA2bG0?oc=5",
-      "source": "오피니언뉴스",
-      "date": "Thu, 24 Dec 2026 02:03:54 GMT"
     },
     {
       "title": "[김상철 칼럼] 내년 한국 경제 최대 복병, '보호무역'과 '중국 공세'",
