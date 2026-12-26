@@ -1,10 +1,22 @@
 {
-  "run_at_kst": "2026-12-25T21:30:09+09:00",
+  "run_at_kst": "2026-12-26T10:10:05+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
+    {
+      "title": "중국, 내수 경제 살리려 재정지출 확대...한국에 '호기'",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1VS1M5anR4NnM2MG5iRmVlNWF2QTJXZTJDd3dCeFZiSlh1ZTk2NlUtQXU5T2UzcjFsMGwyd29kLXhpQlpQTVN3ZmZ3Z2dLaGFpOUpCVEVLd05PNl9zV0lUdFNfSjRMVjdjVVVvRXJRRQ?oc=5",
+      "source": "초이스경제",
+      "date": "Sat, 26 Dec 2026 00:03:59 GMT"
+    },
+    {
+      "title": "글로벌 투자자들 2027년 중국 낙관…탁월한 산업 회복력 보여주며 거대한 기술혁신 이뤄내",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yZ0ZRalVfVmFsYm05eTd0MHpURTdTQ0ZLdzJZQUZ6VWZmUi1GdjBYTDVUU0pzNE0yWXh4RDNicjFnVmcyM1FuOUI3MU80Q0lGREZRR0U5LVhMRzhtZEtqbjBpRnZvSzJaRVE?oc=5",
+      "source": "www.cn-insight.kr",
+      "date": "Fri, 25 Dec 2026 21:43:41 GMT"
+    },
     {
       "title": "인민일보, 中 성장세 양호, '경제 한겨울론은 독감 바이러스' 반박",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1rVWJUNTRibDZlMmdDNi1uT1oxX3VoQnRiMkRxMXZzR1NySHpPdGpMaHBpT2R5M3FHdnp1c1EwX19TWUh1anQ2XzJNNTJ0VDZUajAzU0g3NmJzYVVY?oc=5",
@@ -19,12 +31,6 @@
     },
     {
       "title": "중국 경제 걸림돌 부동산 시장 침체, 내년엔 재고 해소 중점",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBZTWZ6N1NBaUxuRVRCekFHWU1nVEh6QXJ1bjcwT3hLNXVoLXZrWDVTdmRJcWVyaHAtVzFRWmNnSFQ0UTFObjRWUE5pNHJXVjZqZllIOU52UHUyRXZONlpQUk5SOVYyNWh1UzJaUkFfXy1CeVk?oc=5",
-      "source": "마켓인",
-      "date": "Fri, 25 Dec 2026 00:43:22 GMT"
-    },
-    {
-      "title": "중국 경제 걸림돌 부동산 시장 침체, 내년엔 재고 해소 중점",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNGs2dk44Z1hZNDd1cFBhSjg5dGIzc3lqOXpRb3pwQVl4WFNlV214M2xqV2dHTEptSGxlcWtsbGQyRnhJQ2dCX3E1bXhQR1VweEF6eE1OeGd3UnQ3QnR3NHphVEpHOTdETVRMYjZPZ2hhLTRlenJqYmZTRkpZdUhNbA?oc=5",
       "source": "이데일리",
       "date": "Fri, 25 Dec 2026 00:43:22 GMT"
@@ -36,46 +42,40 @@
       "date": "Thu, 24 Dec 2026 23:30:22 GMT"
     },
     {
-      "title": "미·중 긴장 속 중국도 무역휴전 연장 발표 “공감대 잘 유지하길”",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4tYjBzeGVyekxJMmlKMm1OQ1pneWlxWURka1BpcVlOcXNzUmduNlFCdnBPNlRnOUxTVXZuTEJVbmJEOGtJakl3bTVnb0x1eTRhS2VMYkV3YU5vbWpDSWhJNk5GYlpYWk4tQjNoWHo5NkFvVk0?oc=5",
-      "source": "마켓인",
-      "date": "Thu, 24 Dec 2026 06:19:12 GMT"
-    },
-    {
-      "title": "중국도 미와 무역휴전 6개월 연장 공식 확인...내년 7월 10일까지",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GQl9DNzdSMHdGakdWek5xWGphUHFHdWdiY3pnSlR6SGNhNklDR1QwR3VFNmZOemxuTzIzZlQyVlF0QnFRaGw5LU1wWm9nLTRfSzVNTHZ0OHlxY3pXVHc?oc=5",
-      "source": "YTN",
-      "date": "Thu, 24 Dec 2026 05:08:00 GMT"
-    },
-    {
-      "title": "하동군, 중국 장자제시와 경제무역 교류협약 체결",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qRzJKRGlnMVI4bjdXMXlPbklCckcyTDRRTkRaaEVRSVZwQTFsRm9UT0FqYUFXcW5SWW1lTjRTN01mOEJXbUw1TC1pa3doSExrMDJBNEN3YzBTNTV0UlFYZQ?oc=5",
-      "source": "메트로신문",
-      "date": "Thu, 24 Dec 2026 02:35:19 GMT"
-    },
-    {
       "title": "[차이나 리포트] 내년 중국경제, 4%대 초중반 성장…수출·첨단산업이 버티고 내수는 숙제",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4wUmZveTdpWVBzOXJ2WkpGWmw3WTJfWFZubF9JeVRzb2ZOdE40NFc5ZlFSRjdRbk1sejZUNmctTXRocnpFWkQxYkJicmU3QS1GWDlsY0FLS3IySGE4Y1ZsaDhSTUNoNlZDY29HWkcxb2NIQQ?oc=5",
       "source": "오피니언뉴스",
       "date": "Thu, 24 Dec 2026 02:03:54 GMT"
     },
     {
-      "title": "[김상철 칼럼] 내년 한국 경제 최대 복병, '보호무역'과 '중국 공세'",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wY1YwWEs3ZGxnbHMwNGN4cDQwRU81NHhONGNwTDc0UjNjcV91RkJJVE1wdmh3QTBMeEM2TjhyanNXU3lhem03NW80ek0tcEZJM0J0QU5id1AtZw?oc=5",
-      "source": "아주경제",
-      "date": "Thu, 24 Dec 2026 00:00:00 GMT"
+      "title": "역대급 호황에도 \"돈이 사라졌다\"…중국서 비명 쏟아진 까닭",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPOUZnanY1ck56M0xuLWJaTU1yZlRuMElZUE01SlBkZ3JMWEVqbXM4Q3Z3Z0pYUFlTb1BLcmVJckV0cU9SS3NJQTIzZGVkMVIyRWZzcW9fOWFpUQ?oc=5",
+      "source": "한국경제",
+      "date": "Wed, 23 Dec 2026 22:51:58 GMT"
     },
     {
-      "title": "중국, 일본엔 이트륨 98% 줄이고 한국엔 디스프로슘 40t 보냈다",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNkpVbkUxNGFUbWd4ZU92MFRBcW1RdmVmZXZUeUhOOHV5NnB5NjA0bGRNRU12YXJFd2llcGZrODFWcjZzVG5OZ0JJU0kyUTRaMWpBS29fQW9BU0stX09VQnhjazN6VjNSWkRLUzJhTjVqcWN1N2stRzJsMnhKY29nMDVR?oc=5",
-      "source": "글로벌이코노믹",
-      "date": "Tue, 22 Dec 2026 18:55:00 GMT"
+      "title": "수출 신기록도 못 살린 중국 경제⋯부동산ㆍ투자 침체에 내수 한파",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ZbktNeUNCeWw0SF9ld291OGFyNFFxT2V2OGJsLVhmLXFWc3U2NExOc1RGaWVIakpvTERpZ29iRDJvS2dHdFRac2p6TWVZMFNlWXh0SQ?oc=5",
+      "source": "이투데이",
+      "date": "Wed, 23 Dec 2026 07:32:00 GMT"
     },
     {
-      "title": "중국에 목줄 잡힌 北 경제…팔 곳도 살 곳도 사실상 한 곳뿐",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQZmxPREhCdFN5R3o2WVppVFlyalFCbkxzRldYclNoSHE3YkJGMlVINmVUNFAya1NjU3dWbkpqZ2VOUldlUnNHWGt0aHpiZDYydlJ4ZzZLRUM1TWlzZ3BYQXFYUlppUkZiSlhsUnRlYTlRemlMR3Z0bTBPV3IxenJjX3V2X0pZdnBPMGh3ZGRjZUJZYWh6d3hTLU43N1k0REpaRVk1VFpvc1htSGQ0cXhpMkVWaE5mS2ZlRG1XcnJIaDNZNzBUbjFDdGNZNmoyWklGeWZNUHhXS1pHVlA5a2RmY2dZQnlIeGF3WnlNZTNzWFBnTEVHYmdUOUJ1M1VqU3JaUlE?oc=5",
-      "source": "데일리안",
-      "date": "Tue, 22 Dec 2026 03:00:00 GMT"
+      "title": "그린테크 중국 경제 기여도는?...성장과 무역흑자 견인",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UUmgxam91TVFVTDVQX0ZjNDdkOUJsUEd3TGN3MGFqR3U0dnF1NGVNUVpXd2NxdFhMeVFoaWFrTWxWTjNEakpHbGhjbHJnVzRGUzZaN2h4SE1jbEd0RnJZbnpCMWd5YjBYZHdsUw?oc=5",
+      "source": "ESG경제",
+      "date": "Tue, 22 Dec 2026 09:33:44 GMT"
+    },
+    {
+      "title": "AI 수출은 뛰는데 소비는 멈춰…중국 경제에 짙어지는 ‘K자형 양극화’",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBGUjlXLWZBOGpBbWxVangxZC1LeDg5bExSVFZuUlBqdWc5dF83bWQwVWVyMnRLcjZESEJwU0hVY1pKcjMwREVjUnJqWGtlSnY4dUNJUg?oc=5",
+      "source": ":: 위즈경제 ::",
+      "date": "Mon, 21 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "中사회과학원 부원장 \"내년 경제성장률 4.5∼4.6% 전망\"",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11eU9KSWVLUDBxNGRkeUNjSjU1VDF4SWRmX292UkVhbTBTTHR2bDZOYUpXYXBka0FIeThQQmhVeHlPZE9QVlFMMERiUy1VUTc5RlJDT2NpbDlpUVHSAWBBVV95cUxOQXIzdGZ3dnlqQzc2ZUwxb0pVRU9Ed193TkRMblNSUGRXQXhobDZsbDBxR1JHb0ZYOW5vSlhBdU4xdmRjVk1CM0VaaEZOWUYzazJVZTJVZEVmMWI4bEtMcVE?oc=5",
+      "source": "연합뉴스",
+      "date": "Sun, 20 Dec 2026 12:11:16 GMT"
     }
   ]
 }
