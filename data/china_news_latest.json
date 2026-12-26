@@ -1,10 +1,16 @@
 {
-  "run_at_kst": "2026-12-26T14:10:07+09:00",
+  "run_at_kst": "2026-12-26T21:30:07+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
+    {
+      "title": "집 대신 '이것'에 돈 쏟아붓더니…부동산 불황에도 웃는 美",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0VGxZT1RiRF9WWnB6VHJ2Qkt5Yl8yam5HOURNQ2hJUGU2ZnJSa2ZXVm9QVlI0Vng1a0xJdzE5cVB0U20tUDhpZk51NmY0T296RENCaU14bFo0UQ?oc=5",
+      "source": "한국경제",
+      "date": "Sat, 26 Dec 2026 05:00:02 GMT"
+    },
     {
       "title": "[중국경제 인사이드] 中 인민은행, 채권시장 과열 경계…기업 자금조달 양극화 뚜렷",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTGdvVEJWd1BKTTZTQlVDcWYzQS15OWtoSFdWNWRsRThVUXAzV2dqYlRPQWFnNGxFdU1BOGdTclYyZXZWTWdadThmUHRlSndKSnpTV0NtVWQyU0F0cnNwTmlmd0g0N0JLRzM3RU5PalVLdC1NZWN5QWZVUk1XVmh5UFdB?oc=5",
@@ -18,22 +24,22 @@
       "date": "Sat, 26 Dec 2026 01:00:00 GMT"
     },
     {
-      "title": "중국, 내수 경제 살리려 재정지출 확대...한국에 '호기'",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1VS1M5anR4NnM2MG5iRmVlNWF2QTJXZTJDd3dCeFZiSlh1ZTk2NlUtQXU5T2UzcjFsMGwyd29kLXhpQlpQTVN3ZmZ3Z2dLaGFpOUpCVEVLd05PNl9zV0lUdFNfSjRMVjdjVVVvRXJRRQ?oc=5",
-      "source": "초이스경제",
-      "date": "Sat, 26 Dec 2026 00:03:59 GMT"
-    },
-    {
-      "title": "인민일보, 中 성장세 양호, '경제 한겨울론은 독감 바이러스' 반박",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1rVWJUNTRibDZlMmdDNi1uT1oxX3VoQnRiMkRxMXZzR1NySHpPdGpMaHBpT2R5M3FHdnp1c1EwX19TWUh1anQ2XzJNNTJ0VDZUajAzU0g3NmJzYVVY?oc=5",
-      "source": "뉴스핌",
-      "date": "Fri, 25 Dec 2026 11:20:00 GMT"
-    },
-    {
       "title": "중국 경제 걸림돌 부동산 시장 침체, 내년엔 재고 해소 중점",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBZTWZ6N1NBaUxuRVRCekFHWU1nVEh6QXJ1bjcwT3hLNXVoLXZrWDVTdmRJcWVyaHAtVzFRWmNnSFQ0UTFObjRWUE5pNHJXVjZqZllIOU52UHUyRXZONlpQUk5SOVYyNWh1UzJaUkFfXy1CeVk?oc=5",
       "source": "마켓인",
       "date": "Fri, 25 Dec 2026 00:43:22 GMT"
+    },
+    {
+      "title": "R] 중국 경제 규모 2위 '장쑤성', 'AI·뷰티' 교류 움직임",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0RS1aVE5tbjFSVGNlMkFLX0hyc3FUWG1wQXJoRVhTdnBabF8xUndUM3VsN3FxZmxXVk5PWXMzRWVUcXZCY0szbDhwN2pvMUVYTmdXeU0xWkRiUlRsdmVxWlJKVHBjOVYt?oc=5",
+      "source": "안동MBC",
+      "date": "Thu, 24 Dec 2026 23:30:22 GMT"
+    },
+    {
+      "title": "AI 수출은 뛰는데 소비는 멈춰…중국 경제에 짙어지는 ‘K자형 양극화’",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBGUjlXLWZBOGpBbWxVangxZC1LeDg5bExSVFZuUlBqdWc5dF83bWQwVWVyMnRLcjZESEJwU0hVY1pKcjMwREVjUnJqWGtlSnY4dUNJUg?oc=5",
+      "source": ":: 위즈경제 ::",
+      "date": "Thu, 24 Dec 2026 08:00:00 GMT"
     },
     {
       "title": "미·중 긴장 속 중국도 무역휴전 연장 발표 “공감대 잘 유지하길”",
@@ -64,12 +70,6 @@
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FQ3hpUWNRY3kyWWl1SjFDemF1ZWNEMTJaN3NXUXI4ekVvS2F4UVFaajNheDR4TXJLTHRaYXgtNDc4N1VsTVBNVG92REVqeVp5ZF9Eb3pBRm91QQ?oc=5",
       "source": "한국경제",
       "date": "Wed, 23 Dec 2026 21:00:56 GMT"
-    },
-    {
-      "title": "중국, 일본엔 이트륨 98% 줄이고 한국엔 디스프로슘 40t 보냈다",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNkpVbkUxNGFUbWd4ZU92MFRBcW1RdmVmZXZUeUhOOHV5NnB5NjA0bGRNRU12YXJFd2llcGZrODFWcjZzVG5OZ0JJU0kyUTRaMWpBS29fQW9BU0stX09VQnhjazN6VjNSWkRLUzJhTjVqcWN1N2stRzJsMnhKY29nMDVR?oc=5",
-      "source": "글로벌이코노믹",
-      "date": "Tue, 22 Dec 2026 18:55:00 GMT"
     },
     {
       "title": "그린테크 중국 경제 기여도는?...성장과 무역흑자 견인",
