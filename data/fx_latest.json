@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-12-26T06:40:07.012819+09:00",
+  "run_at_kst": "2026-12-26T09:30:06.343718+09:00",
   "source": "Yahoo Finance (yfinance)",
   "source_url": "https://finance.yahoo.com/currencies",
   "delay": "15-20min",
@@ -7,36 +7,36 @@
     "usd_krw": {
       "name": "USD/KRW",
       "memo": "달러/원",
-      "value": 1333.11,
+      "value": 1332.78,
       "prev_value": 1332.98,
-      "change_pct": 0.0098,
+      "change_pct": -0.015,
       "source": "yfinance",
       "ticker": "USDKRW=X"
     },
     "cny_krw": {
       "name": "CNY/KRW",
       "memo": "위안/원",
-      "value": 199.477,
+      "value": 199.428,
       "prev_value": 199.518,
-      "change_pct": -0.0205,
+      "change_pct": -0.0451,
       "source": "yfinance",
       "ticker": "CNYKRW=X"
     },
     "jpy_krw": {
       "name": "JPY/KRW (100엔)",
       "memo": "엔/원 (×100 보정)",
-      "value": 824.8,
+      "value": 821.0,
       "prev_value": 820.9,
-      "change_pct": 0.4751,
+      "change_pct": 0.0122,
       "source": "yfinance",
       "ticker": "JPYKRW=X"
     },
     "eur_krw": {
       "name": "EUR/KRW",
       "memo": "유로/원",
-      "value": 1426.3,
+      "value": 1425.2,
       "prev_value": 1426.3,
-      "change_pct": 0.0,
+      "change_pct": -0.0771,
       "source": "yfinance",
       "ticker": "EURKRW=X"
     }
