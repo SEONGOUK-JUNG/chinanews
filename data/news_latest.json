@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-12-27T07:20:11+09:00",
+  "run_at_kst": "2026-12-27T10:10:07+09:00",
   "schema_version": "1.0",
   "sources": [
     "mining.com",
@@ -7,6 +7,12 @@
   ],
   "count": 14,
   "items": [
+    {
+      "title": "Inside The U.S. Oil Play Unlocking Iraq’s 12 Million Bpd Megafield Reset",
+      "link": "https://oilprice.com/Energy/Crude-Oil/Inside-The-US-Oil-Play-Unlocking-Iraqs-12-Million-Bpd-Megafield-Reset.html",
+      "source": "OilPrice",
+      "date": "Sat, 26 Dec 2026 18:00:00 -0600"
+    },
     {
       "title": "The Hidden Cost of the World’s Nuclear Revival",
       "link": "https://oilprice.com/Alternative-Energy/Nuclear-Power/The-Hidden-Cost-of-the-Worlds-Nuclear-Revival.html",
@@ -42,12 +48,6 @@
       "link": "https://www.mining.com/gold-price-most-popular-stories-2026/",
       "source": "mining.com",
       "date": "Thu, 24 Dec 2026 16:01:24 +0000"
-    },
-    {
-      "title": "Syria’s Energy Comeback Threatens Russia’s Middle Eastern Ambitions",
-      "link": "https://oilprice.com/Geopolitics/Middle-East/Syrias-Energy-Comeback-Threatens-Russias-Middle-Eastern-Ambitions.html",
-      "source": "OilPrice",
-      "date": "Thu, 24 Dec 2026 10:00:00 -0600"
     },
     {
       "title": "Oil Gives Back War Premium After Tanker Attacks Spark Rally",
