@@ -1,10 +1,28 @@
 {
-  "run_at_kst": "2026-12-27T21:30:10+09:00",
+  "run_at_kst": "2026-12-28T07:20:05+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
+    {
+      "title": "중국 불행 기대하다간 큰코다친다…우리가 놓친 점 [조평규의 중국 본색]",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OYzFCek9PSzYyd0x5eFkyS19Lbi0wX09aWkx5NXByMU9EWURIUWphcFBuTkFnVk1sSlBkcHBkRVVwSmg1WjNTNkR4WlIxTDI4TG9EWXpHLUZLdw?oc=5",
+      "source": "한국경제",
+      "date": "Sun, 27 Dec 2026 21:30:02 GMT"
+    },
+    {
+      "title": "“내년에도 4.5% 성장한다고?” 중국 채권시장의 반문",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBDM21lOVVsSEZwQUpEYXNJSmJUcGZOdTNjaFZUNV9Kek80TVVKN3pZcS1nSFBaQjR0Z0d0M1RUWGNxZEJHMkJsZkR0N0hHYlBZRXZOWFNaMm41RXZ4TUFlRjJEN3VPYlQ0Z3A5RVk5cHU1d9IBdkFVX3lxTE11QTcxUXhaMEw4VzhXbGd2NGVZc0JRQzZMWXFTWEc2bHc2T0lkOUNZTksxNkp3aG5qaXBuVmt4VVFMdFhJeXNtWHhMRUFWcHZuSFpJUmlPRVdWY0hDTzZ6bmdNV2FidW93M3RXazRNX0s4WDlTd1E?oc=5",
+      "source": "포춘코리아",
+      "date": "Sun, 27 Dec 2026 21:00:00 GMT"
+    },
+    {
+      "title": "[G-INSIGHT] AI는 웃고 전통 제조업은 울었다…중국 경제의 두 얼굴",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MUVc4Vm1DSVBhVmFQLWt1bU1PYmdFMnB3WEtScC16YnZyYW14Y19UMWJFaUNoVmotYjRwdXJhSTNIbm1iUW9na1JoRndrMnBxX0R2M0t0Y1p2cFVPTGMxTndfZkU?oc=5",
+      "source": "지이코노미",
+      "date": "Sun, 27 Dec 2026 20:19:20 GMT"
+    },
     {
       "title": "中 청년들 왜 다시 마오쩌둥인가…경제 불만 속 커지는 추앙 열기",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE53Vm9aU2Z3N0tDTDR0MjVIZUx6N0huQlZ2WUpOT1BOSXgwaF9NcUpsYklhVnlmVTJ3dldTUG5LY1Y5Y2NKZmFRU04wZDRGWDAyZVFGR0dndWdfdG5ib254RmlVNllHTzNIM3hRZEZFT3ljajTSAWZBVV95cUxNS3U1dGt6NTh2UTBsb1lQMTNKOTlLX0NoMTZHQnBhdzZkZTdFTWJETmNQY3c2a2FiMFZHNkVuMXQxZGE0WUUweWtrYUlrTTBIdVRYT3U5RDVlMGJiUnZnWHo4MGVPRkE?oc=5",
@@ -12,28 +30,16 @@
       "date": "Sun, 27 Dec 2026 11:33:00 GMT"
     },
     {
-      "title": "[CHINA 위클리(WEEKLY)] 전자산업 이익 103% 증가, 자동차 28% 감소…양극화하는 중국 경제",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xMDliSURhYXl1azJWYU9WTGlrWlktR1J4U1JiUW10TUpxcV9fQzd2X3dndW5CR3NDVkhZMnJkSjAtTTlZeFVXSUktVkpuY25tc1A1SFdhT3NITVdrclhPRm5SdmtZdEdQdnUzRg?oc=5",
-      "source": "www.climatepol.com",
-      "date": "Sun, 27 Dec 2026 09:12:09 GMT"
+      "title": "'대만 유사'보다 '중국 유사'가 더 걱정?",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hS21Mci1veFFaLTgxUE1GMFFzdWFrcHRhcGFNNHpXblVoSWRfS1Z3LTRYVXdOM04wcFBoRVlOUU1zTDRiTUl4WkNzb0RGajNaRjBOTjlvSlBsT3prZ3FXcUNJbUVyTmVwdEJWZQ?oc=5",
+      "source": "세상을 바꾸는 시민언론 민들레",
+      "date": "Sun, 27 Dec 2026 11:25:00 GMT"
     },
     {
-      "title": "[친절한 경제] 중국 전자업계 이익률, 자동차의 2.2배…1년 만에 역전",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ycHlLblVpTWRSUjNCOVRmOVdTWENJa09oYlJrZU5oQXRJQmtGQ1JnSE44MkxXckVOZHlTV3JOUms1S1N0dW5mbDR1Mnp0QnpSbXJBZkN2WlJGaDJrRnowTV9GRldWcnRjTVlJ?oc=5",
-      "source": "https://www.standingout.kr/",
-      "date": "Sun, 27 Dec 2026 08:24:34 GMT"
-    },
-    {
-      "title": "[특파원 시선] 내년 내수 침체로 中 경제 어려울 듯",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Md0pfaDF3b3FsM0pMUjZwbkpueG1OWF9COVAweTlhd1Fkbm91OEQ2TXYtNC0tMTR3S051OFBOQ1ZGZDRkNjNmdWlIU254MUJSbndWNFVXV2FWaEVHcENRaWc5VFZmUDJ6THVPMmVB?oc=5",
-      "source": "아시아투데이",
-      "date": "Sun, 27 Dec 2026 05:56:25 GMT"
-    },
-    {
-      "title": "중국경제의 그늘 (1): 디지털 소작농 배달 라이더",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1tdGxRVHVEUDlkekdQU1NzSzVPb3llNUNVMUJTMzI3UmQ1S3ltcUNvYnJPem92N1U0RS1zbkxPWnRPcld3UHFNUTI5SkREMFE?oc=5",
-      "source": "브런치",
-      "date": "Sat, 26 Dec 2026 09:38:00 GMT"
+      "title": "\"미국·중국에 목줄 잡힌 한국, 혼자는 버겁다…한일 경제연대 필요\"",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LRnMtZzRMakdLQ19oeEdwQmVKU0o3ZjEwTFBFZXNFR2FSdk9DVWlGZW92aUJpV2ljbEVTaWxiTkQ5OXZYdEFXci1TVWdwVGlkN3ZDbTN1TWlobl9qNzBHbEVmSzY4dEVZcDdacU5hVdIBc0FVX3lxTE96X3Zla0VNWnppTFpRS1pLNk9jdzdOMTZibUpJZThFLXctdTB0MjlMWTJKQ3E4Wkw3NDByVGdoT0wxa1pXOVJvY1IzNnhFOXBWa01HWExFZ3RhLU9QYkZGeklHTkpVS0NmZlJXQXNLbkNCdUk?oc=5",
+      "source": "뉴스웍스",
+      "date": "Sat, 26 Dec 2026 23:00:00 GMT"
     },
     {
       "title": "[중국경제 인사이드] 中 인민은행, 채권시장 과열 경계…기업 자금조달 양극화 뚜렷",
@@ -42,22 +48,22 @@
       "date": "Sat, 26 Dec 2026 02:09:57 GMT"
     },
     {
-      "title": "인민일보, 中 성장세 양호, '경제 한겨울론은 독감 바이러스' 반박",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1rVWJUNTRibDZlMmdDNi1uT1oxX3VoQnRiMkRxMXZzR1NySHpPdGpMaHBpT2R5M3FHdnp1c1EwX19TWUh1anQ2XzJNNTJ0VDZUajAzU0g3NmJzYVVY?oc=5",
-      "source": "뉴스핌",
-      "date": "Fri, 25 Dec 2026 11:20:00 GMT"
+      "title": "중국의 한한령 해제 그리고 김정은 국빈방문",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tcHdfWnRBNHpTSkZpNFN1NlBjSV9VWDNPVU9IS01HLXlOMjdjNTNFcENpRzZNQjlaOTFnckktZUtmVlNORGZ2UVRTazlmb1dmNjhmZFJId3dmeHNSWFVIbVd5alNlY1U1T0w0?oc=5",
+      "source": "제주의소리",
+      "date": "Sat, 26 Dec 2026 01:00:00 GMT"
+    },
+    {
+      "title": "가발에서 로봇까지, 모든 것을 만드는 중국 제조업",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZU1FxWVBZN2ZacS1IY3NJTzVaa0JFdEdFRjBCLWhYWVVVNkIyRXg4NnJDWjU2ck15SUF0c3R4VVd4VTZCNHktekt6NnNobzY3NWRiWWQ1MnpwV3c?oc=5",
+      "source": "https://www.pado.kr/",
+      "date": "Fri, 25 Dec 2026 07:23:57 GMT"
     },
     {
       "title": "중국 경제 걸림돌 부동산 시장 침체, 내년엔 재고 해소 중점",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNGs2dk44Z1hZNDd1cFBhSjg5dGIzc3lqOXpRb3pwQVl4WFNlV214M2xqV2dHTEptSGxlcWtsbGQyRnhJQ2dCX3E1bXhQR1VweEF6eE1OeGd3UnQ3QnR3NHphVEpHOTdETVRMYjZPZ2hhLTRlenJqYmZTRkpZdUhNbA?oc=5",
       "source": "이데일리",
       "date": "Fri, 25 Dec 2026 00:43:22 GMT"
-    },
-    {
-      "title": "R] 중국 경제 규모 2위 '장쑤성', 'AI·뷰티' 교류 움직임",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0RS1aVE5tbjFSVGNlMkFLX0hyc3FUWG1wQXJoRVhTdnBabF8xUndUM3VsN3FxZmxXVk5PWXMzRWVUcXZCY0szbDhwN2pvMUVYTmdXeU0xWkRiUlRsdmVxWlJKVHBjOVYt?oc=5",
-      "source": "안동MBC",
-      "date": "Thu, 24 Dec 2026 23:30:22 GMT"
     },
     {
       "title": "AI 수출은 뛰는데 소비는 멈춰…중국 경제에 짙어지는 ‘K자형 양극화’",
@@ -70,12 +76,6 @@
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4wUmZveTdpWVBzOXJ2WkpGWmw3WTJfWFZubF9JeVRzb2ZOdE40NFc5ZlFSRjdRbk1sejZUNmctTXRocnpFWkQxYkJicmU3QS1GWDlsY0FLS3IySGE4Y1ZsaDhSTUNoNlZDY29HWkcxb2NIQQ?oc=5",
       "source": "오피니언뉴스",
       "date": "Thu, 24 Dec 2026 02:03:54 GMT"
-    },
-    {
-      "title": "그린테크 중국 경제 기여도는?...성장과 무역흑자 견인",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UUmgxam91TVFVTDVQX0ZjNDdkOUJsUEd3TGN3MGFqR3U0dnF1NGVNUVpXd2NxdFhMeVFoaWFrTWxWTjNEakpHbGhjbHJnVzRGUzZaN2h4SE1jbEd0RnJZbnpCMWd5YjBYZHdsUw?oc=5",
-      "source": "ESG경제",
-      "date": "Tue, 22 Dec 2026 09:33:44 GMT"
     }
   ]
 }
