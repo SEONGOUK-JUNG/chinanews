@@ -1,10 +1,28 @@
 {
-  "run_at_kst": "2026-12-28T10:10:06+09:00",
+  "run_at_kst": "2026-12-28T14:10:05+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
+    {
+      "title": "[기획·사회] 고령화 시대, 중국의 '실버 경제' 해법은?",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02b2ZWTzhjR0lsZjhUZ0JfWWxXZWlDcVJmTi1HejdTc1BNUGNBeHhIOXlfRm1uekh1bDVOVXBmT1VZVEl6SHpabUpzRTh4YnNpdVUtQ0t5T181TEE3b2F2QTE3aS04aGcwdDNTONIBcEFVX3lxTFA2VGpRcE5BOEp2c2F1ZUkxMFVfSUJ0dndSS1NfSS0ycE1rdjEtWnBqd1BoQlNUZHM0QUpFZlpwcGxoMUVKS3RxRURqbDVZUGxZZENYeC1zWVRON2FIVzJsN0twMjRTa1oteGc3djlKS3k?oc=5",
+      "source": "내외뉴스통신",
+      "date": "Mon, 28 Dec 2026 03:46:29 GMT"
+    },
+    {
+      "title": "심상찮은 채권시장 신호…\"中 경제, 자유낙하로 추락\"",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04ZFNqeGlQbnhXY0VkWE4ySG50SFlkbW5HV0toemJvVU1wd3k2aE9TWFY5Qk83ZnItSjB1aGNCWVplVkdEdENDV2hGcWRRRkoyTGw5ZFV6QXVHeU9zVS1MUFdvSG9LRDlMRlFsRzNWR1Q?oc=5",
+      "source": "연합인포맥스",
+      "date": "Mon, 28 Dec 2026 03:44:07 GMT"
+    },
+    {
+      "title": "중국에 반도체 팔아야 중국 막는다…트럼프의 복잡한 셈법",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xQ3ljZUowaXUyNy1idW9PbGNjNU1yY3h6eDdDN0d2MjdHeWI0T2JBTXcxV1RQZkhmTzhYSFEtdnMzaVRxZGQzUGRRUkpnblhJUUJ1M3Rzclk4QQ?oc=5",
+      "source": "한국경제",
+      "date": "Mon, 28 Dec 2026 03:07:35 GMT"
+    },
     {
       "title": "[단독]美국채 줄이고 금 쌓는 중국…대만해협 위기 대비 ‘경제 요새’ 구축",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1KdDNDRXkwMXM3cDZ3eFN4UU9PZDNvUVpSTzVMUFpmV0FqNmlUSzdkajJfV2NyNDlNdGEwR2VydHd5US1Mbzk1N19DNGtrRWRu?oc=5",
@@ -12,16 +30,10 @@
       "date": "Mon, 28 Dec 2026 00:26:53 GMT"
     },
     {
-      "title": "중국, 미국의 쿠바 군사 개입에 반대…“위협과 제재 즉각 중단해야”",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80OEUtN3U3dmFUaGd1S3RodnZMNUFrQlB3N2puUm9UVllydERwYVJQenA4U2tmOWFCMGs1TGNDcWp0Z1g4RUtETDUzQlhXLWFUU3FyMUpFd1FiUTBrdWp4RXo0RnUxeDNic0c0dg?oc=5",
-      "source": "파이낸스투데이",
-      "date": "Mon, 28 Dec 2026 00:07:17 GMT"
-    },
-    {
-      "title": "중국 불행 기대하다간 큰코다친다…우리가 놓친 점 [조평규의 중국 본색]",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OYzFCek9PSzYyd0x5eFkyS19Lbi0wX09aWkx5NXByMU9EWURIUWphcFBuTkFnVk1sSlBkcHBkRVVwSmg1WjNTNkR4WlIxTDI4TG9EWXpHLUZLdw?oc=5",
-      "source": "한국경제",
-      "date": "Sun, 27 Dec 2026 21:30:02 GMT"
+      "title": "“중국과 역대 최고 관계였는데”…트럼프, 반도체 법안에 격노",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wMWZjYWdlUTVXR05vZGVGdENvcVBSTzNnQ2JCQlpUZGUwYi1FdXQwMnRKMmtWVGZjT1NfVlNxZXVCa2tldE84bHBYdGE0V2dQcHBsR2V6MW5vdVk?oc=5",
+      "source": "에너지경제신문",
+      "date": "Mon, 28 Dec 2026 00:06:06 GMT"
     },
     {
       "title": "“내년에도 4.5% 성장한다고?” 중국 채권시장의 반문",
@@ -64,18 +76,6 @@
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZU1FxWVBZN2ZacS1IY3NJTzVaa0JFdEdFRjBCLWhYWVVVNkIyRXg4NnJDWjU2ck15SUF0c3R4VVd4VTZCNHktekt6NnNobzY3NWRiWWQ1MnpwV3c?oc=5",
       "source": "https://www.pado.kr/",
       "date": "Fri, 25 Dec 2026 07:23:57 GMT"
-    },
-    {
-      "title": "AI 수출은 뛰는데 소비는 멈춰…중국 경제에 짙어지는 ‘K자형 양극화’",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBGUjlXLWZBOGpBbWxVangxZC1LeDg5bExSVFZuUlBqdWc5dF83bWQwVWVyMnRLcjZESEJwU0hVY1pKcjMwREVjUnJqWGtlSnY4dUNJUg?oc=5",
-      "source": ":: 위즈경제 ::",
-      "date": "Thu, 24 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "title": "[차이나 리포트] 내년 중국경제, 4%대 초중반 성장…수출·첨단산업이 버티고 내수는 숙제",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4wUmZveTdpWVBzOXJ2WkpGWmw3WTJfWFZubF9JeVRzb2ZOdE40NFc5ZlFSRjdRbk1sejZUNmctTXRocnpFWkQxYkJicmU3QS1GWDlsY0FLS3IySGE4Y1ZsaDhSTUNoNlZDY29HWkcxb2NIQQ?oc=5",
-      "source": "오피니언뉴스",
-      "date": "Thu, 24 Dec 2026 02:03:54 GMT"
     }
   ]
 }
