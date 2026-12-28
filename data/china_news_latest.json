@@ -1,10 +1,22 @@
 {
-  "run_at_kst": "2026-12-28T07:20:05+09:00",
+  "run_at_kst": "2026-12-28T10:10:06+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
+    {
+      "title": "[단독]美국채 줄이고 금 쌓는 중국…대만해협 위기 대비 ‘경제 요새’ 구축",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1KdDNDRXkwMXM3cDZ3eFN4UU9PZDNvUVpSTzVMUFpmV0FqNmlUSzdkajJfV2NyNDlNdGEwR2VydHd5US1Mbzk1N19DNGtrRWRu?oc=5",
+      "source": "문화일보",
+      "date": "Mon, 28 Dec 2026 00:26:53 GMT"
+    },
+    {
+      "title": "중국, 미국의 쿠바 군사 개입에 반대…“위협과 제재 즉각 중단해야”",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80OEUtN3U3dmFUaGd1S3RodnZMNUFrQlB3N2puUm9UVllydERwYVJQenA4U2tmOWFCMGs1TGNDcWp0Z1g4RUtETDUzQlhXLWFUU3FyMUpFd1FiUTBrdWp4RXo0RnUxeDNic0c0dg?oc=5",
+      "source": "파이낸스투데이",
+      "date": "Mon, 28 Dec 2026 00:07:17 GMT"
+    },
     {
       "title": "중국 불행 기대하다간 큰코다친다…우리가 놓친 점 [조평규의 중국 본색]",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OYzFCek9PSzYyd0x5eFkyS19Lbi0wX09aWkx5NXByMU9EWURIUWphcFBuTkFnVk1sSlBkcHBkRVVwSmg1WjNTNkR4WlIxTDI4TG9EWXpHLUZLdw?oc=5",
@@ -13,7 +25,7 @@
     },
     {
       "title": "“내년에도 4.5% 성장한다고?” 중국 채권시장의 반문",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBDM21lOVVsSEZwQUpEYXNJSmJUcGZOdTNjaFZUNV9Kek80TVVKN3pZcS1nSFBaQjR0Z0d0M1RUWGNxZEJHMkJsZkR0N0hHYlBZRXZOWFNaMm41RXZ4TUFlRjJEN3VPYlQ0Z3A5RVk5cHU1d9IBdkFVX3lxTE11QTcxUXhaMEw4VzhXbGd2NGVZc0JRQzZMWXFTWEc2bHc2T0lkOUNZTksxNkp3aG5qaXBuVmt4VVFMdFhJeXNtWHhMRUFWcHZuSFpJUmlPRVdWY0hDTzZ6bmdNV2FidW93M3RXazRNX0s4WDlTd1E?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9uQVRfUDJ1OFdQUDFtdVdKRk5ja1dmNDc3Z2N1aWVXdno1S3Z0RGpiM1RQdEo0UzdmVlptSkIwbHBxempyaDJhejU3OTZYMWZvbE9lV2U3amRtYUpOOFRBTW1MZ3dDNjBKeC0tQlhhVETSAXZBVV95cUxNdUE3MVF4WjBMOFc4V2xndjRlWXNCUUM2TFlxU1hHNmx3Nk9JZDlDWU5LMTZKd2huamlwblZreFVRTHRYSXlzbVh4TEVBVnB2bkhaSVJpT0VXVmNIQ082em5nTVdhYnVvdzN0V2s0TV9LOFg5U3dR?oc=5",
       "source": "포춘코리아",
       "date": "Sun, 27 Dec 2026 21:00:00 GMT"
     },
@@ -36,12 +48,6 @@
       "date": "Sun, 27 Dec 2026 11:25:00 GMT"
     },
     {
-      "title": "\"미국·중국에 목줄 잡힌 한국, 혼자는 버겁다…한일 경제연대 필요\"",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LRnMtZzRMakdLQ19oeEdwQmVKU0o3ZjEwTFBFZXNFR2FSdk9DVWlGZW92aUJpV2ljbEVTaWxiTkQ5OXZYdEFXci1TVWdwVGlkN3ZDbTN1TWlobl9qNzBHbEVmSzY4dEVZcDdacU5hVdIBc0FVX3lxTE96X3Zla0VNWnppTFpRS1pLNk9jdzdOMTZibUpJZThFLXctdTB0MjlMWTJKQ3E4Wkw3NDByVGdoT0wxa1pXOVJvY1IzNnhFOXBWa01HWExFZ3RhLU9QYkZGeklHTkpVS0NmZlJXQXNLbkNCdUk?oc=5",
-      "source": "뉴스웍스",
-      "date": "Sat, 26 Dec 2026 23:00:00 GMT"
-    },
-    {
       "title": "[중국경제 인사이드] 中 인민은행, 채권시장 과열 경계…기업 자금조달 양극화 뚜렷",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTGdvVEJWd1BKTTZTQlVDcWYzQS15OWtoSFdWNWRsRThVUXAzV2dqYlRPQWFnNGxFdU1BOGdTclYyZXZWTWdadThmUHRlSndKSnpTV0NtVWQyU0F0cnNwTmlmd0g0N0JLRzM3RU5PalVLdC1NZWN5QWZVUk1XVmh5UFdB?oc=5",
       "source": "글로벌이코노믹",
@@ -58,12 +64,6 @@
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZU1FxWVBZN2ZacS1IY3NJTzVaa0JFdEdFRjBCLWhYWVVVNkIyRXg4NnJDWjU2ck15SUF0c3R4VVd4VTZCNHktekt6NnNobzY3NWRiWWQ1MnpwV3c?oc=5",
       "source": "https://www.pado.kr/",
       "date": "Fri, 25 Dec 2026 07:23:57 GMT"
-    },
-    {
-      "title": "중국 경제 걸림돌 부동산 시장 침체, 내년엔 재고 해소 중점",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNGs2dk44Z1hZNDd1cFBhSjg5dGIzc3lqOXpRb3pwQVl4WFNlV214M2xqV2dHTEptSGxlcWtsbGQyRnhJQ2dCX3E1bXhQR1VweEF6eE1OeGd3UnQ3QnR3NHphVEpHOTdETVRMYjZPZ2hhLTRlenJqYmZTRkpZdUhNbA?oc=5",
-      "source": "이데일리",
-      "date": "Fri, 25 Dec 2026 00:43:22 GMT"
     },
     {
       "title": "AI 수출은 뛰는데 소비는 멈춰…중국 경제에 짙어지는 ‘K자형 양극화’",
