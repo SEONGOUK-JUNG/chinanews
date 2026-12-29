@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-12-27T10:10:07+09:00",
+  "run_at_kst": "2026-12-29T10:10:07+09:00",
   "schema_version": "1.0",
   "sources": [
     "mining.com",
@@ -8,40 +8,76 @@
   "count": 14,
   "items": [
     {
-      "title": "Inside The U.S. Oil Play Unlocking Iraq’s 12 Million Bpd Megafield Reset",
-      "link": "https://oilprice.com/Energy/Crude-Oil/Inside-The-US-Oil-Play-Unlocking-Iraqs-12-Million-Bpd-Megafield-Reset.html",
+      "title": "Is Greece Europe’s Last Great Gas Exploration Frontier?",
+      "link": "https://oilprice.com/Energy/Natural-Gas/Is-Greece-Europes-Last-Great-Gas-Exploration-Frontier.html",
       "source": "OilPrice",
-      "date": "Sat, 26 Dec 2026 18:00:00 -0600"
+      "date": "Mon, 28 Dec 2026 18:00:00 -0600"
     },
     {
-      "title": "The Hidden Cost of the World’s Nuclear Revival",
-      "link": "https://oilprice.com/Alternative-Energy/Nuclear-Power/The-Hidden-Cost-of-the-Worlds-Nuclear-Revival.html",
+      "title": "Why Iraq Won't Leave OPEC in 2027",
+      "link": "https://oilprice.com/Energy/Crude-Oil/Why-Iraq-Wont-Leave-OPEC-in-2027.html",
       "source": "OilPrice",
-      "date": "Sat, 26 Dec 2026 14:00:00 -0600"
+      "date": "Mon, 28 Dec 2026 17:00:00 -0600"
     },
     {
-      "title": "7 Commodities That Could Choke the Clean Energy Boom",
-      "link": "https://oilprice.com/Metals/Commodities/7-Commodities-That-Could-Choke-the-Clean-Energy-Boom.html",
-      "source": "OilPrice",
-      "date": "Sat, 26 Dec 2026 10:00:00 -0600"
+      "title": "The big squeeze, train robberies and acid tests: Copper’s most popular stories of 2026",
+      "link": "https://www.mining.com/copper-price-most-popular-stories-2026/",
+      "source": "mining.com",
+      "date": "Mon, 28 Dec 2026 22:44:33 +0000"
     },
     {
-      "title": "World’s Largest Wind Farm Begins Operations in North Sea",
-      "link": "https://oilprice.com/Alternative-Energy/Wind-Power/Worlds-Largest-Wind-Farm-Begins-Operations-in-North-Sea.html",
+      "title": "Europe’s Russian LNG Ban Arrives With Gas Storage at Five-Year Low",
+      "link": "https://oilprice.com/Energy/Crude-Oil/Europes-Russian-LNG-Ban-Arrives-With-Gas-Storage-at-Five-Year-Low.html",
       "source": "OilPrice",
-      "date": "Fri, 25 Dec 2026 16:00:00 -0600"
+      "date": "Mon, 28 Dec 2026 16:00:00 -0600"
     },
     {
-      "title": "Can Nigeria Become an Oil Powerhouse and a Clean Energy Leader?",
-      "link": "https://oilprice.com/Energy/Energy-General/Can-Nigeria-Become-an-Oil-Powerhouse-and-a-Clean-Energy-Leader.html",
-      "source": "OilPrice",
-      "date": "Fri, 25 Dec 2026 14:00:00 -0600"
+      "title": "Sherritt shares nearly double after US strikes Cuba",
+      "link": "https://www.mining.com/sherritt-shares-nearly-double-after-us-strikes-cuba/",
+      "source": "mining.com",
+      "date": "Mon, 28 Dec 2026 21:26:31 +0000"
     },
     {
-      "title": "Japan’s Nuclear Comeback Is Running Out of Time",
-      "link": "https://oilprice.com/Alternative-Energy/Nuclear-Power/Japans-Nuclear-Comeback-Is-Running-Out-of-Time.html",
+      "title": "Patagonia Wants a Share of Argentina’s $51 Billion LNG Boom",
+      "link": "https://oilprice.com/Energy/Natural-Gas/Patagonia-Wants-a-Share-of-Argentinas-51-Billion-LNG-Boom.html",
       "source": "OilPrice",
-      "date": "Thu, 24 Dec 2026 14:00:00 -0600"
+      "date": "Mon, 28 Dec 2026 14:00:00 -0600"
+    },
+    {
+      "title": "U.S. Goods Trade Deficit Hits Record as Gulf Coast Crude Exports Slump",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/US-Goods-Trade-Deficit-Hits-Record-as-Gulf-Coast-Crude-Exports-Slump.html",
+      "source": "OilPrice",
+      "date": "Mon, 28 Dec 2026 13:30:00 -0600"
+    },
+    {
+      "title": "Where Investors Are Turning in 2027 as Easy AI Profits Dry Up",
+      "link": "https://oilprice.com/Energy/Energy-General/Where-Investors-Are-Turning-in-2027-as-Easy-AI-Profits-Dry-Up.html",
+      "source": "OilPrice",
+      "date": "Mon, 28 Dec 2026 13:00:00 -0600"
+    },
+    {
+      "title": "India Adds Record Renewable Energy Capacity in 2026",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/India-Adds-Record-Renewable-Energy-Capacity-in-2026.html",
+      "source": "OilPrice",
+      "date": "Mon, 28 Dec 2026 12:30:00 -0600"
+    },
+    {
+      "title": "Trump’s LNG Play to Pull Iraq Out of Iran’s Orbit",
+      "link": "https://oilprice.com/Energy/Natural-Gas/Trumps-LNG-Play-to-Pull-Iraq-Out-of-Irans-Orbit.html",
+      "source": "OilPrice",
+      "date": "Mon, 28 Dec 2026 12:00:00 -0600"
+    },
+    {
+      "title": "Africa forecast: States raise the price of mining access",
+      "link": "https://www.mining.com/africa-forecast-states-raise-the-price-of-mining-access/",
+      "source": "mining.com",
+      "date": "Mon, 28 Dec 2026 15:35:56 +0000"
+    },
+    {
+      "title": "Gold giant Navoi starts $730 million Muruntau plant",
+      "link": "https://www.mining.com/gold-giant-navoi-starts-730-million-muruntau-plant/",
+      "source": "mining.com",
+      "date": "Mon, 28 Dec 2026 13:54:34 +0000"
     },
     {
       "title": "The record, the plunge and the heists: Most popular stories of gold’s worst year since 2013",
@@ -50,46 +86,10 @@
       "date": "Thu, 24 Dec 2026 16:01:24 +0000"
     },
     {
-      "title": "Oil Gives Back War Premium After Tanker Attacks Spark Rally",
-      "link": "https://oilprice.com/Energy/Oil-Prices/Oil-Gives-Back-War-Premium-After-Tanker-Attacks-Spark-Rally.html",
-      "source": "OilPrice",
-      "date": "Thu, 24 Dec 2026 09:08:00 -0600"
-    },
-    {
       "title": "Glencore CEO keeps door open to a deal with Rio Tinto in 2027",
       "link": "https://www.mining.com/glencore-ceo-keeps-door-open-to-a-deal-with-rio-tinto-in-2027/",
       "source": "mining.com",
       "date": "Thu, 24 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "TIMELINE: Los Bronces spill — from power failure to mine shutdown",
-      "link": "https://www.mining.com/los-bronces-spill-from-power-failure-to-mine-shutdown/",
-      "source": "mining.com",
-      "date": "Thu, 24 Dec 2026 11:00:00 +0000"
-    },
-    {
-      "title": "Anglo American extends Los Bronces halt for 15 business days",
-      "link": "https://www.mining.com/anglo-american-extends-los-bronces-halt-for-15-business-days/",
-      "source": "mining.com",
-      "date": "Thu, 24 Dec 2026 08:37:00 +0000"
-    },
-    {
-      "title": "Gas Demand After 2027 Depends on Whether Will AI Pay for Itself",
-      "link": "https://oilprice.com/Energy/Natural-Gas/Gas-Demand-After-2027-Depends-on-Whether-Will-AI-Pay-for-Itself.html",
-      "source": "OilPrice",
-      "date": "Wed, 23 Dec 2026 19:00:00 -0600"
-    },
-    {
-      "title": "Chile orders open-ended halt of Anglo’s Los Bronces mine",
-      "link": "https://www.mining.com/chile-orders-open-ended-halt-of-anglos-los-bronces-mine/",
-      "source": "mining.com",
-      "date": "Thu, 24 Dec 2026 00:22:00 +0000"
-    },
-    {
-      "title": "Seabridge regains KSM approval, faces new legal challenge",
-      "link": "https://www.mining.com/seabridge-regains-ksm-approval-faces-new-legal-challenge/",
-      "source": "mining.com",
-      "date": "Wed, 23 Dec 2026 17:30:00 +0000"
     }
   ]
 }

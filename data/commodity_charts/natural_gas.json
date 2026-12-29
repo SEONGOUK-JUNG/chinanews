@@ -2,8 +2,8 @@
   "id": "natural_gas",
   "name": "천연가스",
   "unit": "CNY/t",
-  "updated_at_kst": "2026-12-25T21:30:50+09:00",
-  "count": 181,
+  "updated_at_kst": "2026-12-29T10:10:45+09:00",
+  "count": 182,
   "candles": [
     {
       "time": "2025-01-01",
@@ -728,6 +728,10 @@
     {
       "time": "2026-12-25",
       "value": 6920.91
+    },
+    {
+      "time": "2026-12-28",
+      "value": 7737.73
     }
   ],
   "history_note": "Pre-2026-05: monthly observations (month-start/end). From late May 2026: daily.",
