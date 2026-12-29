@@ -1,12 +1,22 @@
 {
-  "run_at_kst": "2026-12-29T09:30:57.348220+09:00",
+  "run_at_kst": "2026-12-29T13:01:03.097759+09:00",
   "source": "DART OpenAPI",
   "source_url": "https://opendart.fss.or.kr/",
   "period": "20261215~20261229",
   "total_companies": 20,
   "success_companies": 20,
-  "total_disclosures": 41,
+  "total_disclosures": 42,
   "disclosures": [
+    {
+      "stock_code": "005930",
+      "corp_name": "삼성전자",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "flr_nm": "박성열",
+      "rcept_dt": "2026-12-29",
+      "rcept_no": "20261229000121",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000121",
+      "rm": ""
+    },
     {
       "stock_code": "005930",
       "corp_name": "삼성전자",
