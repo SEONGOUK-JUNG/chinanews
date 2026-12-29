@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-12-29T13:01:03.097759+09:00",
+  "run_at_kst": "2026-12-29T15:46:02.183267+09:00",
   "source": "DART OpenAPI",
   "source_url": "https://opendart.fss.or.kr/",
   "period": "20261215~20261229",
@@ -15,6 +15,26 @@
       "rcept_dt": "2026-12-29",
       "rcept_no": "20261229000121",
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000121",
+      "rm": ""
+    },
+    {
+      "stock_code": "035420",
+      "corp_name": "NAVER",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "flr_nm": "하재영",
+      "rcept_dt": "2026-12-29",
+      "rcept_no": "20261229000487",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000487",
+      "rm": ""
+    },
+    {
+      "stock_code": "035420",
+      "corp_name": "NAVER",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "flr_nm": "이정안",
+      "rcept_dt": "2026-12-29",
+      "rcept_no": "20261229000479",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000479",
       "rm": ""
     },
     {
@@ -265,26 +285,6 @@
       "rcept_dt": "2026-12-17",
       "rcept_no": "20261217000391",
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000391",
-      "rm": ""
-    },
-    {
-      "stock_code": "035420",
-      "corp_name": "NAVER",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "유봉석",
-      "rcept_dt": "2026-12-17",
-      "rcept_no": "20261217000387",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000387",
-      "rm": ""
-    },
-    {
-      "stock_code": "035420",
-      "corp_name": "NAVER",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "현동석",
-      "rcept_dt": "2026-12-17",
-      "rcept_no": "20261217000379",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000379",
       "rm": ""
     },
     {
