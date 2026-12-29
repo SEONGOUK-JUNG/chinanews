@@ -2,8 +2,8 @@
   "id": "silver",
   "name": "은",
   "unit": "CNY/kg",
-  "updated_at_kst": "2026-12-29T10:10:45+09:00",
-  "count": 182,
+  "updated_at_kst": "2026-12-29T21:53:20+09:00",
+  "count": 183,
   "candles": [
     {
       "time": "2025-01-01",
@@ -732,6 +732,10 @@
     {
       "time": "2026-12-28",
       "value": 10085.13
+    },
+    {
+      "time": "2026-12-29",
+      "value": 10034.7
     }
   ],
   "history_note": "Pre-2026-05: monthly observations (month-start/end). From late May 2026: daily.",

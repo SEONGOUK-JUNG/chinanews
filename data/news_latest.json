@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-12-29T10:10:07+09:00",
+  "run_at_kst": "2026-12-29T21:52:31+09:00",
   "schema_version": "1.0",
   "sources": [
     "mining.com",
@@ -7,6 +7,42 @@
   ],
   "count": 14,
   "items": [
+    {
+      "title": "Iraq Trucks Crude to Syria as Hormuz Attacks Mount",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Trucks-Crude-to-Syria-as-Hormuz-Attacks-Mount.html",
+      "source": "OilPrice",
+      "date": "Tue, 29 Dec 2026 06:30:00 -0600"
+    },
+    {
+      "title": "Tanker Giants Rake In $27 Billion as Hormuz Crisis Sends Rates Soaring",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Tanker-Giants-Rake-In-27-Billion-as-Hormuz-Crisis-Sends-Rates-Soaring.html",
+      "source": "OilPrice",
+      "date": "Tue, 29 Dec 2026 05:00:00 -0600"
+    },
+    {
+      "title": "Experts Question Trump’s Claim That Cuba Threatened U.S. Oil Refineries",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Experts-Question-Trumps-Claim-That-Cuba-Threatened-US-Oil-Refineries.html",
+      "source": "OilPrice",
+      "date": "Tue, 29 Dec 2026 03:45:00 -0600"
+    },
+    {
+      "title": "Argentina Set to Resume Oil Imports Despite Record Production",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Argentina-Set-to-Resume-Oil-Imports-Despite-Record-Production.html",
+      "source": "OilPrice",
+      "date": "Tue, 29 Dec 2026 02:30:00 -0600"
+    },
+    {
+      "title": "Another Qatari LNG Carrier Hit in the Strait of Hormuz",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Another-Qatari-LNG-Carrier-Hit-in-the-Strait-of-Hormuz.html",
+      "source": "OilPrice",
+      "date": "Tue, 29 Dec 2026 01:30:00 -0600"
+    },
+    {
+      "title": "Oil Prices Rise as Fresh Tanker Attacks Rock the Strait of Hormuz",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Fresh-Tanker-Attacks-Rock-the-Strait-of-Hormuz.html",
+      "source": "OilPrice",
+      "date": "Tue, 29 Dec 2026 00:30:00 -0600"
+    },
     {
       "title": "Is Greece Europe’s Last Great Gas Exploration Frontier?",
       "link": "https://oilprice.com/Energy/Natural-Gas/Is-Greece-Europes-Last-Great-Gas-Exploration-Frontier.html",
@@ -26,46 +62,10 @@
       "date": "Mon, 28 Dec 2026 22:44:33 +0000"
     },
     {
-      "title": "Europe’s Russian LNG Ban Arrives With Gas Storage at Five-Year Low",
-      "link": "https://oilprice.com/Energy/Crude-Oil/Europes-Russian-LNG-Ban-Arrives-With-Gas-Storage-at-Five-Year-Low.html",
-      "source": "OilPrice",
-      "date": "Mon, 28 Dec 2026 16:00:00 -0600"
-    },
-    {
       "title": "Sherritt shares nearly double after US strikes Cuba",
       "link": "https://www.mining.com/sherritt-shares-nearly-double-after-us-strikes-cuba/",
       "source": "mining.com",
       "date": "Mon, 28 Dec 2026 21:26:31 +0000"
-    },
-    {
-      "title": "Patagonia Wants a Share of Argentina’s $51 Billion LNG Boom",
-      "link": "https://oilprice.com/Energy/Natural-Gas/Patagonia-Wants-a-Share-of-Argentinas-51-Billion-LNG-Boom.html",
-      "source": "OilPrice",
-      "date": "Mon, 28 Dec 2026 14:00:00 -0600"
-    },
-    {
-      "title": "U.S. Goods Trade Deficit Hits Record as Gulf Coast Crude Exports Slump",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/US-Goods-Trade-Deficit-Hits-Record-as-Gulf-Coast-Crude-Exports-Slump.html",
-      "source": "OilPrice",
-      "date": "Mon, 28 Dec 2026 13:30:00 -0600"
-    },
-    {
-      "title": "Where Investors Are Turning in 2027 as Easy AI Profits Dry Up",
-      "link": "https://oilprice.com/Energy/Energy-General/Where-Investors-Are-Turning-in-2027-as-Easy-AI-Profits-Dry-Up.html",
-      "source": "OilPrice",
-      "date": "Mon, 28 Dec 2026 13:00:00 -0600"
-    },
-    {
-      "title": "India Adds Record Renewable Energy Capacity in 2026",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/India-Adds-Record-Renewable-Energy-Capacity-in-2026.html",
-      "source": "OilPrice",
-      "date": "Mon, 28 Dec 2026 12:30:00 -0600"
-    },
-    {
-      "title": "Trump’s LNG Play to Pull Iraq Out of Iran’s Orbit",
-      "link": "https://oilprice.com/Energy/Natural-Gas/Trumps-LNG-Play-to-Pull-Iraq-Out-of-Irans-Orbit.html",
-      "source": "OilPrice",
-      "date": "Mon, 28 Dec 2026 12:00:00 -0600"
     },
     {
       "title": "Africa forecast: States raise the price of mining access",

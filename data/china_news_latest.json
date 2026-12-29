@@ -1,15 +1,27 @@
 {
-  "run_at_kst": "2026-12-29T14:10:07+09:00",
+  "run_at_kst": "2026-12-29T21:52:31+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
     {
-      "title": "순천시·시의회, 중국 닝보시와 경제·산업 협력 나서다",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDX211MmV4OXBJOTlodHJzdk1rVDJ3U2tQWTAzOUVZVFV5YmdwNUphS0stRy1xNzNnXzNRMldLTThiZTFyRUNJWmtVWlFUcXZPUmlTS0RR?oc=5",
-      "source": "헤럴드경제",
-      "date": "Tue, 29 Dec 2026 04:27:52 GMT"
+      "title": "중국 경제 움직이는 ‘스포츠 열풍’ 뜨겁네",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYS04eWhiU256aWVKVXVsU0lPeS1TVkU5Sm9FdDdEUWFRTEktc3J4UWIzOVV2eHkyZjQzWDNoM2JHZ3FBRUUyT2xSdjJfUU4wb2FTUm9UWmZlUUJvMlBudlJQREhHODBESk4yaFFYanoydEdDblJ0QVdFOHNDNkotSElNVEZQaGZLX19iVXNib2dfMklRaC1wWi1QLVBxRmxMNzZ4SDJ4NTRyUdIBX0FVX3lxTE9EUXQ1LXN4SEJQMWR1dDRlWUlzbENOVmQ1MFF3Znl2YWtjTXNnMmcyZXlDSU0tRWs2Tm4xeXFNSUpteDBJa0tkdlZtbjQ3dGUwVXJITktITzI0bmYzOVpB?oc=5",
+      "source": "경향신문",
+      "date": "Tue, 29 Dec 2026 11:08:00 GMT"
+    },
+    {
+      "title": "디플레가 만든 저비용, 과잉투자 허용한 정부…관세로 중국 못잡는 이유",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ydEN4RjVudXJZUzFpU3o4ek1xMmpqdEMyaFFKOHVHbHlUS1NWX0VhcnNodnlUQW1NeTVrQ0hmdUVFUkdFNzd6eDlMbjU3NkkxMGfSAVNBVV95cUxPTXNJMnhwMnBxeF9IdlYxdTVYYUVCel9zXzNuZEJ2cWdWWmNDRnFITUZLQ0Z2aGdOUFVJME1tdEVuTUZCd3p6X0xEWGJNSVhtRmUyTQ?oc=5",
+      "source": "서울경제",
+      "date": "Tue, 29 Dec 2026 08:35:37 GMT"
+    },
+    {
+      "title": "순천시, 중국 닝보시와 경제·첨단산업 협력 확대",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zVWZvSFNWcFpJUUdmbG5LWGZhWThFd3p2WG5tWTdMckd6UFdLTEtudWxWYTh5VFhfbF9yeEdvUndjWjd4THhJcUN1TldsLXgxQmVrT3h3aHlFajJnR1VBdkR0MkY?oc=5",
+      "source": "매일일보",
+      "date": "Tue, 29 Dec 2026 08:31:19 GMT"
     },
     {
       "title": "순천시, 중국 닝보시와 첨단산업·경제 협력 확대 모색",
@@ -24,18 +36,6 @@
       "date": "Mon, 28 Dec 2026 23:05:34 GMT"
     },
     {
-      "title": "구매력 약화, 중국 경제 2027년 둔화 우려",
-      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOVDMzUnlRTk9uTEp2LUJTRTk5czNUaXNkZVgyZ0xCaE41RDc4b2x4RmpJWktXb0Z4WkVFampqR0hWYWZ4aUtQeFdNTURRemJYZ2JNbTlmSlZxZXRxWVRPR0l0TWRYN0VUZzhTdTFERi1WcXJIUWhWUzFodjNsVnctYzRaU1RjS3NnUnk2ZXdhQTVCdU41TXEzOUdjd2NKRUtaUXQxSGMyUnV1TEpQZjZzNVBBaGIwNEZTRk5HejZHMWFnQlVzMk9DekoxWHRrblFBM256eWcyeXROZEZELXJMY2hQb016ME4wekJqcHQxZkhYRE5sUTNMYldSV2RUT3R3MkhsWl9EdHNvd2Rv?oc=5",
-      "source": "IDNFinancials",
-      "date": "Mon, 28 Dec 2026 10:00:00 GMT"
-    },
-    {
-      "title": "AI 호황 vs 내수 침체, 중국 경제 양극화 심화…내년 대책 어떻게",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBxYnJ2R3VBN05uVGR5SE1vVEJVNHA1QWJRMHR3NjBjUDNDbW9RNGV3MkFqZWtnckpSS1dYRllnR01jb0h4VElsVDBwbnBKdkNmRWEzOVZKaThqZ2IxMzdTT1dlQzN0X29jOXhHb3Qza25FOFE?oc=5",
-      "source": "마켓인",
-      "date": "Mon, 28 Dec 2026 07:19:26 GMT"
-    },
-    {
       "title": "AI 호황 vs 내수 침체, 중국 경제 양극화 심화…내년 대책 어떻게",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSGVRbnVtX3cySFd5WkNXZHc2NGNkblBlTHlmNWdoM2RDeWxhUDNuY3d6RVFfX09tVVlZNDEwWTZrb1EybW5BNGlwVEstYnFEUWRFcVlKS2NYdzBIRVBneUNOWHFGdk1YSnMtN0RYNklXMWoyVzdIUldRVFl0ZGt6aA?oc=5",
       "source": "이데일리",
@@ -48,10 +48,10 @@
       "date": "Mon, 28 Dec 2026 03:07:35 GMT"
     },
     {
-      "title": "“내년에도 4.5% 성장한다고?” 중국 채권시장의 반문",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBDM21lOVVsSEZwQUpEYXNJSmJUcGZOdTNjaFZUNV9Kek80TVVKN3pZcS1nSFBaQjR0Z0d0M1RUWGNxZEJHMkJsZkR0N0hHYlBZRXZOWFNaMm41RXZ4TUFlRjJEN3VPYlQ0Z3A5RVk5cHU1d9IBdkFVX3lxTE11QTcxUXhaMEw4VzhXbGd2NGVZc0JRQzZMWXFTWEc2bHc2T0lkOUNZTksxNkp3aG5qaXBuVmt4VVFMdFhJeXNtWHhMRUFWcHZuSFpJUmlPRVdWY0hDTzZ6bmdNV2FidW93M3RXazRNX0s4WDlTd1E?oc=5",
-      "source": "포춘코리아",
-      "date": "Sun, 27 Dec 2026 21:00:00 GMT"
+      "title": "中 청년들 왜 다시 마오쩌둥인가…경제 불만 속 커지는 추앙 열기",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE53Vm9aU2Z3N0tDTDR0MjVIZUx6N0huQlZ2WUpOT1BOSXgwaF9NcUpsYklhVnlmVTJ3dldTUG5LY1Y5Y2NKZmFRU04wZDRGWDAyZVFGR0dndWdfdG5ib254RmlVNllHTzNIM3hRZEZFT3ljajTSAWZBVV95cUxNS3U1dGt6NTh2UTBsb1lQMTNKOTlLX0NoMTZHQnBhdzZkZTdFTWJETmNQY3c2a2FiMFZHNkVuMXQxZGE0WUUweWtrYUlrTTBIdVRYT3U5RDVlMGJiUnZnWHo4MGVPRkE?oc=5",
+      "source": "동아일보",
+      "date": "Sun, 27 Dec 2026 11:33:00 GMT"
     },
     {
       "title": "'대만 유사'보다 '중국 유사'가 더 걱정?",
