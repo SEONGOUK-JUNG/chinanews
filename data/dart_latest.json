@@ -1,12 +1,92 @@
 {
-  "run_at_kst": "2026-12-30T15:46:53.710300+09:00",
+  "run_at_kst": "2026-12-30T23:31:44.746158+09:00",
   "source": "DART OpenAPI",
   "source_url": "https://opendart.fss.or.kr/",
   "period": "20261216~20261230",
   "total_companies": 20,
   "success_companies": 20,
-  "total_disclosures": 38,
+  "total_disclosures": 45,
   "disclosures": [
+    {
+      "stock_code": "005930",
+      "corp_name": "삼성전자",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "flr_nm": "양걸",
+      "rcept_dt": "2026-12-30",
+      "rcept_no": "20261230001042",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230001042",
+      "rm": ""
+    },
+    {
+      "stock_code": "005930",
+      "corp_name": "삼성전자",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "flr_nm": "이원진",
+      "rcept_dt": "2026-12-30",
+      "rcept_no": "20261230001039",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230001039",
+      "rm": ""
+    },
+    {
+      "stock_code": "000660",
+      "corp_name": "SK하이닉스",
+      "report_nm": "유형자산취득결정              ",
+      "flr_nm": "SK하이닉스",
+      "rcept_dt": "2026-12-30",
+      "rcept_no": "20261230801171",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230801171",
+      "rm": "유"
+    },
+    {
+      "stock_code": "000660",
+      "corp_name": "SK하이닉스",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "flr_nm": "김성한",
+      "rcept_dt": "2026-12-30",
+      "rcept_no": "20261230000787",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000787",
+      "rm": ""
+    },
+    {
+      "stock_code": "006400",
+      "corp_name": "삼성SDI",
+      "report_nm": "특수관계인과의내부거래",
+      "flr_nm": "삼성SDI",
+      "rcept_dt": "2026-12-30",
+      "rcept_no": "20261230000922",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000922",
+      "rm": "공"
+    },
+    {
+      "stock_code": "006400",
+      "corp_name": "삼성SDI",
+      "report_nm": "특수관계인과의보험거래",
+      "flr_nm": "삼성SDI",
+      "rcept_dt": "2026-12-30",
+      "rcept_no": "20261230000917",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000917",
+      "rm": "공"
+    },
+    {
+      "stock_code": "006400",
+      "corp_name": "삼성SDI",
+      "report_nm": "타법인주식및출자증권취득결정              ",
+      "flr_nm": "삼성SDI",
+      "rcept_dt": "2026-12-30",
+      "rcept_no": "20261230801039",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230801039",
+      "rm": "유"
+    },
+    {
+      "stock_code": "005380",
+      "corp_name": "현대자동차",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "flr_nm": "박성린",
+      "rcept_dt": "2026-12-30",
+      "rcept_no": "20261230001029",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230001029",
+      "rm": ""
+    },
     {
       "stock_code": "035420",
       "corp_name": "NAVER",
@@ -16,6 +96,16 @@
       "rcept_no": "20261230800280",
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800280",
       "rm": "유"
+    },
+    {
+      "stock_code": "005490",
+      "corp_name": "POSCO홀딩스",
+      "report_nm": "자기주식취득결과보고서",
+      "flr_nm": "POSCO홀딩스",
+      "rcept_dt": "2026-12-30",
+      "rcept_no": "20261230000730",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000730",
+      "rm": ""
     },
     {
       "stock_code": "105560",
@@ -145,26 +235,6 @@
       "rcept_dt": "2026-12-24",
       "rcept_no": "20261224000217",
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000217",
-      "rm": "공"
-    },
-    {
-      "stock_code": "000660",
-      "corp_name": "SK하이닉스",
-      "report_nm": "특수관계인과의내부거래",
-      "flr_nm": "SK하이닉스",
-      "rcept_dt": "2026-12-24",
-      "rcept_no": "20261224000206",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000206",
-      "rm": "공"
-    },
-    {
-      "stock_code": "000660",
-      "corp_name": "SK하이닉스",
-      "report_nm": "동일인등출자계열회사와의상품ㆍ용역거래",
-      "flr_nm": "SK하이닉스",
-      "rcept_dt": "2026-12-24",
-      "rcept_no": "20261224000202",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000202",
       "rm": "공"
     },
     {
