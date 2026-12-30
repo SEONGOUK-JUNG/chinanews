@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-12-30T10:10:08+09:00",
+  "run_at_kst": "2026-12-30T21:30:10+09:00",
   "schema_version": "1.0",
   "sources": [
     "mining.com",
@@ -7,6 +7,36 @@
   ],
   "count": 14,
   "items": [
+    {
+      "title": "Houthis Claim Attacks on Saudi Energy Facilities as Tanker Is Hit",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Saudi-Energy-Facilities-as-Tanker-Is-Hit.html",
+      "source": "OilPrice",
+      "date": "Wed, 30 Dec 2026 04:45:00 -0600"
+    },
+    {
+      "title": "Iran Says Two More Oil Tankers Explode Near the Strait of Hormuz",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Says-Two-More-Oil-Tankers-Explode-Near-the-Strait-of-Hormuz.html",
+      "source": "OilPrice",
+      "date": "Wed, 30 Dec 2026 03:30:00 -0600"
+    },
+    {
+      "title": "LNG Tankers Change Course After Trump’s Strikes on Cuba",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/LNG-Tankers-Change-Course-After-Trumps-Strikes-on-Cuba.html",
+      "source": "OilPrice",
+      "date": "Wed, 30 Dec 2026 02:15:00 -0600"
+    },
+    {
+      "title": "India’s Oil Refiners Could Derail the Rupee’s Recovery",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Indias-Oil-Refiners-Could-Derail-the-Rupees-Recovery.html",
+      "source": "OilPrice",
+      "date": "Wed, 30 Dec 2026 01:15:00 -0600"
+    },
+    {
+      "title": "Oil Prices Slip as Massive U.S. Crude Build Overshadows Houthi Attacks",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Massive-US-Crude-Build-Overshadows-Houthi-Attacks.html",
+      "source": "OilPrice",
+      "date": "Wed, 30 Dec 2026 00:00:00 -0600"
+    },
     {
       "title": "Can Saudi Arabia Secure a Houthi Truce in 2027?",
       "link": "https://oilprice.com/Geopolitics/Middle-East/Can-Saudi-Arabia-Secure-a-Houthi-Truce-in-2027.html",
@@ -24,36 +54,6 @@
       "link": "https://oilprice.com/Latest-Energy-News/World-News/API-See-US-Crude-Inventories-Surging.html",
       "source": "OilPrice",
       "date": "Tue, 29 Dec 2026 16:19:00 -0600"
-    },
-    {
-      "title": "Analysts Question Cuba's Threat to U.S. Oil and LNG Exports",
-      "link": "https://oilprice.com/Energy/Crude-Oil/Analysts-Question-Cubas-Threat-to-US-Oil-and-LNG-Exports.html",
-      "source": "OilPrice",
-      "date": "Tue, 29 Dec 2026 16:00:00 -0600"
-    },
-    {
-      "title": "Wars Cost Energy Importers $680 Billion in Extra Fuel Costs",
-      "link": "https://oilprice.com/Energy/Energy-General/Wars-Cost-Energy-Importers-680-Billion-in-Extra-Fuel-Costs.html",
-      "source": "OilPrice",
-      "date": "Tue, 29 Dec 2026 15:00:00 -0600"
-    },
-    {
-      "title": "Houthis: Saudi Airstrike Kills at Least 35 in Red Sea Port City",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Saudi-Airstrike-Kills-at-Least-35-in-Red-Sea-Port-City.html",
-      "source": "OilPrice",
-      "date": "Tue, 29 Dec 2026 14:39:00 -0600"
-    },
-    {
-      "title": "Colombia Turns to More Imported LNG as Domestic Production Falls",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Colombia-Turns-to-More-Imported-LNG-as-Domestic-Production-Falls.html",
-      "source": "OilPrice",
-      "date": "Tue, 29 Dec 2026 14:30:00 -0600"
-    },
-    {
-      "title": "Renewables Are Cutting Power Prices, but Europe Still Has a Gas Problem",
-      "link": "https://oilprice.com/Alternative-Energy/Renewable-Energy/Renewables-Are-Cutting-Power-Prices-but-Europe-Still-Has-a-Gas-Problem.html",
-      "source": "OilPrice",
-      "date": "Tue, 29 Dec 2026 14:00:00 -0600"
     },
     {
       "title": "Sherritt shares nearly double after US strikes Cuba",
