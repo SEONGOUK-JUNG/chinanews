@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-12-30T13:01:10.892281+09:00",
+  "run_at_kst": "2026-12-30T15:46:53.710300+09:00",
   "source": "DART OpenAPI",
   "source_url": "https://opendart.fss.or.kr/",
   "period": "20261216~20261230",
@@ -26,6 +26,16 @@
       "rcept_no": "20261230800003",
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800003",
       "rm": "유"
+    },
+    {
+      "stock_code": "017670",
+      "corp_name": "DB손해보험",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "flr_nm": "국민연금공단",
+      "rcept_dt": "2026-12-30",
+      "rcept_no": "20261230000413",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000413",
+      "rm": ""
     },
     {
       "stock_code": "005930",
@@ -256,16 +266,6 @@
       "rcept_no": "20261222000614",
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000614",
       "rm": "공"
-    },
-    {
-      "stock_code": "017670",
-      "corp_name": "DB손해보험",
-      "report_nm": "기타경영사항(자율공시)              ",
-      "flr_nm": "DB손해보험",
-      "rcept_dt": "2026-12-22",
-      "rcept_no": "20261222800807",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800807",
-      "rm": "유"
     },
     {
       "stock_code": "005930",
