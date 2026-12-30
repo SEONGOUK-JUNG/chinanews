@@ -1,11 +1,11 @@
 {
-  "run_at_kst": "2026-12-30T23:31:44.746158+09:00",
+  "run_at_kst": "2026-12-31T06:41:31.089408+09:00",
   "source": "DART OpenAPI",
   "source_url": "https://opendart.fss.or.kr/",
-  "period": "20261216~20261230",
+  "period": "20261217~20261231",
   "total_companies": 20,
-  "success_companies": 20,
-  "total_disclosures": 45,
+  "success_companies": 19,
+  "total_disclosures": 36,
   "disclosures": [
     {
       "stock_code": "005930",
@@ -278,16 +278,6 @@
       "rm": "공"
     },
     {
-      "stock_code": "035720",
-      "corp_name": "카카오",
-      "report_nm": "회사분할결정(종속회사의주요경영사항)              ",
-      "flr_nm": "카카오",
-      "rcept_dt": "2026-12-23",
-      "rcept_no": "20261223800117",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800117",
-      "rm": "유"
-    },
-    {
       "stock_code": "005490",
       "corp_name": "POSCO홀딩스",
       "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
@@ -348,16 +338,6 @@
       "rm": ""
     },
     {
-      "stock_code": "035720",
-      "corp_name": "카카오",
-      "report_nm": "특수관계인에대한주식의처분",
-      "flr_nm": "카카오",
-      "rcept_dt": "2026-12-18",
-      "rcept_no": "20261218000376",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000376",
-      "rm": "공"
-    },
-    {
       "stock_code": "035420",
       "corp_name": "NAVER",
       "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
@@ -385,76 +365,6 @@
       "rcept_dt": "2026-12-17",
       "rcept_no": "20261217800476",
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800476",
-      "rm": "유"
-    },
-    {
-      "stock_code": "051910",
-      "corp_name": "LG화학",
-      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
-      "flr_nm": "LG화학",
-      "rcept_dt": "2026-12-16",
-      "rcept_no": "20261216800746",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800746",
-      "rm": "유"
-    },
-    {
-      "stock_code": "035720",
-      "corp_name": "카카오",
-      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
-      "flr_nm": "카카오",
-      "rcept_dt": "2026-12-16",
-      "rcept_no": "20261216800180",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800180",
-      "rm": "유"
-    },
-    {
-      "stock_code": "373220",
-      "corp_name": "LG에너지솔루션",
-      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
-      "flr_nm": "LG에너지솔루션",
-      "rcept_dt": "2026-12-16",
-      "rcept_no": "20261216800232",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800232",
-      "rm": "유"
-    },
-    {
-      "stock_code": "000270",
-      "corp_name": "케이티",
-      "report_nm": "특수관계인에대한출자",
-      "flr_nm": "케이티",
-      "rcept_dt": "2026-12-16",
-      "rcept_no": "20261216000295",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000295",
-      "rm": "공"
-    },
-    {
-      "stock_code": "000270",
-      "corp_name": "케이티",
-      "report_nm": "풍문또는보도에대한해명(미확정)              ",
-      "flr_nm": "케이티",
-      "rcept_dt": "2026-12-16",
-      "rcept_no": "20261216801212",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801212",
-      "rm": "유"
-    },
-    {
-      "stock_code": "066570",
-      "corp_name": "케이티",
-      "report_nm": "특수관계인에대한출자",
-      "flr_nm": "케이티",
-      "rcept_dt": "2026-12-16",
-      "rcept_no": "20261216000295",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000295",
-      "rm": "공"
-    },
-    {
-      "stock_code": "066570",
-      "corp_name": "케이티",
-      "report_nm": "풍문또는보도에대한해명(미확정)              ",
-      "flr_nm": "케이티",
-      "rcept_dt": "2026-12-16",
-      "rcept_no": "20261216801212",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801212",
       "rm": "유"
     }
   ]
