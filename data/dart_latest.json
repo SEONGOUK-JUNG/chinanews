@@ -1,12 +1,22 @@
 {
-  "run_at_kst": "2026-12-31T06:41:31.089408+09:00",
+  "run_at_kst": "2026-12-31T09:31:18.388294+09:00",
   "source": "DART OpenAPI",
   "source_url": "https://opendart.fss.or.kr/",
   "period": "20261217~20261231",
   "total_companies": 20,
-  "success_companies": 19,
-  "total_disclosures": 36,
+  "success_companies": 20,
+  "total_disclosures": 38,
   "disclosures": [
+    {
+      "stock_code": "005930",
+      "corp_name": "삼성전자",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "flr_nm": "박순철",
+      "rcept_dt": "2026-12-31",
+      "rcept_no": "20261231000024",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000024",
+      "rm": ""
+    },
     {
       "stock_code": "005930",
       "corp_name": "삼성전자",
@@ -278,6 +288,16 @@
       "rm": "공"
     },
     {
+      "stock_code": "035720",
+      "corp_name": "카카오",
+      "report_nm": "회사분할결정(종속회사의주요경영사항)              ",
+      "flr_nm": "카카오",
+      "rcept_dt": "2026-12-23",
+      "rcept_no": "20261223800117",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800117",
+      "rm": "유"
+    },
+    {
       "stock_code": "005490",
       "corp_name": "POSCO홀딩스",
       "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
@@ -328,14 +348,14 @@
       "rm": "공"
     },
     {
-      "stock_code": "005930",
-      "corp_name": "삼성전자",
-      "report_nm": "주식등의대량보유상황보고서(일반)",
-      "flr_nm": "삼성물산",
+      "stock_code": "035720",
+      "corp_name": "카카오",
+      "report_nm": "특수관계인에대한주식의처분",
+      "flr_nm": "카카오",
       "rcept_dt": "2026-12-18",
-      "rcept_no": "20261218000460",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000460",
-      "rm": ""
+      "rcept_no": "20261218000376",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000376",
+      "rm": "공"
     },
     {
       "stock_code": "035420",
