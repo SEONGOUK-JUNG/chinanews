@@ -1,11 +1,11 @@
 {
-  "run_at_kst": "2026-12-31T23:31:10.542774+09:00",
+  "run_at_kst": "2027-01-01T06:41:04.442404+09:00",
   "source": "DART OpenAPI",
   "source_url": "https://opendart.fss.or.kr/",
-  "period": "20261217~20261231",
+  "period": "20261218~20270101",
   "total_companies": 20,
   "success_companies": 20,
-  "total_disclosures": 38,
+  "total_disclosures": 35,
   "disclosures": [
     {
       "stock_code": "005930",
@@ -356,36 +356,6 @@
       "rcept_no": "20261218000376",
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000376",
       "rm": "공"
-    },
-    {
-      "stock_code": "035420",
-      "corp_name": "NAVER",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "김희철",
-      "rcept_dt": "2026-12-17",
-      "rcept_no": "20261217000401",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000401",
-      "rm": ""
-    },
-    {
-      "stock_code": "035420",
-      "corp_name": "NAVER",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "박준성",
-      "rcept_dt": "2026-12-17",
-      "rcept_no": "20261217000396",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000396",
-      "rm": ""
-    },
-    {
-      "stock_code": "373220",
-      "corp_name": "LG에너지솔루션",
-      "report_nm": "[기재정정]단일판매ㆍ공급계약체결              ",
-      "flr_nm": "LG에너지솔루션",
-      "rcept_dt": "2026-12-17",
-      "rcept_no": "20261217800476",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800476",
-      "rm": "유"
     }
   ]
 }
