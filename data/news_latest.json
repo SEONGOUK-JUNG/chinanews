@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-12-31T07:20:12+09:00",
+  "run_at_kst": "2026-12-31T10:10:12+09:00",
   "schema_version": "1.0",
   "sources": [
     "mining.com",
@@ -7,6 +7,12 @@
   ],
   "count": 14,
   "items": [
+    {
+      "title": "How Exxon and Chevron Could Rewrite Iraq’s Oil Future",
+      "link": "https://oilprice.com/Energy/Crude-Oil/How-Exxon-and-Chevron-Could-Rewrite-Iraqs-Oil-Future.html",
+      "source": "OilPrice",
+      "date": "Wed, 30 Dec 2026 18:00:00 -0600"
+    },
     {
       "title": "China’s Diesel Exports Set for 40% Jump in January",
       "link": "https://oilprice.com/Energy/Energy-General/Chinas-Diesel-Exports-Set-for-40-Jump-in-January.html",
@@ -60,12 +66,6 @@
       "link": "https://www.mining.com/anglo-american-commits-100-million-to-urgent-chile-relief/",
       "source": "mining.com",
       "date": "Wed, 30 Dec 2026 15:40:58 +0000"
-    },
-    {
-      "title": "Nigeria Boosts Oil Production as It Targets 2 Million Bpd Next Year",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Nigeria-Boosts-Oil-Production-as-It-Targets-2-Million-Bpd-Next-Year.html",
-      "source": "OilPrice",
-      "date": "Wed, 30 Dec 2026 09:30:00 -0600"
     },
     {
       "title": "Fennell group eyes $69 million for Nunavut gold hunt",

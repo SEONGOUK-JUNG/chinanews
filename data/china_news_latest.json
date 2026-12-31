@@ -1,15 +1,15 @@
 {
-  "run_at_kst": "2026-12-31T07:20:12+09:00",
+  "run_at_kst": "2026-12-31T10:10:12+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
     {
-      "title": "[마켓인사이드] BIS 통계 작성 이후 최장기 실질 주택가격 하락…중국·미국이 글로벌 침체 주도",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xQ1lveDRRQVVjeUtYYk0xa1M5QzhnOWtfS013OEpUdVJuZ0RCSWI1ZzJQV2dHVnk5UlY1SWNESFJ3eW5JOXJyWXpFTHNsYzJGRHRfVUVsYXF2cXZGZGc?oc=5",
-      "source": "뉴스투데이",
-      "date": "Wed, 30 Dec 2026 13:34:00 GMT"
+      "title": "aT, 국내 농식품 기업 중국 시장 진출 지원 강화",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA0ekM5LUpBdkprekZVWXhnblRjUy1RQVNZNUtXb3FlVHkyMjhTSTFEZTROUVF5ZEkxZEtRVVdhWFYwQVNQdEhuM3RscmcwQTAwMzdQcXNBOVlPM25sV1dLM1l6cDl4U0xIQTFVamF4ZXNyeVE?oc=5",
+      "source": "충남일보",
+      "date": "Thu, 31 Dec 2026 00:21:53 GMT"
     },
     {
       "title": "중국이 다시 쓰는 글로벌 원자재 지형도",
@@ -18,28 +18,16 @@
       "date": "Wed, 30 Dec 2026 12:57:22 GMT"
     },
     {
+      "title": "[사고] 제87회 고양경제포럼",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1IUk1wUC1DYXRXNU1ONFRfeDc0T0ZnOW5QOUFQVElaSlFBOU5jTlVxYVJMWVBNbnFfVVZuZUdnZUM1NW9FOVpBN1NTR1czM1d2RzlOME9ReHJJQU9YemdtdWtrWWdJM00wYVE?oc=5",
+      "source": "고양신문",
+      "date": "Wed, 30 Dec 2026 12:48:54 GMT"
+    },
+    {
       "title": "시진핑 31일 신년사 발표…2027년 중국 경제·외교 향방 주목",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1OeVh3alozU1lrT1NzQ2xzUFNaOWhaT1FCSWtCQldmUlFZZmlrLUNVei1fUzdhb3BMemNJaTQ1RmJEcmI3WV9CMUFNcGN4bGVjTnRoQ2o0ZVlaeDhp?oc=5",
       "source": "뉴스핌",
       "date": "Wed, 30 Dec 2026 11:16:00 GMT"
-    },
-    {
-      "title": "주말에 상하이 다녀옵니다…1000만 돌파 일등공신은 한국인",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRnM4SXdTTmlTS3ZFQ05oYzFfSVVwUzFna1dHSEZSOU82SU5GMGhrdXZhVXVWa1RBMVd6VnJyOVpGeEVrZThBRzJVY1Y3a2RURlREU1FfVVF6WGdZQ1llclFrelVNeEluTDByQ2MtRTMxVTE0azJNZS1taU82TEpIbUxB?oc=5",
-      "source": "글로벌이코노믹",
-      "date": "Wed, 30 Dec 2026 00:27:40 GMT"
-    },
-    {
-      "title": "\"중국의 대미 보복카드, 희토류 말고도 많다\"",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xdVpJVVVZMU9fQVg1ajZDLXpuQWtMeEUwMl9MTFdTNUpWVEhWcWl1X1MxM0VLQzFGOGVPYl91SXZhOFVJcU5ybGZycFV5VHlSY0R5RmdxVVc2Zw?oc=5",
-      "source": "아주경제",
-      "date": "Tue, 29 Dec 2026 23:42:54 GMT"
-    },
-    {
-      "title": "중국은 미국을 추월할 수 있을까? 3개의 낙관과 6개의 비관",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9EZ3JwM1cxYWpzVTR4MFRsM0dtcmI5UVRYenRWb1h4b0Y5RHhUT0VFT001RnBtN2xiS2w4N0gzWE5rQnM0SHRGQnhNN2dvSUhBYzBIMy1LNmhDWU40bFh4RmFmbm1ZVDVGaFZr?oc=5",
-      "source": "프레시안",
-      "date": "Tue, 29 Dec 2026 20:03:12 GMT"
     },
     {
       "title": "중국 경제 움직이는 ‘스포츠 열풍’ 뜨겁네",
@@ -54,10 +42,16 @@
       "date": "Mon, 28 Dec 2026 07:19:26 GMT"
     },
     {
-      "title": "중국에 반도체 팔아야 중국 막는다…트럼프의 복잡한 셈법",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xQ3ljZUowaXUyNy1idW9PbGNjNU1yY3h6eDdDN0d2MjdHeWI0T2JBTXcxV1RQZkhmTzhYSFEtdnMzaVRxZGQzUGRRUkpnblhJUUJ1M3Rzclk4QQ?oc=5",
+      "title": "심상찮은 채권시장 신호…\"中 경제, 자유낙하로 추락\"",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04ZFNqeGlQbnhXY0VkWE4ySG50SFlkbW5HV0toemJvVU1wd3k2aE9TWFY5Qk83ZnItSjB1aGNCWVplVkdEdENDV2hGcWRRRkoyTGw5ZFV6QXVHeU9zVS1MUFdvSG9LRDlMRlFsRzNWR1Q?oc=5",
+      "source": "연합인포맥스",
+      "date": "Mon, 28 Dec 2026 03:44:07 GMT"
+    },
+    {
+      "title": "중국 불행 기대하다간 큰코다친다…우리가 놓친 점 [조평규의 중국 본색]",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OYzFCek9PSzYyd0x5eFkyS19Lbi0wX09aWkx5NXByMU9EWURIUWphcFBuTkFnVk1sSlBkcHBkRVVwSmg1WjNTNkR4WlIxTDI4TG9EWXpHLUZLdw?oc=5",
       "source": "한국경제",
-      "date": "Mon, 28 Dec 2026 03:07:35 GMT"
+      "date": "Sun, 27 Dec 2026 21:30:02 GMT"
     },
     {
       "title": "“내년에도 4.5% 성장한다고?” 중국 채권시장의 반문",
@@ -66,16 +60,22 @@
       "date": "Sun, 27 Dec 2026 21:00:00 GMT"
     },
     {
-      "title": "'대만 유사'보다 '중국 유사'가 더 걱정?",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hS21Mci1veFFaLTgxUE1GMFFzdWFrcHRhcGFNNHpXblVoSWRfS1Z3LTRYVXdOM04wcFBoRVlOUU1zTDRiTUl4WkNzb0RGajNaRjBOTjlvSlBsT3prZ3FXcUNJbUVyTmVwdEJWZQ?oc=5",
-      "source": "세상을 바꾸는 시민언론 민들레",
-      "date": "Sun, 27 Dec 2026 11:25:00 GMT"
+      "title": "[G-INSIGHT] AI는 웃고 전통 제조업은 울었다…중국 경제의 두 얼굴",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MUVc4Vm1DSVBhVmFQLWt1bU1PYmdFMnB3WEtScC16YnZyYW14Y19UMWJFaUNoVmotYjRwdXJhSTNIbm1iUW9na1JoRndrMnBxX0R2M0t0Y1p2cFVPTGMxTndfZkU?oc=5",
+      "source": "지이코노미",
+      "date": "Sun, 27 Dec 2026 20:19:20 GMT"
     },
     {
       "title": "[중국경제 인사이드] 中 인민은행, 채권시장 과열 경계…기업 자금조달 양극화 뚜렷",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTGdvVEJWd1BKTTZTQlVDcWYzQS15OWtoSFdWNWRsRThVUXAzV2dqYlRPQWFnNGxFdU1BOGdTclYyZXZWTWdadThmUHRlSndKSnpTV0NtVWQyU0F0cnNwTmlmd0g0N0JLRzM3RU5PalVLdC1NZWN5QWZVUk1XVmh5UFdB?oc=5",
       "source": "글로벌이코노믹",
       "date": "Sat, 26 Dec 2026 02:09:57 GMT"
+    },
+    {
+      "title": "AI 수출은 뛰는데 소비는 멈춰…중국 경제에 짙어지는 ‘K자형 양극화’",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBGUjlXLWZBOGpBbWxVangxZC1LeDg5bExSVFZuUlBqdWc5dF83bWQwVWVyMnRLcjZESEJwU0hVY1pKcjMwREVjUnJqWGtlSnY4dUNJUg?oc=5",
+      "source": ":: 위즈경제 ::",
+      "date": "Thu, 24 Dec 2026 08:00:00 GMT"
     }
   ]
 }
