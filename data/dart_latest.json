@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-12-31T15:46:15.555252+09:00",
+  "run_at_kst": "2026-12-31T23:31:10.542774+09:00",
   "source": "DART OpenAPI",
   "source_url": "https://opendart.fss.or.kr/",
   "period": "20261217~20261231",
@@ -11,11 +11,51 @@
       "stock_code": "005930",
       "corp_name": "삼성전자",
       "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "flr_nm": "김수목",
+      "rcept_dt": "2026-12-31",
+      "rcept_no": "20261231000632",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000632",
+      "rm": ""
+    },
+    {
+      "stock_code": "005930",
+      "corp_name": "삼성전자",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "flr_nm": "최원준",
+      "rcept_dt": "2026-12-31",
+      "rcept_no": "20261231000628",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000628",
+      "rm": ""
+    },
+    {
+      "stock_code": "005930",
+      "corp_name": "삼성전자",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
       "flr_nm": "박순철",
       "rcept_dt": "2026-12-31",
       "rcept_no": "20261231000024",
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000024",
       "rm": ""
+    },
+    {
+      "stock_code": "105560",
+      "corp_name": "삼성물산",
+      "report_nm": "[기재정정]단일판매ㆍ공급계약체결              ",
+      "flr_nm": "삼성물산",
+      "rcept_dt": "2026-12-31",
+      "rcept_no": "20261231800631",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800631",
+      "rm": "유"
+    },
+    {
+      "stock_code": "105560",
+      "corp_name": "삼성물산",
+      "report_nm": "[기재정정]타법인주식및출자증권취득결정(종속회사의주요경영사항)              ",
+      "flr_nm": "삼성물산",
+      "rcept_dt": "2026-12-31",
+      "rcept_no": "20261231800639",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800639",
+      "rm": "유"
     },
     {
       "stock_code": "005930",
@@ -138,16 +178,6 @@
       "rm": ""
     },
     {
-      "stock_code": "005930",
-      "corp_name": "삼성전자",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "박성열",
-      "rcept_dt": "2026-12-29",
-      "rcept_no": "20261229000121",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000121",
-      "rm": ""
-    },
-    {
       "stock_code": "035420",
       "corp_name": "NAVER",
       "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
@@ -195,16 +225,6 @@
       "rcept_dt": "2026-12-29",
       "rcept_no": "20261229000674",
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000674",
-      "rm": ""
-    },
-    {
-      "stock_code": "005930",
-      "corp_name": "삼성전자",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "flr_nm": "김경륜",
-      "rcept_dt": "2026-12-28",
-      "rcept_no": "20261228000181",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000181",
       "rm": ""
     },
     {
@@ -326,26 +346,6 @@
       "rcept_no": "20261222000228",
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000228",
       "rm": ""
-    },
-    {
-      "stock_code": "105560",
-      "corp_name": "삼성물산",
-      "report_nm": "특수관계인과의보험거래",
-      "flr_nm": "삼성물산",
-      "rcept_dt": "2026-12-22",
-      "rcept_no": "20261222000617",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000617",
-      "rm": "공"
-    },
-    {
-      "stock_code": "105560",
-      "corp_name": "삼성물산",
-      "report_nm": "특수관계인과의보험거래",
-      "flr_nm": "삼성물산",
-      "rcept_dt": "2026-12-22",
-      "rcept_no": "20261222000614",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000614",
-      "rm": "공"
     },
     {
       "stock_code": "035720",
