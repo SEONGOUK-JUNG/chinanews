@@ -1,21 +1,51 @@
 {
-  "run_at_kst": "2026-12-31T14:10:21+09:00",
+  "run_at_kst": "2026-12-31T21:30:09+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
     {
-      "title": "G1 향해 일보 전진, 中 내년 경제 전망 비교적 맑음",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9TaGlOQXRvbk9ydjBMc0dnZXJWQ3NsWTBZOW45VWMyMUxUd0daSFViQkJNMER2QmZjcmNXeUtLLWZYSGViVTNwZkFNTWZ0Z0o2dXNHX2dFbTdFNEpmbjBRZlVQTEFkd1gyYmRPVURR?oc=5",
-      "source": "아시아투데이",
-      "date": "Thu, 31 Dec 2026 04:02:09 GMT"
+      "title": "시진핑, 신년사서 경제회복력·AI 부각…내년 당대회 결속 강조(종합)",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96anpuTENucGZfVmh6cUQ4QV9vYTdnYnhLa1daWG53eEF4Vm5aR2NUU0h4MXRBWHphVzhoRXF1THF5OTlkZWMzcGFwNXBNQmVhOUFHTFVUdDNyMXPSAWBBVV95cUxNVnlKenZIWGJxVTdzQkRzUE9zRXhEaGNzMWhXdlhHcmNmZjBWbzdFYnk1c0pEQU9oTDhBUGFTNWt1M2FCck5NUElXQkNQVndsU1lVN2VFQ0szWnBhVjNHTlk?oc=5",
+      "source": "연합뉴스",
+      "date": "Thu, 31 Dec 2026 12:05:59 GMT"
     },
     {
-      "title": "중국 녹색산업, 전 세계 저탄소 전환 촉진",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCY1hlRmFlV3pqVUdjd1ExYU11bDYtTktNQVJpQlIyLUd0a1UzVmtqVE9jZnBKQXJuVmt1cGczVWIyLTlFVlowWlM3bTZFRWtCTDUta0tJdjBhWXFwWFJTaVEzdHoyeFdBRFE?oc=5",
-      "source": "www.cn-insight.kr",
-      "date": "Thu, 31 Dec 2026 02:31:18 GMT"
+      "title": "시진핑 \"中경제, 압박에도 활력…대만동포 통일참여 희망\"",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85TGg3VHpYZmNUTTNMUDJQLTZlZV8yY3kyX3kwczlUYldoNGdQWHVZaGZsblZaOTRxYlI0cTBYQWNKU1ItNjdYV3AxSjZrWW5JcEtEMkZpblh4UEnSAWBBVV95cUxOUWZlYmkxaTlVb01UT0Z1dFl2ODhIY2dMX3NCTmw2TkJtOGFYNXAza1FKeGZ1Y0pjWEJIeXh4cUdtZGxteGFaWEZfekdfOUotWDNic2hYR0Y4TmJhdk5HR0E?oc=5",
+      "source": "연합뉴스",
+      "date": "Thu, 31 Dec 2026 11:25:20 GMT"
+    },
+    {
+      "title": "시진핑 “26년 中 경제 4.6% 성장“…당대회 전 ’안정’ 강조",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rdUFmZmxaVndXMlFDLVRQUjcwTXd5RzljYUtJLXBWXzQ3Z19JRVpzZ0N1bmJpdndnVlpTT2ludmZ5S2M1SEx4b3NWOE1LVmpTaFA5U1d4bEFDbHA1T3QzYS1WeEh5SXc?oc=5",
+      "source": "연합뉴스TV",
+      "date": "Thu, 31 Dec 2026 11:16:00 GMT"
+    },
+    {
+      "title": "중국 2027년 양회 3월 4일 개막…경제성장률 목표 주목",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB5OXJ2TGFKZHFIMWNaQ0JLdXl1VXJUTjN3ZXhBanNIbWNKZWhSYnZOZXQwQ3pXWUJ1NVZ2cndLVE5xRDNGek9FdDF1SUNUR3dZQ2xXX3N4bzQ1eHoz?oc=5",
+      "source": "뉴스핌",
+      "date": "Thu, 31 Dec 2026 11:12:00 GMT"
+    },
+    {
+      "title": "시진핑 \"올해 경제 4.6% 성장\"…내년 당대회 앞두고 안정 강조",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rSUFhUUJFc0cyWmFYRWhaTDNqbFdESWJqd3BKYzExMEpuNlhaTnRnbllkX2U2YWFJaWNKbHhjN3c3RGE3TXZjU01yQ0x0ZU4yYUVEQmtIeE5SaGPSAWBBVV95cUxObU9oelRweE55UUkyaU5jejl1ZF9RWG1XTzNpeEFtd1RQZERrakRNMThCb21LSFpVZWhRamlFczhpdm1DekRKX19aNlFUVUc5NXJDZndEc0hDeG80bVBhZ3U?oc=5",
+      "source": "연합뉴스",
+      "date": "Thu, 31 Dec 2026 10:13:23 GMT"
+    },
+    {
+      "title": "외국 자본에 문 열었던 중국, 이제는 '안보'의 잣대 들이대는 이유",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4tSTlUOTFnV3VMQUZ5ZUlJMGxQUlVYQnhtaEdGYzhGbjVibVN6YV9xUTRGR2JLYU8zRTQzWkV3SUFUSDEtdTFURHh0WlAxZFpKVmJYbFlLUXhSZzRsc01laDFGTTh5eW1xYXhVOV8yWWhTYW43a29J0gF0QVVfeXFMUENnSG9FM3VYdWdZUWp1RC1xODlTRUNJOTBwamNBMlVtTDVnSUx3c1NoRElCaGxEWlBFSWphMGdiOHI5WmpraFpsM3FseVdGMWdMdHNneGJNZ19rWjRFWG5wV1BOLXRsVmI2bHltbC1wTC0xc2I?oc=5",
+      "source": "OhmyNews",
+      "date": "Thu, 31 Dec 2026 08:57:00 GMT"
+    },
+    {
+      "title": "수출로 버텨온 중국 경제…내년 '4% 성장' 방어전 [차이나 워치]",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UWXJLRWE3dU01UWZPbWVEZkZCX21VS1ZfWTJOWkQ3Vm5ROGJ0TDdpU2thYllLeFY4NGJEVFBjaVVzTjVaUWZBZWs1aEw1Z3EwMzNlSHZGU2N2dw?oc=5",
+      "source": "한국경제",
+      "date": "Thu, 31 Dec 2026 08:49:05 GMT"
     },
     {
       "title": "[신간] 중국이 세계 경제를 장악하는 방법…'차이나 룰'",
@@ -36,46 +66,16 @@
       "date": "Wed, 30 Dec 2026 13:34:00 GMT"
     },
     {
-      "title": "중국이 다시 쓰는 글로벌 원자재 지형도",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vSVcxbVNPR3dOOE92RXhjRHAwX01CeWhTTjVDSDIzY1ExRDlfRDc4MDlrQk9WYk9EM0l5T1laNGZtODNUaTcxSGc4b2Fsb1N3SWcxc2hCUzZNUQ?oc=5",
-      "source": "네이버페이 머니스토리",
-      "date": "Wed, 30 Dec 2026 12:57:22 GMT"
-    },
-    {
-      "title": "시진핑 31일 신년사 발표…2027년 중국 경제·외교 향방 주목",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1OeVh3alozU1lrT1NzQ2xzUFNaOWhaT1FCSWtCQldmUlFZZmlrLUNVei1fUzdhb3BMemNJaTQ1RmJEcmI3WV9CMUFNcGN4bGVjTnRoQ2o0ZVlaeDhp?oc=5",
-      "source": "뉴스핌",
-      "date": "Wed, 30 Dec 2026 11:16:00 GMT"
-    },
-    {
       "title": "주말에 상하이 다녀옵니다…1000만 돌파 일등공신은 한국인",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRnM4SXdTTmlTS3ZFQ05oYzFfSVVwUzFna1dHSEZSOU82SU5GMGhrdXZhVXVWa1RBMVd6VnJyOVpGeEVrZThBRzJVY1Y3a2RURlREU1FfVVF6WGdZQ1llclFrelVNeEluTDByQ2MtRTMxVTE0azJNZS1taU82TEpIbUxB?oc=5",
       "source": "글로벌이코노믹",
       "date": "Wed, 30 Dec 2026 00:27:40 GMT"
     },
     {
-      "title": "중국 보조금이 내수 충격 막았다...500조원 소비유발",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WNUloWEVrTjg5N0d6RjRVWWRhN3dDbGxWUGQ0ZEJUSDVOeTJ5UFY5ZWpDOW5TTGZtdHlmZGpxTEduX2VkbnRWV1I0UFNDaXRoQjRNQk1EajhaZw?oc=5",
-      "source": "아주경제",
-      "date": "Wed, 30 Dec 2026 00:24:06 GMT"
-    },
-    {
       "title": "중국은 미국을 추월할 수 있을까? 3개의 낙관과 6개의 비관",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9EZ3JwM1cxYWpzVTR4MFRsM0dtcmI5UVRYenRWb1h4b0Y5RHhUT0VFT001RnBtN2xiS2w4N0gzWE5rQnM0SHRGQnhNN2dvSUhBYzBIMy1LNmhDWU40bFh4RmFmbm1ZVDVGaFZr?oc=5",
       "source": "프레시안",
       "date": "Tue, 29 Dec 2026 20:03:12 GMT"
-    },
-    {
-      "title": "미국이 때린 3국, 최대 교역국은 모두 중국",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xMVBXcURnRjh1VThseEotTWQyV3R2S0VvWnp6akRqNVNxa3dDQU9UTU42RkNSQ3lFQlh0eHZFM25Ib0otaEFqeG1IZ0o2RXJacHMxTi1KNHRTUQ?oc=5",
-      "source": "한국경제",
-      "date": "Tue, 29 Dec 2026 08:32:40 GMT"
-    },
-    {
-      "title": "AI 호황 vs 내수 침체, 중국 경제 양극화 심화…내년 대책 어떻게",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBxYnJ2R3VBN05uVGR5SE1vVEJVNHA1QWJRMHR3NjBjUDNDbW9RNGV3MkFqZWtnckpSS1dYRllnR01jb0h4VElsVDBwbnBKdkNmRWEzOVZKaThqZ2IxMzdTT1dlQzN0X29jOXhHb3Qza25FOFE?oc=5",
-      "source": "마켓인",
-      "date": "Mon, 28 Dec 2026 07:19:26 GMT"
     }
   ]
 }

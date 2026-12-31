@@ -2,8 +2,8 @@
   "id": "copper",
   "name": "구리",
   "unit": "CNY/t",
-  "updated_at_kst": "2026-12-30T21:31:43+09:00",
-  "count": 184,
+  "updated_at_kst": "2026-12-31T21:31:12+09:00",
+  "count": 185,
   "candles": [
     {
       "time": "2025-01-01",
@@ -740,6 +740,10 @@
     {
       "time": "2026-12-30",
       "value": 97995.36
+    },
+    {
+      "time": "2026-12-31",
+      "value": 99553.62
     }
   ],
   "history_note": "Pre-2026-05: monthly observations (month-start/end). From late May 2026: daily.",

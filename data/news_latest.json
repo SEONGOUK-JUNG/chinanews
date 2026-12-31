@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2026-12-31T10:10:12+09:00",
+  "run_at_kst": "2026-12-31T21:30:09+09:00",
   "schema_version": "1.0",
   "sources": [
     "mining.com",
@@ -8,10 +8,34 @@
   "count": 14,
   "items": [
     {
-      "title": "How Exxon and Chevron Could Rewrite Iraq’s Oil Future",
-      "link": "https://oilprice.com/Energy/Crude-Oil/How-Exxon-and-Chevron-Could-Rewrite-Iraqs-Oil-Future.html",
+      "title": "Oil’s War Premium Returns With a Vengeance",
+      "link": "https://oilprice.com/Energy/Oil-Prices/Oils-War-Premium-Returns-With-a-Vengeance.html",
       "source": "OilPrice",
-      "date": "Wed, 30 Dec 2026 18:00:00 -0600"
+      "date": "Thu, 31 Dec 2026 05:12:00 -0600"
+    },
+    {
+      "title": "Europe’s New Russia Sanctions Reveal a Deeper Security Fear",
+      "link": "https://oilprice.com/Geopolitics/Europe/Europes-New-Russia-Sanctions-Reveal-a-Deeper-Security-Fear.html",
+      "source": "OilPrice",
+      "date": "Thu, 31 Dec 2026 04:36:51 -0600"
+    },
+    {
+      "title": "U.S. Rig Count Posts First Annual Gain Since 2022",
+      "link": "https://oilprice.com/Energy/Crude-Oil/US-Rig-Count-Holds-at-614-in-Final-Baker-Hughes-Report-of-2026.html",
+      "source": "OilPrice",
+      "date": "Thu, 31 Dec 2026 03:30:00 -0600"
+    },
+    {
+      "title": "Oil Prices Jump 5.7% as Trump Weighs New Iran Strikes",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Jump-45-as-Trump-Weighs-New-Iran-Strikes.html",
+      "source": "OilPrice",
+      "date": "Thu, 31 Dec 2026 03:28:00 -0600"
+    },
+    {
+      "title": "Copper price soars more than 18% in New York as Trump imposes tariff on refined metal",
+      "link": "https://www.mining.com/copper-price-soars-17-in-new-york-as-trump-imposes-tariff-on-refined-metal/",
+      "source": "mining.com",
+      "date": "Thu, 31 Dec 2026 06:18:25 +0000"
     },
     {
       "title": "China’s Diesel Exports Set for 40% Jump in January",
@@ -38,28 +62,10 @@
       "date": "Wed, 30 Dec 2026 11:30:00 -0600"
     },
     {
-      "title": "Recruitment Giant Warns AI Is ‘Devouring’ British Jobs",
-      "link": "https://oilprice.com/Energy/Energy-General/Recruitment-Giant-Warns-AI-Is-Devouring-British-Jobs.html",
-      "source": "OilPrice",
-      "date": "Wed, 30 Dec 2026 11:00:00 -0600"
-    },
-    {
-      "title": "Germany Faces Daily Attacks on Its Grids",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Germany-Faces-Daily-Attacks-on-Its-Grids.html",
-      "source": "OilPrice",
-      "date": "Wed, 30 Dec 2026 10:30:00 -0600"
-    },
-    {
       "title": "Op-Ed: Reko Diq exposes the limits of mineral wealth",
       "link": "https://www.mining.com/op-ed-reko-diq-exposes-the-limits-of-mineral-wealth/",
       "source": "mining.com",
       "date": "Wed, 30 Dec 2026 16:13:43 +0000"
-    },
-    {
-      "title": "US Petroleum Inventories See Major Growth As Year Ends",
-      "link": "https://oilprice.com/Energy/Crude-Oil/US-Petroleum-Inventories-See-Major-Growth-As-Year-Ends.html",
-      "source": "OilPrice",
-      "date": "Wed, 30 Dec 2026 09:56:00 -0600"
     },
     {
       "title": "Anglo American commits $100 million to urgent Chile relief",
@@ -84,12 +90,6 @@
       "link": "https://www.mining.com/gold-prices-to-average-4200-in-2027-easing-by-2030-report/",
       "source": "mining.com",
       "date": "Wed, 30 Dec 2026 13:00:00 +0000"
-    },
-    {
-      "title": "Anfield Energy bets on US uranium revival as global competition for nuclear fuel intensifies",
-      "link": "https://www.mining.com/anfield-energy-bets-on-us-uranium-revival-as-global-competition-for-nuclear-fuel-intensifies/",
-      "source": "mining.com",
-      "date": "Wed, 30 Dec 2026 12:51:16 +0000"
     }
   ]
 }
