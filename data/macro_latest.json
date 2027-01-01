@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2027-01-01T06:40:05+09:00",
+  "updated_at_kst": "2027-01-01T09:30:05+09:00",
   "as_of": "2027-01-01",
   "source": "Trading Economics",
   "source_url": "https://tradingeconomics.com/china/indicators",
@@ -143,11 +143,11 @@
       "value": 6.67,
       "previous": 6.66,
       "display": "6.67",
-      "ref": "2026-12",
+      "ref": "2027-01",
       "hint": "발표치 · 기준기간 확인",
       "hint_en": "published actual · reference period shown",
       "source_url": "https://tradingeconomics.com/china/currency",
-      "ref_en": "2026-12"
+      "ref_en": "2027-01"
     },
     {
       "label": "상하이종합지수",
