@@ -1,10 +1,16 @@
 {
-  "run_at_kst": "2027-01-01T10:10:07+09:00",
+  "run_at_kst": "2027-01-01T14:10:10+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
+    {
+      "title": "시진핑 \"대내외 압박 속 중국 경제, 강한 회복력 보여\"",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE13S2RoT2I0N2hSYUhYX3EwWmlfajQteHJfbHpnby1qRlN6VXk4dnV2ZkVLOTlzb2xDb0lSLUM5VnMzM2NJTTIzVjJzOEtvemJYZlpSLTQxVGkwczk2RmRQeEJuQnZVQQ?oc=5",
+      "source": "뉴시스",
+      "date": "Fri, 01 Jan 2027 01:10:42 GMT"
+    },
     {
       "title": "시진핑, 신년사서 \"작년 중국 경제 4.6% 성장\"",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yQjRBTVJidmVGNVRJOXA3N2FLOGRDSWU5OVVTOVd1SkFQRUNoUkd0LTliWVI2NWlWNU45SDNCWUpUcGh2cnlfWU02MkJnRjlTb19kRXdCaFN3WHFqNVdNbHhBeG1ZUHM?oc=5",
@@ -64,12 +70,6 @@
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAtOGVRRmxhaExRMGhIclppMUJCNkYxNTM0cXNhU1FEWkV1SHRpNzNFc2sxS3RSeFUwTDMydjhkRnA0ay1nRWVITHp0akdVLThjTjFjWVlXMENteUtr?oc=5",
       "source": "뉴스핌",
       "date": "Thu, 31 Dec 2026 05:45:00 GMT"
-    },
-    {
-      "title": "중국 12월 제조업 업황, 3개월 연속 위축",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5keXZSQ1g4TUo5UEczb0preHVHSEd6NGo0UHIyaldUWnZYQVJmN09GeTlwWU1LdGxHSGdWdWYzSExRU0xMbGxpM2hkazlQbU1mNHMtZDB5MU1jZTdqTWh0dExlQlNxYndmLWo4YTVKUzY0NG8?oc=5",
-      "source": "Investing.com 한국어",
-      "date": "Thu, 31 Dec 2026 01:47:00 GMT"
     },
     {
       "title": "중국은 미국을 추월할 수 있을까? 3개의 낙관과 6개의 비관",
