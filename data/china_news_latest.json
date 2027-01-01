@@ -1,21 +1,15 @@
 {
-  "run_at_kst": "2027-01-01T21:30:08+09:00",
+  "run_at_kst": "2027-01-02T07:20:08+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
     {
-      "title": "200조원으로도 못 살린 증시…‘2026년 대표 패자’ 된 중국",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uZXFJUWFESUVyakVyRGVmMEpSY1k0dlhzQnBfMzJnWEZpMno1d0hXb3RZeElIeFhSQU9pa1BLbUNRT01ZQnZrNnkxZFBZNGFndTJLS1ln?oc=5",
-      "source": "중앙일보",
-      "date": "Fri, 01 Jan 2027 08:16:09 GMT"
-    },
-    {
-      "title": "[중국 대전환] ① 4%중반대로 꺽인 '뉴노멀' 내수·기술로 성장축 이동",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE82X05yWHgzR2pVeTI3X0tEYThYM0M5WXFfVGMxV19Cby1WUllpSkgzVVpId2x1TjYteGxRQmhBRjFCaFBLM2YzZmYyd1VaMXFrX3FzeE9xNlVsTElO?oc=5",
+      "title": "[新신중국] ③ 뒤바뀐 협력 구도, 수교35주년 전환기의 한중",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5USXVOX3p1dVJLbUMyUlNsT0pTaW1hd3BzNzQwd3M1SkpadjBXcWFvWThFVlpqeElKbkhiOGF3M0NGbjl2bTJleGlJcU5xSjRMaklZT096cnV5MlNQ?oc=5",
       "source": "뉴스핌",
-      "date": "Fri, 01 Jan 2027 07:20:00 GMT"
+      "date": "Fri, 01 Jan 2027 12:59:00 GMT"
     },
     {
       "title": "시진핑 \"대내외 압박 속 중국 경제, 강한 회복력 보여\"",
@@ -24,16 +18,16 @@
       "date": "Fri, 01 Jan 2027 01:10:42 GMT"
     },
     {
+      "title": "R] 중국 경제 규모 2위 '장쑤성', 'AI·뷰티' 교류 움직임",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNzUxcHRXUV9GbVBpV2lsN1NiY0RzY2hISjdqMm5rTUtyZ0lBcTkyS0VhTUV1UlAxRkNBeExHeEF0Zk5LU0UyNndPbnF2ZnhPVGxuNVlvR3R0eV81ZnZmTVVCdEhhZXBoS2FmTDk0aEdHME9RejNsSlVfS01YMkpRanhEUFY4eWh0SlFkRjh1SXBsNlpGUzhFelFpRGoxaEVSUnJObzNUM2xKazg?oc=5",
+      "source": "안동MBC",
+      "date": "Thu, 31 Dec 2026 18:23:01 GMT"
+    },
+    {
       "title": "시진핑, 신년사서 \"작년 중국 경제 4.6% 성장\"",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yQjRBTVJidmVGNVRJOXA3N2FLOGRDSWU5OVVTOVd1SkFQRUNoUkd0LTliWVI2NWlWNU45SDNCWUpUcGh2cnlfWU02MkJnRjlTb19kRXdCaFN3WHFqNVdNbHhBeG1ZUHM?oc=5",
       "source": "연합뉴스TV",
       "date": "Thu, 31 Dec 2026 17:01:00 GMT"
-    },
-    {
-      "title": "중국 시진핑, 신년사 공개...경제 회복력·AI 부각",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DcXFqUEJGUXRQQjhMcEJhOEFVcFd0WDVFbnFCSWJ4TDFCX2RaVG0wdDMzWmJpXzN1QnZHa0lwTXZyTTV2MVhnbXlhSjFhYjFmdnY1QUFYVTloN19JWURfN3djRHdDcUJhRWc?oc=5",
-      "source": "SBS 뉴스",
-      "date": "Thu, 31 Dec 2026 14:31:09 GMT"
     },
     {
       "title": "중국 2026년 성장률 4.6%…코로나 시기 빼면 36년 만에 최저",
@@ -42,22 +36,16 @@
       "date": "Thu, 31 Dec 2026 13:00:00 GMT"
     },
     {
-      "title": "시진핑 “中경제, 풍랑 속에서도 전진⋯대만동포 통일대업 참여 희망”",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9NT1E5RVNOSXNtc2VFMHRCT0pRQXJmS2dGaGNINXFmcndvV2w0b0Vua2NWeWc0T25DVjJETHcyNk9IYVFuZU1Td3dueGIydjZQeGVLejdvdHk?oc=5",
-      "source": "국민일보",
-      "date": "Thu, 31 Dec 2026 12:13:40 GMT"
-    },
-    {
       "title": "시진핑, 신년사서 경제회복력·AI 부각…내년 당대회 결속 강조(종합)",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96anpuTENucGZfVmh6cUQ4QV9vYTdnYnhLa1daWG53eEF4Vm5aR2NUU0h4MXRBWHphVzhoRXF1THF5OTlkZWMzcGFwNXBNQmVhOUFHTFVUdDNyMXPSAWBBVV95cUxNVnlKenZIWGJxVTdzQkRzUE9zRXhEaGNzMWhXdlhHcmNmZjBWbzdFYnk1c0pEQU9oTDhBUGFTNWt1M2FCck5NUElXQkNQVndsU1lVN2VFQ0szWnBhVjNHTlk?oc=5",
       "source": "연합뉴스",
       "date": "Thu, 31 Dec 2026 12:05:59 GMT"
     },
     {
-      "title": "시진핑 주석 신년사…'中 경제 압박 속 강한 활력과 회복력 보여'",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9QQTQ2N0xiWml1OF9ESFlLd1VxSXo3UEE3V242S2dROUpNMEpYVF9hdXNidktrUUJLUG0ybXpVb3FLbkpMUm9aT29XNUI3R2Y3SXRBWUx6NzQteE9pTnk3RzF4cVQ2UEZYY0t0VlBnTdIBc0FVX3lxTE5xdTV0ZC1jTFpyUnNBOFhpTjhYLXVsUzVsYTcwTy0tVGphd1hkXzdJNjdpZDBzZFRnWV9WU0I1ZERYMGtNczVoSG50dDRFbTFvQWQ5dm5VTkY1RnJjVmJKX2JOV3lsMHhGUUlONmt5OEw5OWs?oc=5",
-      "source": "데일리한국",
-      "date": "Thu, 31 Dec 2026 11:56:43 GMT"
+      "title": "시진핑 “중국 경제, 풍랑 속에서도 전진”…신년사서 AI 성과 강조",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fZ3pqb0lxd2F3bXdONXhndTFva2k5TFMwaUlpUjByNThEREljUkZjb29xQVV5NDQyUFd6NXJZdUZQeWg5SXczTGtMSUFwQzNhaFZIV29Rb1RiRXd4VzMyZmJDSXpCZw?oc=5",
+      "source": "KBS 뉴스",
+      "date": "Thu, 31 Dec 2026 10:49:00 GMT"
     },
     {
       "title": "수출로 버텨온 중국 경제…내년 '4% 성장' 방어전 [차이나 워치]",
@@ -72,10 +60,22 @@
       "date": "Thu, 31 Dec 2026 02:11:14 GMT"
     },
     {
+      "title": "시진핑 31일 신년사 발표…2027년 중국 경제·외교 향방 주목",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1OeVh3alozU1lrT1NzQ2xzUFNaOWhaT1FCSWtCQldmUlFZZmlrLUNVei1fUzdhb3BMemNJaTQ1RmJEcmI3WV9CMUFNcGN4bGVjTnRoQ2o0ZVlaeDhp?oc=5",
+      "source": "뉴스핌",
+      "date": "Wed, 30 Dec 2026 11:16:00 GMT"
+    },
+    {
       "title": "중국은 미국을 추월할 수 있을까? 3개의 낙관과 6개의 비관",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9EZ3JwM1cxYWpzVTR4MFRsM0dtcmI5UVRYenRWb1h4b0Y5RHhUT0VFT001RnBtN2xiS2w4N0gzWE5rQnM0SHRGQnhNN2dvSUhBYzBIMy1LNmhDWU40bFh4RmFmbm1ZVDVGaFZr?oc=5",
       "source": "프레시안",
       "date": "Tue, 29 Dec 2026 20:03:12 GMT"
+    },
+    {
+      "title": "AI 수출은 뛰는데 소비는 멈춰…중국 경제에 짙어지는 ‘K자형 양극화’",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBGUjlXLWZBOGpBbWxVangxZC1LeDg5bExSVFZuUlBqdWc5dF83bWQwVWVyMnRLcjZESEJwU0hVY1pKcjMwREVjUnJqWGtlSnY4dUNJUg?oc=5",
+      "source": ":: 위즈경제 ::",
+      "date": "Tue, 29 Dec 2026 08:00:00 GMT"
     }
   ]
 }
