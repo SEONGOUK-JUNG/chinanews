@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2027-01-01T13:01:08.903327+09:00",
+  "updated_at_kst": "2027-01-01T15:46:04.258070+09:00",
   "source": {
     "watchlist": "data/stocks_latest.json",
     "charts": "data/charts/*.json"
@@ -10,9 +10,9 @@
     "breadth_universe": "a_stock + hk_stock + us_adr"
   },
   "china_market": {
-    "status": "LUNCH",
-    "label": "점심 휴장",
-    "color": "muted"
+    "status": "OPEN",
+    "label": "개장 (오후장)",
+    "color": "up"
   },
   "breadth": {
     "up": 27,

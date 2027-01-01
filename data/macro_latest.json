@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2027-01-01T14:10:05+09:00",
+  "updated_at_kst": "2027-01-01T15:45:05+09:00",
   "as_of": "2027-01-01",
   "source": "Trading Economics",
   "source_url": "https://tradingeconomics.com/china/indicators",
@@ -153,7 +153,7 @@
       "label": "상하이종합지수",
       "label_en": "SSE Composite",
       "value": 3611.0,
-      "previous": 3584.0,
+      "previous": 3611.0,
       "display": "3,611",
       "ref": "2026-12",
       "hint": "발표치 · 기준기간 확인",
