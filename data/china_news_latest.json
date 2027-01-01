@@ -1,10 +1,22 @@
 {
-  "run_at_kst": "2027-01-01T14:10:10+09:00",
+  "run_at_kst": "2027-01-01T21:30:08+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
+    {
+      "title": "200조원으로도 못 살린 증시…‘2026년 대표 패자’ 된 중국",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uZXFJUWFESUVyakVyRGVmMEpSY1k0dlhzQnBfMzJnWEZpMno1d0hXb3RZeElIeFhSQU9pa1BLbUNRT01ZQnZrNnkxZFBZNGFndTJLS1ln?oc=5",
+      "source": "중앙일보",
+      "date": "Fri, 01 Jan 2027 08:16:09 GMT"
+    },
+    {
+      "title": "[중국 대전환] ① 4%중반대로 꺽인 '뉴노멀' 내수·기술로 성장축 이동",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE82X05yWHgzR2pVeTI3X0tEYThYM0M5WXFfVGMxV19Cby1WUllpSkgzVVpId2x1TjYteGxRQmhBRjFCaFBLM2YzZmYyd1VaMXFrX3FzeE9xNlVsTElO?oc=5",
+      "source": "뉴스핌",
+      "date": "Fri, 01 Jan 2027 07:20:00 GMT"
+    },
     {
       "title": "시진핑 \"대내외 압박 속 중국 경제, 강한 회복력 보여\"",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE13S2RoT2I0N2hSYUhYX3EwWmlfajQteHJfbHpnby1qRlN6VXk4dnV2ZkVLOTlzb2xDb0lSLUM5VnMzM2NJTTIzVjJzOEtvemJYZlpSLTQxVGkwczk2RmRQeEJuQnZVQQ?oc=5",
@@ -30,6 +42,12 @@
       "date": "Thu, 31 Dec 2026 13:00:00 GMT"
     },
     {
+      "title": "시진핑 “中경제, 풍랑 속에서도 전진⋯대만동포 통일대업 참여 희망”",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9NT1E5RVNOSXNtc2VFMHRCT0pRQXJmS2dGaGNINXFmcndvV2w0b0Vua2NWeWc0T25DVjJETHcyNk9IYVFuZU1Td3dueGIydjZQeGVLejdvdHk?oc=5",
+      "source": "국민일보",
+      "date": "Thu, 31 Dec 2026 12:13:40 GMT"
+    },
+    {
       "title": "시진핑, 신년사서 경제회복력·AI 부각…내년 당대회 결속 강조(종합)",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96anpuTENucGZfVmh6cUQ4QV9vYTdnYnhLa1daWG53eEF4Vm5aR2NUU0h4MXRBWHphVzhoRXF1THF5OTlkZWMzcGFwNXBNQmVhOUFHTFVUdDNyMXPSAWBBVV95cUxNVnlKenZIWGJxVTdzQkRzUE9zRXhEaGNzMWhXdlhHcmNmZjBWbzdFYnk1c0pEQU9oTDhBUGFTNWt1M2FCck5NUElXQkNQVndsU1lVN2VFQ0szWnBhVjNHTlk?oc=5",
       "source": "연합뉴스",
@@ -42,34 +60,16 @@
       "date": "Thu, 31 Dec 2026 11:56:43 GMT"
     },
     {
-      "title": "시진핑 “중국 경제, 풍랑 속에서도 전진”…신년사서 AI 성과 강조",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fZ3pqb0lxd2F3bXdONXhndTFva2k5TFMwaUlpUjByNThEREljUkZjb29xQVV5NDQyUFd6NXJZdUZQeWg5SXczTGtMSUFwQzNhaFZIV29Rb1RiRXd4VzMyZmJDSXpCZw?oc=5",
-      "source": "KBS 뉴스",
-      "date": "Thu, 31 Dec 2026 10:49:00 GMT"
-    },
-    {
-      "title": "중국이 다시 쓰는 글로벌 원자재 지형도",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vSVcxbVNPR3dOOE92RXhjRHAwX01CeWhTTjVDSDIzY1ExRDlfRDc4MDlrQk9WYk9EM0l5T1laNGZtODNUaTcxSGc4b2Fsb1N3SWcxc2hCUzZNUQ?oc=5",
-      "source": "네이버페이 머니스토리",
-      "date": "Thu, 31 Dec 2026 09:20:04 GMT"
-    },
-    {
-      "title": "외국 자본에 문 열었던 중국, 이제는 '안보'의 잣대 들이대는 이유",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4tSTlUOTFnV3VMQUZ5ZUlJMGxQUlVYQnhtaEdGYzhGbjVibVN6YV9xUTRGR2JLYU8zRTQzWkV3SUFUSDEtdTFURHh0WlAxZFpKVmJYbFlLUXhSZzRsc01laDFGTTh5eW1xYXhVOV8yWWhTYW43a29J0gF0QVVfeXFMUENnSG9FM3VYdWdZUWp1RC1xODlTRUNJOTBwamNBMlVtTDVnSUx3c1NoRElCaGxEWlBFSWphMGdiOHI5WmpraFpsM3FseVdGMWdMdHNneGJNZ19rWjRFWG5wV1BOLXRsVmI2bHltbC1wTC0xc2I?oc=5",
-      "source": "OhmyNews",
-      "date": "Thu, 31 Dec 2026 08:57:00 GMT"
-    },
-    {
       "title": "수출로 버텨온 중국 경제…내년 '4% 성장' 방어전 [차이나 워치]",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UWXJLRWE3dU01UWZPbWVEZkZCX21VS1ZfWTJOWkQ3Vm5ROGJ0TDdpU2thYllLeFY4NGJEVFBjaVVzTjVaUWZBZWs1aEw1Z3EwMzNlSHZGU2N2dw?oc=5",
       "source": "한국경제",
       "date": "Thu, 31 Dec 2026 08:49:05 GMT"
     },
     {
-      "title": "[2027 중국전망] 칭화대 석학 리다오쿠이 '中 내년경제 반등, 금리지준율 인하 전망'",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAtOGVRRmxhaExRMGhIclppMUJCNkYxNTM0cXNhU1FEWkV1SHRpNzNFc2sxS3RSeFUwTDMydjhkRnA0ay1nRWVITHp0akdVLThjTjFjWVlXMENteUtr?oc=5",
-      "source": "뉴스핌",
-      "date": "Thu, 31 Dec 2026 05:45:00 GMT"
+      "title": "[신간] 중국이 세계 경제를 장악하는 방법…'차이나 룰'",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOdmhvZDVySXc1NUV0VDI1RHdOdk5oUWJUQ2JBVW0xNDBhbWxkNjBJMFBHdGVVWUZyeVJ0Ni1ZNzExZWItRTBrUjR4V3Z0Y1hyOVJNM2c1MWh3T1nSAWBBVV95cUxPRkNlaUNiUDJqLS1QY0c4d0tCTnNaaHlYOFFXdElfZ3ZYb1JYOWtiSTVZLUJWYWFOdVVyNzByQl8zZzhPOEJFaVVCdUI4VHRvQ0VMSDJhaDh4TE1IQ003MFc?oc=5",
+      "source": "연합뉴스",
+      "date": "Thu, 31 Dec 2026 02:11:14 GMT"
     },
     {
       "title": "중국은 미국을 추월할 수 있을까? 3개의 낙관과 6개의 비관",
