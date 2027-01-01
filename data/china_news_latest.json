@@ -1,10 +1,28 @@
 {
-  "run_at_kst": "2026-12-31T21:30:09+09:00",
+  "run_at_kst": "2027-01-01T10:10:07+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
+    {
+      "title": "시진핑, 신년사서 \"작년 중국 경제 4.6% 성장\"",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yQjRBTVJidmVGNVRJOXA3N2FLOGRDSWU5OVVTOVd1SkFQRUNoUkd0LTliWVI2NWlWNU45SDNCWUpUcGh2cnlfWU02MkJnRjlTb19kRXdCaFN3WHFqNVdNbHhBeG1ZUHM?oc=5",
+      "source": "연합뉴스TV",
+      "date": "Thu, 31 Dec 2026 17:01:00 GMT"
+    },
+    {
+      "title": "중국 시진핑, 신년사 공개...경제 회복력·AI 부각",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DcXFqUEJGUXRQQjhMcEJhOEFVcFd0WDVFbnFCSWJ4TDFCX2RaVG0wdDMzWmJpXzN1QnZHa0lwTXZyTTV2MVhnbXlhSjFhYjFmdnY1QUFYVTloN19JWURfN3djRHdDcUJhRWc?oc=5",
+      "source": "SBS 뉴스",
+      "date": "Thu, 31 Dec 2026 14:31:09 GMT"
+    },
+    {
+      "title": "중국 2026년 성장률 4.6%…코로나 시기 빼면 36년 만에 최저",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qQkhiVm1MMWwtRWNtRUdyMnk5U3MzMUtuTU1mMUVfMzhCQUwwdDZaY042SE5sclVDR29oa1FxRHFQWEx3MFA3Y1VCOUVtVWNEdkpUX2d5WXhpdXN2UTJMZXNxZnZMcXpGT1o0aA?oc=5",
+      "source": "한겨레",
+      "date": "Thu, 31 Dec 2026 13:00:00 GMT"
+    },
     {
       "title": "시진핑, 신년사서 경제회복력·AI 부각…내년 당대회 결속 강조(종합)",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96anpuTENucGZfVmh6cUQ4QV9vYTdnYnhLa1daWG53eEF4Vm5aR2NUU0h4MXRBWHphVzhoRXF1THF5OTlkZWMzcGFwNXBNQmVhOUFHTFVUdDNyMXPSAWBBVV95cUxNVnlKenZIWGJxVTdzQkRzUE9zRXhEaGNzMWhXdlhHcmNmZjBWbzdFYnk1c0pEQU9oTDhBUGFTNWt1M2FCck5NUElXQkNQVndsU1lVN2VFQ0szWnBhVjNHTlk?oc=5",
@@ -12,28 +30,22 @@
       "date": "Thu, 31 Dec 2026 12:05:59 GMT"
     },
     {
-      "title": "시진핑 \"中경제, 압박에도 활력…대만동포 통일참여 희망\"",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85TGg3VHpYZmNUTTNMUDJQLTZlZV8yY3kyX3kwczlUYldoNGdQWHVZaGZsblZaOTRxYlI0cTBYQWNKU1ItNjdYV3AxSjZrWW5JcEtEMkZpblh4UEnSAWBBVV95cUxOUWZlYmkxaTlVb01UT0Z1dFl2ODhIY2dMX3NCTmw2TkJtOGFYNXAza1FKeGZ1Y0pjWEJIeXh4cUdtZGxteGFaWEZfekdfOUotWDNic2hYR0Y4TmJhdk5HR0E?oc=5",
-      "source": "연합뉴스",
-      "date": "Thu, 31 Dec 2026 11:25:20 GMT"
+      "title": "시진핑 주석 신년사…'中 경제 압박 속 강한 활력과 회복력 보여'",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9QQTQ2N0xiWml1OF9ESFlLd1VxSXo3UEE3V242S2dROUpNMEpYVF9hdXNidktrUUJLUG0ybXpVb3FLbkpMUm9aT29XNUI3R2Y3SXRBWUx6NzQteE9pTnk3RzF4cVQ2UEZYY0t0VlBnTdIBc0FVX3lxTE5xdTV0ZC1jTFpyUnNBOFhpTjhYLXVsUzVsYTcwTy0tVGphd1hkXzdJNjdpZDBzZFRnWV9WU0I1ZERYMGtNczVoSG50dDRFbTFvQWQ5dm5VTkY1RnJjVmJKX2JOV3lsMHhGUUlONmt5OEw5OWs?oc=5",
+      "source": "데일리한국",
+      "date": "Thu, 31 Dec 2026 11:56:43 GMT"
     },
     {
-      "title": "시진핑 “26년 中 경제 4.6% 성장“…당대회 전 ’안정’ 강조",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rdUFmZmxaVndXMlFDLVRQUjcwTXd5RzljYUtJLXBWXzQ3Z19JRVpzZ0N1bmJpdndnVlpTT2ludmZ5S2M1SEx4b3NWOE1LVmpTaFA5U1d4bEFDbHA1T3QzYS1WeEh5SXc?oc=5",
-      "source": "연합뉴스TV",
-      "date": "Thu, 31 Dec 2026 11:16:00 GMT"
+      "title": "시진핑 “중국 경제, 풍랑 속에서도 전진”…신년사서 AI 성과 강조",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fZ3pqb0lxd2F3bXdONXhndTFva2k5TFMwaUlpUjByNThEREljUkZjb29xQVV5NDQyUFd6NXJZdUZQeWg5SXczTGtMSUFwQzNhaFZIV29Rb1RiRXd4VzMyZmJDSXpCZw?oc=5",
+      "source": "KBS 뉴스",
+      "date": "Thu, 31 Dec 2026 10:49:00 GMT"
     },
     {
-      "title": "중국 2027년 양회 3월 4일 개막…경제성장률 목표 주목",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB5OXJ2TGFKZHFIMWNaQ0JLdXl1VXJUTjN3ZXhBanNIbWNKZWhSYnZOZXQwQ3pXWUJ1NVZ2cndLVE5xRDNGek9FdDF1SUNUR3dZQ2xXX3N4bzQ1eHoz?oc=5",
-      "source": "뉴스핌",
-      "date": "Thu, 31 Dec 2026 11:12:00 GMT"
-    },
-    {
-      "title": "시진핑 \"올해 경제 4.6% 성장\"…내년 당대회 앞두고 안정 강조",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rSUFhUUJFc0cyWmFYRWhaTDNqbFdESWJqd3BKYzExMEpuNlhaTnRnbllkX2U2YWFJaWNKbHhjN3c3RGE3TXZjU01yQ0x0ZU4yYUVEQmtIeE5SaGPSAWBBVV95cUxObU9oelRweE55UUkyaU5jejl1ZF9RWG1XTzNpeEFtd1RQZERrakRNMThCb21LSFpVZWhRamlFczhpdm1DekRKX19aNlFUVUc5NXJDZndEc0hDeG80bVBhZ3U?oc=5",
-      "source": "연합뉴스",
-      "date": "Thu, 31 Dec 2026 10:13:23 GMT"
+      "title": "중국이 다시 쓰는 글로벌 원자재 지형도",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vSVcxbVNPR3dOOE92RXhjRHAwX01CeWhTTjVDSDIzY1ExRDlfRDc4MDlrQk9WYk9EM0l5T1laNGZtODNUaTcxSGc4b2Fsb1N3SWcxc2hCUzZNUQ?oc=5",
+      "source": "네이버페이 머니스토리",
+      "date": "Thu, 31 Dec 2026 09:20:04 GMT"
     },
     {
       "title": "외국 자본에 문 열었던 중국, 이제는 '안보'의 잣대 들이대는 이유",
@@ -48,28 +60,16 @@
       "date": "Thu, 31 Dec 2026 08:49:05 GMT"
     },
     {
-      "title": "[신간] 중국이 세계 경제를 장악하는 방법…'차이나 룰'",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOdmhvZDVySXc1NUV0VDI1RHdOdk5oUWJUQ2JBVW0xNDBhbWxkNjBJMFBHdGVVWUZyeVJ0Ni1ZNzExZWItRTBrUjR4V3Z0Y1hyOVJNM2c1MWh3T1nSAWBBVV95cUxPRkNlaUNiUDJqLS1QY0c4d0tCTnNaaHlYOFFXdElfZ3ZYb1JYOWtiSTVZLUJWYWFOdVVyNzByQl8zZzhPOEJFaVVCdUI4VHRvQ0VMSDJhaDh4TE1IQ003MFc?oc=5",
-      "source": "연합뉴스",
-      "date": "Thu, 31 Dec 2026 02:11:14 GMT"
+      "title": "[2027 중국전망] 칭화대 석학 리다오쿠이 '中 내년경제 반등, 금리지준율 인하 전망'",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAtOGVRRmxhaExRMGhIclppMUJCNkYxNTM0cXNhU1FEWkV1SHRpNzNFc2sxS3RSeFUwTDMydjhkRnA0ay1nRWVITHp0akdVLThjTjFjWVlXMENteUtr?oc=5",
+      "source": "뉴스핌",
+      "date": "Thu, 31 Dec 2026 05:45:00 GMT"
     },
     {
       "title": "중국 12월 제조업 업황, 3개월 연속 위축",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5keXZSQ1g4TUo5UEczb0preHVHSEd6NGo0UHIyaldUWnZYQVJmN09GeTlwWU1LdGxHSGdWdWYzSExRU0xMbGxpM2hkazlQbU1mNHMtZDB5MU1jZTdqTWh0dExlQlNxYndmLWo4YTVKUzY0NG8?oc=5",
       "source": "Investing.com 한국어",
       "date": "Thu, 31 Dec 2026 01:47:00 GMT"
-    },
-    {
-      "title": "[마켓인사이드] BIS 통계 작성 이후 최장기 실질 주택가격 하락…중국·미국이 글로벌 침체 주도",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xQ1lveDRRQVVjeUtYYk0xa1M5QzhnOWtfS013OEpUdVJuZ0RCSWI1ZzJQV2dHVnk5UlY1SWNESFJ3eW5JOXJyWXpFTHNsYzJGRHRfVUVsYXF2cXZGZGc?oc=5",
-      "source": "뉴스투데이",
-      "date": "Wed, 30 Dec 2026 13:34:00 GMT"
-    },
-    {
-      "title": "주말에 상하이 다녀옵니다…1000만 돌파 일등공신은 한국인",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRnM4SXdTTmlTS3ZFQ05oYzFfSVVwUzFna1dHSEZSOU82SU5GMGhrdXZhVXVWa1RBMVd6VnJyOVpGeEVrZThBRzJVY1Y3a2RURlREU1FfVVF6WGdZQ1llclFrelVNeEluTDByQ2MtRTMxVTE0azJNZS1taU82TEpIbUxB?oc=5",
-      "source": "글로벌이코노믹",
-      "date": "Wed, 30 Dec 2026 00:27:40 GMT"
     },
     {
       "title": "중국은 미국을 추월할 수 있을까? 3개의 낙관과 6개의 비관",
