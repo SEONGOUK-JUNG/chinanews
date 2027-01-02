@@ -1,10 +1,16 @@
 {
-  "run_at_kst": "2027-01-02T07:20:08+09:00",
+  "run_at_kst": "2027-01-02T10:10:08+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
+    {
+      "title": "[2027 세계 경제안보 질서 대전환⑥] 미국과 중국, 서로 등 돌릴수록 한국의 몸값은 뛴다",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYllyWVJ6V1hfTTZZakVJM3lWYnlDSGhDcmNOUVdxMVcxekJOYzhhV1V0b1dPUzFMTW9sbkVoZ0Q2YllKdjR4UWxzQ1NhamRjMGFYcUd5MkFzUEZIWWlKTEp5X0FzZ3ViVGtwaXJLQ2NpZG9QSDNSWUZDX25zZW4zcmpR?oc=5",
+      "source": "글로벌이코노믹",
+      "date": "Fri, 01 Jan 2027 21:05:00 GMT"
+    },
     {
       "title": "[新신중국] ③ 뒤바뀐 협력 구도, 수교35주년 전환기의 한중",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5USXVOX3p1dVJLbUMyUlNsT0pTaW1hd3BzNzQwd3M1SkpadjBXcWFvWThFVlpqeElKbkhiOGF3M0NGbjl2bTJleGlJcU5xSjRMaklZT096cnV5MlNQ?oc=5",
@@ -58,12 +64,6 @@
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOdmhvZDVySXc1NUV0VDI1RHdOdk5oUWJUQ2JBVW0xNDBhbWxkNjBJMFBHdGVVWUZyeVJ0Ni1ZNzExZWItRTBrUjR4V3Z0Y1hyOVJNM2c1MWh3T1nSAWBBVV95cUxPRkNlaUNiUDJqLS1QY0c4d0tCTnNaaHlYOFFXdElfZ3ZYb1JYOWtiSTVZLUJWYWFOdVVyNzByQl8zZzhPOEJFaVVCdUI4VHRvQ0VMSDJhaDh4TE1IQ003MFc?oc=5",
       "source": "연합뉴스",
       "date": "Thu, 31 Dec 2026 02:11:14 GMT"
-    },
-    {
-      "title": "시진핑 31일 신년사 발표…2027년 중국 경제·외교 향방 주목",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1OeVh3alozU1lrT1NzQ2xzUFNaOWhaT1FCSWtCQldmUlFZZmlrLUNVei1fUzdhb3BMemNJaTQ1RmJEcmI3WV9CMUFNcGN4bGVjTnRoQ2o0ZVlaeDhp?oc=5",
-      "source": "뉴스핌",
-      "date": "Wed, 30 Dec 2026 11:16:00 GMT"
     },
     {
       "title": "중국은 미국을 추월할 수 있을까? 3개의 낙관과 6개의 비관",
