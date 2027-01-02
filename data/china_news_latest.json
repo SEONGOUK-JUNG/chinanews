@@ -1,10 +1,16 @@
 {
-  "run_at_kst": "2027-01-02T14:10:08+09:00",
+  "run_at_kst": "2027-01-02T21:30:08+09:00",
   "schema_version": "1.0",
   "query": "중국 경제",
   "source": "Google News (한국어)",
   "count": 12,
   "items": [
+    {
+      "title": "중국 헝다 부동산 결국 파산…갚을 돈 240조, 현금성 자산은 고작 761억뿐",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OSk0wNzl2QlBHeTVVVktoMnk3WGNFenZBRmlpY1RYc19haGZadmNZemtWeklOam5RSkRWQmIya3BaX1lXYVVQUm5ndTlvRVJiQ2c?oc=5",
+      "source": "매일경제",
+      "date": "Sat, 02 Jan 2027 09:04:31 GMT"
+    },
     {
       "title": "中경제, '추락 신호' 경고…국채금리, 대출증가세 '하락'",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1hRkswMDJicFVyZFRUTkt6bHVhQ2hPX2t3X0tuN21fTWNCbURZR09wbHc0UnBseUhWeE9SMjhJdW1rM01pLVl0R2hjTHlnX3J6aFNJ0gFYQVVfeXFMTi10ZlE2MXB2b2d1UWt1NTdndzhGVEdRdWxweXRULTVRbjRKOVJkQ19xazhLcXk0dWRwZTFYZ3pXYmNuZGsyeUEwM2YyV0NUc0pkUGZYM3VFMg?oc=5",
@@ -12,28 +18,28 @@
       "date": "Sat, 02 Jan 2027 03:10:00 GMT"
     },
     {
-      "title": "[新신중국] ③ 뒤바뀐 협력 구도, 수교35주년 전환기의 한중",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5USXVOX3p1dVJLbUMyUlNsT0pTaW1hd3BzNzQwd3M1SkpadjBXcWFvWThFVlpqeElKbkhiOGF3M0NGbjl2bTJleGlJcU5xSjRMaklZT096cnV5MlNQ?oc=5",
-      "source": "뉴스핌",
-      "date": "Fri, 01 Jan 2027 12:59:00 GMT"
+      "title": "中 부동산 위기 상징 헝다부동산 파산… 신고 채권액 240조원",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORGtZTWFubjV3NkJ2TDA2U0hYOXZVVVc0Q1hOUThDNU5IVEZNaDZtaUQxMElaMU1sOUlyY2luNU5ucklXdWRndkxLV0lBSmdraUtVMkNBSThUamNiUmppM2RNTzZIZThHZmlHOGY2U2NrWlZuLXFVQjN5eWV1Z0tTRFRqQ0pNQTlFbDN6b2hwZw?oc=5",
+      "source": "조선일보",
+      "date": "Sat, 02 Jan 2027 01:33:00 GMT"
+    },
+    {
+      "title": "R] 중국 경제 규모 2위 '장쑤성', 'AI·뷰티' 교류 움직임",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNzUxcHRXUV9GbVBpV2lsN1NiY0RzY2hISjdqMm5rTUtyZ0lBcTkyS0VhTUV1UlAxRkNBeExHeEF0Zk5LU0UyNndPbnF2ZnhPVGxuNVlvR3R0eV81ZnZmTVVCdEhhZXBoS2FmTDk0aEdHME9RejNsSlVfS01YMkpRanhEUFY4eWh0SlFkRjh1SXBsNlpGUzhFelFpRGoxaEVSUnJObzNUM2xKazg?oc=5",
+      "source": "안동MBC",
+      "date": "Thu, 31 Dec 2026 18:23:01 GMT"
+    },
+    {
+      "title": "시진핑, 신년사서 \"작년 중국 경제 4.6% 성장\"",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfSkZrTTk0TTZuR1U0SG1tRFE4U2FOQkNTWWpTbFFhRm5fa011YUlzVk9UWUxJbEdtMlV5SEZLT1hoZFhQa1dVTU1sSE5CUmMtUHJZaEVEb2RGZmvSAWBBVV95cUxNY3FPUjR6eUdQdjk5SU54eFJSc0NIRFBRQXE3R2hwRE1HQjFWU2FCZ2NoMWFuUzdwVlRWYzNGMnhyQWJ1WlhVMGowOWcxTzRGX0lTOU1qRUZNejF5cTlHcEc?oc=5",
+      "source": "연합뉴스",
+      "date": "Thu, 31 Dec 2026 17:01:38 GMT"
     },
     {
       "title": "시진핑, 신년사서 \"작년 중국 경제 4.6% 성장\"",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yQjRBTVJidmVGNVRJOXA3N2FLOGRDSWU5OVVTOVd1SkFQRUNoUkd0LTliWVI2NWlWNU45SDNCWUpUcGh2cnlfWU02MkJnRjlTb19kRXdCaFN3WHFqNVdNbHhBeG1ZUHM?oc=5",
       "source": "연합뉴스TV",
       "date": "Thu, 31 Dec 2026 17:01:00 GMT"
-    },
-    {
-      "title": "중국 2026년 성장률 4.6%…코로나 시기 빼면 36년 만에 최저",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qQkhiVm1MMWwtRWNtRUdyMnk5U3MzMUtuTU1mMUVfMzhCQUwwdDZaY042SE5sclVDR29oa1FxRHFQWEx3MFA3Y1VCOUVtVWNEdkpUX2d5WXhpdXN2UTJMZXNxZnZMcXpGT1o0aA?oc=5",
-      "source": "한겨레",
-      "date": "Thu, 31 Dec 2026 13:00:00 GMT"
-    },
-    {
-      "title": "시진핑, 신년사서 경제회복력·AI 부각…내년 당대회 결속 강조(종합)",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96anpuTENucGZfVmh6cUQ4QV9vYTdnYnhLa1daWG53eEF4Vm5aR2NUU0h4MXRBWHphVzhoRXF1THF5OTlkZWMzcGFwNXBNQmVhOUFHTFVUdDNyMXPSAWBBVV95cUxNVnlKenZIWGJxVTdzQkRzUE9zRXhEaGNzMWhXdlhHcmNmZjBWbzdFYnk1c0pEQU9oTDhBUGFTNWt1M2FCck5NUElXQkNQVndsU1lVN2VFQ0szWnBhVjNHTlk?oc=5",
-      "source": "연합뉴스",
-      "date": "Thu, 31 Dec 2026 12:05:59 GMT"
     },
     {
       "title": "시진핑 “중국 경제, 풍랑 속에서도 전진”…신년사서 AI 성과 강조",
@@ -48,12 +54,6 @@
       "date": "Thu, 31 Dec 2026 08:49:05 GMT"
     },
     {
-      "title": "[2027 중국전망] 칭화대 석학 리다오쿠이 '中 내년경제 반등, 금리지준율 인하 전망'",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAtOGVRRmxhaExRMGhIclppMUJCNkYxNTM0cXNhU1FEWkV1SHRpNzNFc2sxS3RSeFUwTDMydjhkRnA0ay1nRWVITHp0akdVLThjTjFjWVlXMENteUtr?oc=5",
-      "source": "뉴스핌",
-      "date": "Thu, 31 Dec 2026 05:45:00 GMT"
-    },
-    {
       "title": "[신간] 중국이 세계 경제를 장악하는 방법…'차이나 룰'",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOdmhvZDVySXc1NUV0VDI1RHdOdk5oUWJUQ2JBVW0xNDBhbWxkNjBJMFBHdGVVWUZyeVJ0Ni1ZNzExZWItRTBrUjR4V3Z0Y1hyOVJNM2c1MWh3T1nSAWBBVV95cUxPRkNlaUNiUDJqLS1QY0c4d0tCTnNaaHlYOFFXdElfZ3ZYb1JYOWtiSTVZLUJWYWFOdVVyNzByQl8zZzhPOEJFaVVCdUI4VHRvQ0VMSDJhaDh4TE1IQ003MFc?oc=5",
       "source": "연합뉴스",
@@ -66,10 +66,10 @@
       "date": "Wed, 30 Dec 2026 11:16:00 GMT"
     },
     {
-      "title": "중국은 미국을 추월할 수 있을까? 3개의 낙관과 6개의 비관",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9EZ3JwM1cxYWpzVTR4MFRsM0dtcmI5UVRYenRWb1h4b0Y5RHhUT0VFT001RnBtN2xiS2w4N0gzWE5rQnM0SHRGQnhNN2dvSUhBYzBIMy1LNmhDWU40bFh4RmFmbm1ZVDVGaFZr?oc=5",
-      "source": "프레시안",
-      "date": "Tue, 29 Dec 2026 20:03:12 GMT"
+      "title": "중국 경제 움직이는 ‘스포츠 열풍’ 뜨겁네",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SNXBqNTVWQ1h2TC1WVUFSOXh2Nm1OcndxOW55WWw4b0VCSGdlQTg1RGc0bEZyMFdZRGk5Z1NsTlNGazEwMmhhTjFqQlZpWWpyMGMwTTFUXzBDd9IBX0FVX3lxTE9EUXQ1LXN4SEJQMWR1dDRlWUlzbENOVmQ1MFF3Znl2YWtjTXNnMmcyZXlDSU0tRWs2Tm4xeXFNSUpteDBJa0tkdlZtbjQ3dGUwVXJITktITzI0bmYzOVpB?oc=5",
+      "source": "경향신문",
+      "date": "Tue, 29 Dec 2026 11:08:00 GMT"
     },
     {
       "title": "AI 수출은 뛰는데 소비는 멈춰…중국 경제에 짙어지는 ‘K자형 양극화’",
