@@ -1,5 +1,5 @@
 {
-  "run_at_kst": "2027-01-02T06:40:09.255667+09:00",
+  "run_at_kst": "2027-01-02T09:30:08.537622+09:00",
   "source": "Yahoo Finance (yfinance)",
   "source_url": "https://finance.yahoo.com/currencies",
   "delay": "15-20min",
@@ -9,7 +9,7 @@
       "memo": "달러/원",
       "value": 1326.8,
       "prev_value": 1330.3101,
-      "change_pct": -0.2638,
+      "change_pct": -0.2639,
       "source": "yfinance",
       "ticker": "USDKRW=X"
     },
